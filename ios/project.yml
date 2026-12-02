@@ -1,0 +1,64 @@
+name: CantoLearning
+options:
+  minimumXcodeGenVersion: 2.44.1
+  deploymentTarget:
+    iOS: '17.0'
+  xcodeVersion: '27.2'
+packages:
+  CantoLearningCore:
+    path: ..
+settings:
+  base:
+    SWIFT_VERSION: '5.0'
+    TARGETED_DEVICE_FAMILY: '2'
+    SUPPORTS_MACCATALYST: NO
+    SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: NO
+    CURRENT_PROJECT_VERSION: '6'
+    MARKETING_VERSION: '0.3.1'
+targets:
+  CantoLearning:
+    type: application
+    platform: iOS
+    sources:
+      - path: App
+        excludes: [Info.plist]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ralph.cantolearning
+        INFOPLIST_FILE: App/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+    dependencies:
+      - package: CantoLearningCore
+        product: CantoCore
+  CantoLearningTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [AppTests]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ralph.cantolearning.tests
+        GENERATE_INFOPLIST_FILE: YES
+    dependencies:
+      - target: CantoLearning
+      - package: CantoLearningCore
+        product: CantoCore
+  CantoLearningUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ralph.cantolearning.uitests
+        GENERATE_INFOPLIST_FILE: YES
+    dependencies:
+      - target: CantoLearning
+schemes:
+  CantoLearning:
+    build:
+      targets:
+        CantoLearning: all
+    test:
+      targets:
+        - CantoLearningTests
+        - CantoLearningUITests
+      gatherCoverageData: true

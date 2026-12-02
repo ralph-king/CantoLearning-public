@@ -1,0 +1,39 @@
+name: Generation and native backup contract
+on:
+  workflow_dispatch:
+    inputs:
+      approve_run:
+        description: 'Run the offline contract check on a free standard runner (public repository only)'
+        required: true
+        default: false
+        type: boolean
+permissions:
+  contents: read
+jobs:
+  contract:
+    if: ${{ inputs.approve_run && github.event.repository.private == false }}
+    runs-on: xcode-27
+    timeout-minutes: 10
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+      CANTO_EXAMPLE_BACKUP_PATH: ${{ github.workspace }}/artifacts/CantoLearning-generated-example-backup.json
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check service contracts and decode real generated lesson in Swift
+        run: |
+          set -euo pipefail
+          mkdir -p artifacts
+          xcodebuild -version > artifacts/contract-toolchain.txt
+          node --version >> artifacts/contract-toolchain.txt
+          node tools/validate-fixtures.mjs
+          node --test tests/*.test.mjs service/tests/*.test.mjs | tee artifacts/contract-node.log
+          swift test 2>&1 | tee artifacts/contract-swift.log
+      - name: Save contract evidence and example backup
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: generation-contract-evidence
+          path: artifacts/
+          retention-days: 14

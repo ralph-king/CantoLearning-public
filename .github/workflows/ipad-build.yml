@@ -1,0 +1,53 @@
+name: Native iPad build and unsigned package
+on:
+  workflow_dispatch:
+    inputs:
+      approve_run:
+        description: 'Run tests and package on a free standard runner (public repository only)'
+        required: true
+        default: false
+        type: boolean
+permissions:
+  contents: read
+concurrency:
+  group: ipad-build-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  native:
+    if: ${{ inputs.approve_run && github.event.repository.private == false }}
+    runs-on: xcode-27
+    timeout-minutes: 45
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Validate, test on iPad simulator, build arm64 and package
+        run: bash scripts/build-macos.sh
+      - name: Export simulator screenshots for review on Windows
+        if: always()
+        run: |
+          if [ -d artifacts/SimulatorTests.xcresult ]; then
+            xcrun xcresulttool export attachments --path artifacts/SimulatorTests.xcresult --output-path artifacts/screenshots > artifacts/screenshot-export.log 2>&1 || echo 'Screenshot export failed; original xcresult retained.' >> artifacts/screenshot-export.log
+          fi
+      - name: Save build evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: native-build-evidence
+          path: |
+            artifacts/*.txt
+            artifacts/*.log
+            artifacts/simulators.json
+            artifacts/SimulatorTests.xcresult
+            artifacts/screenshots/
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Save unsigned package
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: CantoLearning-unsigned
+          path: artifacts/CantoLearning-unsigned.ipa
+          if-no-files-found: error
+          retention-days: 14

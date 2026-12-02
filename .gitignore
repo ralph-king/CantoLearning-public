@@ -1,0 +1,32 @@
+# Generated native projects and build products
+.build/
+.swiftpm/
+build/
+artifacts/
+.tools/
+ios/*.xcodeproj/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.ipa
+*.dSYM/
+.DS_Store
+# Credentials, signing and private learner data
+.env
+.env.*
+!.env.example
+*.p12
+*.p8
+*.mobileprovision
+*.mobiledevicepairing
+*.pairing
+*pairing*.plist
+*.pem
+*.key
+private-data/
+recordings/
+Application Support/
+*.m4a
+*.wav
+*.mp3
+node_modules/

@@ -1,0 +1,11 @@
+# Architecture decisions
+
+The native app uses SwiftUI, a versioned local-first domain model, injectable services and AVFoundation. Swift core tests run separately from simulator UI tests and the arm64 device build. Keep bundle identity stable for sideloaded updates.
+
+Selections retain occurrence-aware tokens and Unicode-safe optional grapheme offsets. Display punctuation does not mutate canonical lesson readings. Mandarin equivalents are contextual; Hokkien includes explicit dialect/orthography/provenance and draft status.
+
+Audio uses validated Hong Kong Cantonese system voices and persistent WAVs keyed by normalized text, exact voice ID and synthesis version. Playback speed is excluded from the key. Explicit voice choices never silently fall back; previously saved files remain playable if a system voice disappears. Diagnostics describe actual OS-exposed voices, not assumed installation state. Personal voices and Mandarin audio are excluded.
+
+Lesson generation is optional and requires a separately authorized private authenticated backend with server-held provider credentials, idempotency, bounded requests and spending reservations. No master keys belong in the app or repository. Recording and assessment remain deferred.
+
+This public repository starts from a clean source snapshot. Its history does not include personal development handoffs or private deployment metadata. CI is manual and public-only on GitHub's standard xcode-27 runner, which is free for public repositories. Do not enable paid runners or billing.

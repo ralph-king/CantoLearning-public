@@ -1,0 +1,5465 @@
+{
+  "schemaVersion": 1,
+  "lessons": [
+    {
+      "id": "dinner.paragraph.v1",
+      "schemaVersion": 1,
+      "revision": 1,
+      "mode": "paragraph",
+      "title": "Dinner with a friend",
+      "topic": "Making dinner plans",
+      "difficulty": "Everyday conversation",
+      "seedUnitID": "meal.v1",
+      "units": [
+        {
+          "id": "meal.v1",
+          "kind": "word",
+          "text": "食飯",
+          "jyutping": "sik6 faan6",
+          "english": "eat a meal",
+          "mandarin": {
+            "text": "吃饭",
+            "pinyin": "chī fàn",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "meal.v1.t0",
+              "text": "食飯",
+              "jyutping": "sik6 faan6",
+              "gloss": "eat a meal"
+            }
+          ],
+          "spans": [
+            {
+              "id": "meal.v1.s0-1",
+              "start": 0,
+              "end": 1,
+              "text": "食飯",
+              "jyutping": "sik6 faan6",
+              "english": "eat a meal",
+              "learningPointIDs": [
+                "meal"
+              ],
+              "mandarin": {
+                "text": "吃饭",
+                "pinyin": "chī fàn",
+                "status": "draft"
+              }
+            }
+          ]
+        },
+        {
+          "id": "together.v1",
+          "kind": "phrase",
+          "text": "一齊食飯",
+          "jyutping": "jat1 cai4 sik6 faan6",
+          "english": "eat together",
+          "mandarin": {
+            "text": "一起吃饭",
+            "pinyin": "yìqǐ chī fàn",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "together.v1.t0",
+              "text": "一齊",
+              "jyutping": "jat1 cai4",
+              "gloss": "together"
+            },
+            {
+              "id": "together.v1.t1",
+              "text": "食飯",
+              "jyutping": "sik6 faan6",
+              "gloss": "eat a meal"
+            }
+          ],
+          "spans": [
+            {
+              "id": "together.v1.s0-1",
+              "start": 0,
+              "end": 1,
+              "text": "一齊",
+              "jyutping": "jat1 cai4",
+              "english": "together",
+              "learningPointIDs": [
+                "together"
+              ],
+              "mandarin": {
+                "text": "一起",
+                "pinyin": "yìqǐ",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "together.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "食飯",
+              "jyutping": "sik6 faan6",
+              "english": "eat a meal",
+              "learningPointIDs": []
+            },
+            {
+              "id": "together.v1.s0-2",
+              "start": 0,
+              "end": 2,
+              "text": "一齊食飯",
+              "jyutping": "jat1 cai4 sik6 faan6",
+              "english": "eat together",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "一起吃饭",
+                "pinyin": "yìqǐ chī fàn",
+                "status": "draft"
+              }
+            }
+          ]
+        },
+        {
+          "id": "p.s1.v1",
+          "kind": "sentence",
+          "text": "今晚我想同朋友一齊食飯。",
+          "jyutping": "gam1 maan5 ngo5 soeng2 tung4 pang4 jau5 jat1 cai4 sik6 faan6",
+          "english": "Tonight, I want to have dinner with a friend.",
+          "mandarin": {
+            "text": "今晚我想和朋友一起吃饭。",
+            "pinyin": "Jīnwǎn wǒ xiǎng hé péngyou yìqǐ chī fàn.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "p.s1.v1.t0",
+              "text": "今晚",
+              "jyutping": "gam1 maan5",
+              "gloss": "tonight"
+            },
+            {
+              "id": "p.s1.v1.t1",
+              "text": "我",
+              "jyutping": "ngo5",
+              "gloss": "I / me"
+            },
+            {
+              "id": "p.s1.v1.t2",
+              "text": "想",
+              "jyutping": "soeng2",
+              "gloss": "want to"
+            },
+            {
+              "id": "p.s1.v1.t3",
+              "text": "同",
+              "jyutping": "tung4",
+              "gloss": "with"
+            },
+            {
+              "id": "p.s1.v1.t4",
+              "text": "朋友",
+              "jyutping": "pang4 jau5",
+              "gloss": "a friend"
+            },
+            {
+              "id": "p.s1.v1.t5",
+              "text": "一齊",
+              "jyutping": "jat1 cai4",
+              "gloss": "together"
+            },
+            {
+              "id": "p.s1.v1.t6",
+              "text": "食飯",
+              "jyutping": "sik6 faan6",
+              "gloss": "eat a meal"
+            },
+            {
+              "id": "p.s1.v1.t7",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "p.s1.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "今晚",
+              "jyutping": "gam1 maan5",
+              "english": "tonight",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s1.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "我",
+              "jyutping": "ngo5",
+              "english": "I / me",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s1.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "想",
+              "jyutping": "soeng2",
+              "english": "want to",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s1.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "同",
+              "jyutping": "tung4",
+              "english": "with",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s1.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "朋友",
+              "jyutping": "pang4 jau5",
+              "english": "a friend",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s1.v1.s5",
+              "start": 5,
+              "end": 6,
+              "text": "一齊",
+              "jyutping": "jat1 cai4",
+              "english": "together",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s1.v1.s6",
+              "start": 6,
+              "end": 7,
+              "text": "食飯",
+              "jyutping": "sik6 faan6",
+              "english": "eat a meal",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s1.v1.s7",
+              "start": 7,
+              "end": 8,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s1.v1.s0-8",
+              "start": 0,
+              "end": 8,
+              "text": "今晚我想同朋友一齊食飯。",
+              "jyutping": "gam1 maan5 ngo5 soeng2 tung4 pang4 jau5 jat1 cai4 sik6 faan6",
+              "english": "Tonight, I want to have dinner with a friend.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "今晚我想和朋友一起吃饭。",
+                "pinyin": "Jīnwǎn wǒ xiǎng hé péngyou yìqǐ chī fàn.",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "p.s1.v1.s2-7",
+              "start": 2,
+              "end": 7,
+              "text": "想同朋友一齊食飯",
+              "jyutping": "soeng2 tung4 pang4 jau5 jat1 cai4 sik6 faan6",
+              "english": "want to eat together with a friend",
+              "learningPointIDs": [
+                "want"
+              ],
+              "mandarin": {
+                "text": "想和朋友一起吃饭",
+                "pinyin": "xiǎng hé péngyou yìqǐ chī fàn",
+                "status": "draft"
+              }
+            }
+          ]
+        },
+        {
+          "id": "p.s2.v1",
+          "kind": "sentence",
+          "text": "我哋好耐冇見喇，所以想傾吓偈。",
+          "jyutping": "ngo5 dei6 hou2 noi6 mou5 gin3 laa3 so2 ji5 soeng2 king1 haa5 gai2",
+          "english": "We haven't seen each other for a long time, so we want to catch up.",
+          "mandarin": {
+            "text": "我们很久没见了，所以想聊聊天。",
+            "pinyin": "Wǒmen hěn jiǔ méi jiàn le, suǒyǐ xiǎng liáo liáo tiān.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "p.s2.v1.t0",
+              "text": "我哋",
+              "jyutping": "ngo5 dei6",
+              "gloss": "we / us"
+            },
+            {
+              "id": "p.s2.v1.t1",
+              "text": "好耐",
+              "jyutping": "hou2 noi6",
+              "gloss": "a long time"
+            },
+            {
+              "id": "p.s2.v1.t2",
+              "text": "冇見",
+              "jyutping": "mou5 gin3",
+              "gloss": "haven't seen each other"
+            },
+            {
+              "id": "p.s2.v1.t3",
+              "text": "喇",
+              "jyutping": "laa3",
+              "gloss": "particle marking the current situation"
+            },
+            {
+              "id": "p.s2.v1.t4",
+              "text": "，",
+              "jyutping": "",
+              "gloss": "clause punctuation"
+            },
+            {
+              "id": "p.s2.v1.t5",
+              "text": "所以",
+              "jyutping": "so2 ji5",
+              "gloss": "so / therefore"
+            },
+            {
+              "id": "p.s2.v1.t6",
+              "text": "想",
+              "jyutping": "soeng2",
+              "gloss": "want to"
+            },
+            {
+              "id": "p.s2.v1.t7",
+              "text": "傾吓偈",
+              "jyutping": "king1 haa5 gai2",
+              "gloss": "have a chat"
+            },
+            {
+              "id": "p.s2.v1.t8",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "p.s2.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "我哋",
+              "jyutping": "ngo5 dei6",
+              "english": "we / us",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s2.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "好耐",
+              "jyutping": "hou2 noi6",
+              "english": "a long time",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s2.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "冇見",
+              "jyutping": "mou5 gin3",
+              "english": "haven't seen each other",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s2.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "喇",
+              "jyutping": "laa3",
+              "english": "particle marking the current situation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s2.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "，",
+              "jyutping": "",
+              "english": "clause punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s2.v1.s5",
+              "start": 5,
+              "end": 6,
+              "text": "所以",
+              "jyutping": "so2 ji5",
+              "english": "so / therefore",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s2.v1.s6",
+              "start": 6,
+              "end": 7,
+              "text": "想",
+              "jyutping": "soeng2",
+              "english": "want to",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s2.v1.s7",
+              "start": 7,
+              "end": 8,
+              "text": "傾吓偈",
+              "jyutping": "king1 haa5 gai2",
+              "english": "have a chat",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s2.v1.s8",
+              "start": 8,
+              "end": 9,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s2.v1.s0-9",
+              "start": 0,
+              "end": 9,
+              "text": "我哋好耐冇見喇，所以想傾吓偈。",
+              "jyutping": "ngo5 dei6 hou2 noi6 mou5 gin3 laa3 so2 ji5 soeng2 king1 haa5 gai2",
+              "english": "We haven't seen each other for a long time, so we want to catch up.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "我们很久没见了，所以想聊聊天。",
+                "pinyin": "Wǒmen hěn jiǔ méi jiàn le, suǒyǐ xiǎng liáo liáo tiān.",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "p.s2.v1.s1-3",
+              "start": 1,
+              "end": 3,
+              "text": "好耐冇見",
+              "jyutping": "hou2 noi6 mou5 gin3",
+              "english": "haven't seen each other for a long time",
+              "learningPointIDs": [
+                "catchup"
+              ],
+              "mandarin": {
+                "text": "好久没见",
+                "pinyin": "hǎo jiǔ méi jiàn",
+                "status": "draft"
+              },
+              "explanation": "The implied participants are “we” in this sentence."
+            },
+            {
+              "id": "p.s2.v1.s0-4",
+              "start": 0,
+              "end": 4,
+              "text": "我哋好耐冇見喇",
+              "jyutping": "ngo5 dei6 hou2 noi6 mou5 gin3 laa3",
+              "english": "We haven't seen each other for a long time.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "我们好久没见了",
+                "pinyin": "wǒmen hǎo jiǔ méi jiàn le",
+                "status": "draft"
+              }
+            }
+          ]
+        },
+        {
+          "id": "p.s3.v1",
+          "kind": "sentence",
+          "text": "佢六點先收工，我哋約咗七點見。",
+          "jyutping": "keoi5 luk6 dim2 sin1 sau1 gung1 ngo5 dei6 joek3 zo2 cat1 dim2 gin3",
+          "english": "My friend doesn't finish work until six, so we've arranged to meet at seven.",
+          "mandarin": {
+            "text": "朋友六点才下班，我们约好七点见。",
+            "pinyin": "Péngyou liù diǎn cái xiàbān, wǒmen yuē hǎo qī diǎn jiàn.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "p.s3.v1.t0",
+              "text": "佢",
+              "jyutping": "keoi5",
+              "gloss": "he / she (our friend here)"
+            },
+            {
+              "id": "p.s3.v1.t1",
+              "text": "六點",
+              "jyutping": "luk6 dim2",
+              "gloss": "six o'clock"
+            },
+            {
+              "id": "p.s3.v1.t2",
+              "text": "先",
+              "jyutping": "sin1",
+              "gloss": "only then / not until"
+            },
+            {
+              "id": "p.s3.v1.t3",
+              "text": "收工",
+              "jyutping": "sau1 gung1",
+              "gloss": "finish work"
+            },
+            {
+              "id": "p.s3.v1.t4",
+              "text": "，",
+              "jyutping": "",
+              "gloss": "clause punctuation"
+            },
+            {
+              "id": "p.s3.v1.t5",
+              "text": "我哋",
+              "jyutping": "ngo5 dei6",
+              "gloss": "we / us"
+            },
+            {
+              "id": "p.s3.v1.t6",
+              "text": "約咗",
+              "jyutping": "joek3 zo2",
+              "gloss": "have arranged to meet"
+            },
+            {
+              "id": "p.s3.v1.t7",
+              "text": "七點",
+              "jyutping": "cat1 dim2",
+              "gloss": "seven o'clock"
+            },
+            {
+              "id": "p.s3.v1.t8",
+              "text": "見",
+              "jyutping": "gin3",
+              "gloss": "meet / see each other"
+            },
+            {
+              "id": "p.s3.v1.t9",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "p.s3.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "佢",
+              "jyutping": "keoi5",
+              "english": "he / she (our friend here)",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s3.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "六點",
+              "jyutping": "luk6 dim2",
+              "english": "six o'clock",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s3.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "先",
+              "jyutping": "sin1",
+              "english": "only then / not until",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s3.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "收工",
+              "jyutping": "sau1 gung1",
+              "english": "finish work",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s3.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "，",
+              "jyutping": "",
+              "english": "clause punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s3.v1.s5",
+              "start": 5,
+              "end": 6,
+              "text": "我哋",
+              "jyutping": "ngo5 dei6",
+              "english": "we / us",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s3.v1.s6",
+              "start": 6,
+              "end": 7,
+              "text": "約咗",
+              "jyutping": "joek3 zo2",
+              "english": "have arranged to meet",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s3.v1.s7",
+              "start": 7,
+              "end": 8,
+              "text": "七點",
+              "jyutping": "cat1 dim2",
+              "english": "seven o'clock",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s3.v1.s8",
+              "start": 8,
+              "end": 9,
+              "text": "見",
+              "jyutping": "gin3",
+              "english": "meet / see each other",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s3.v1.s9",
+              "start": 9,
+              "end": 10,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s3.v1.s0-10",
+              "start": 0,
+              "end": 10,
+              "text": "佢六點先收工，我哋約咗七點見。",
+              "jyutping": "keoi5 luk6 dim2 sin1 sau1 gung1 ngo5 dei6 joek3 zo2 cat1 dim2 gin3",
+              "english": "My friend doesn't finish work until six, so we've arranged to meet at seven.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "朋友六点才下班，我们约好七点见。",
+                "pinyin": "Péngyou liù diǎn cái xiàbān, wǒmen yuē hǎo qī diǎn jiàn.",
+                "status": "draft"
+              }
+            }
+          ]
+        },
+        {
+          "id": "p.s4.v1",
+          "kind": "sentence",
+          "text": "間餐廳喺我屋企附近，行幾分鐘就到。",
+          "jyutping": "gaan1 caan1 teng1 hai2 ngo5 uk1 kei2 fu6 gan6 haang4 gei2 fan1 zung1 zau6 dou3",
+          "english": "The restaurant is near my home; it's only a few minutes' walk away.",
+          "mandarin": {
+            "text": "餐厅就在我家附近，走几分钟就到了。",
+            "pinyin": "Cāntīng jiù zài wǒ jiā fùjìn, zǒu jǐ fēnzhōng jiù dào le.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "p.s4.v1.t0",
+              "text": "間",
+              "jyutping": "gaan1",
+              "gloss": "classifier for the restaurant"
+            },
+            {
+              "id": "p.s4.v1.t1",
+              "text": "餐廳",
+              "jyutping": "caan1 teng1",
+              "gloss": "restaurant"
+            },
+            {
+              "id": "p.s4.v1.t2",
+              "text": "喺",
+              "jyutping": "hai2",
+              "gloss": "at / located at"
+            },
+            {
+              "id": "p.s4.v1.t3",
+              "text": "我",
+              "jyutping": "ngo5",
+              "gloss": "I / me"
+            },
+            {
+              "id": "p.s4.v1.t4",
+              "text": "屋企",
+              "jyutping": "uk1 kei2",
+              "gloss": "home"
+            },
+            {
+              "id": "p.s4.v1.t5",
+              "text": "附近",
+              "jyutping": "fu6 gan6",
+              "gloss": "nearby"
+            },
+            {
+              "id": "p.s4.v1.t6",
+              "text": "，",
+              "jyutping": "",
+              "gloss": "clause punctuation"
+            },
+            {
+              "id": "p.s4.v1.t7",
+              "text": "行",
+              "jyutping": "haang4",
+              "gloss": "walk"
+            },
+            {
+              "id": "p.s4.v1.t8",
+              "text": "幾分鐘",
+              "jyutping": "gei2 fan1 zung1",
+              "gloss": "a few minutes"
+            },
+            {
+              "id": "p.s4.v1.t9",
+              "text": "就",
+              "jyutping": "zau6",
+              "gloss": "then / as a result"
+            },
+            {
+              "id": "p.s4.v1.t10",
+              "text": "到",
+              "jyutping": "dou3",
+              "gloss": "arrive"
+            },
+            {
+              "id": "p.s4.v1.t11",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "p.s4.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "間",
+              "jyutping": "gaan1",
+              "english": "classifier for the restaurant",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s4.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "餐廳",
+              "jyutping": "caan1 teng1",
+              "english": "restaurant",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s4.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "喺",
+              "jyutping": "hai2",
+              "english": "at / located at",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s4.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "我",
+              "jyutping": "ngo5",
+              "english": "I / me",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s4.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "屋企",
+              "jyutping": "uk1 kei2",
+              "english": "home",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s4.v1.s5",
+              "start": 5,
+              "end": 6,
+              "text": "附近",
+              "jyutping": "fu6 gan6",
+              "english": "nearby",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s4.v1.s6",
+              "start": 6,
+              "end": 7,
+              "text": "，",
+              "jyutping": "",
+              "english": "clause punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s4.v1.s7",
+              "start": 7,
+              "end": 8,
+              "text": "行",
+              "jyutping": "haang4",
+              "english": "walk",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s4.v1.s8",
+              "start": 8,
+              "end": 9,
+              "text": "幾分鐘",
+              "jyutping": "gei2 fan1 zung1",
+              "english": "a few minutes",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s4.v1.s9",
+              "start": 9,
+              "end": 10,
+              "text": "就",
+              "jyutping": "zau6",
+              "english": "then / as a result",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s4.v1.s10",
+              "start": 10,
+              "end": 11,
+              "text": "到",
+              "jyutping": "dou3",
+              "english": "arrive",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s4.v1.s11",
+              "start": 11,
+              "end": 12,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s4.v1.s0-12",
+              "start": 0,
+              "end": 12,
+              "text": "間餐廳喺我屋企附近，行幾分鐘就到。",
+              "jyutping": "gaan1 caan1 teng1 hai2 ngo5 uk1 kei2 fu6 gan6 haang4 gei2 fan1 zung1 zau6 dou3",
+              "english": "The restaurant is near my home; it's only a few minutes' walk away.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "餐厅就在我家附近，走几分钟就到了。",
+                "pinyin": "Cāntīng jiù zài wǒ jiā fùjìn, zǒu jǐ fēnzhōng jiù dào le.",
+                "status": "draft"
+              }
+            }
+          ]
+        },
+        {
+          "id": "p.s5.v1",
+          "kind": "sentence",
+          "text": "食完飯，如果仲有時間，我哋就去飲杯茶。",
+          "jyutping": "sik6 jyun4 faan6 jyu4 gwo2 zung6 jau5 si4 gaan3 ngo5 dei6 zau6 heoi3 jam2 bui1 caa4",
+          "english": "After dinner, if we still have time, we'll go for a cup of tea.",
+          "mandarin": {
+            "text": "吃完饭，如果还有时间，我们就去喝杯茶。",
+            "pinyin": "Chī wán fàn, rúguǒ hái yǒu shíjiān, wǒmen jiù qù hē bēi chá.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "p.s5.v1.t0",
+              "text": "食完飯",
+              "jyutping": "sik6 jyun4 faan6",
+              "gloss": "after finishing the meal"
+            },
+            {
+              "id": "p.s5.v1.t1",
+              "text": "，",
+              "jyutping": "",
+              "gloss": "clause punctuation"
+            },
+            {
+              "id": "p.s5.v1.t2",
+              "text": "如果",
+              "jyutping": "jyu4 gwo2",
+              "gloss": "if"
+            },
+            {
+              "id": "p.s5.v1.t3",
+              "text": "仲有",
+              "jyutping": "zung6 jau5",
+              "gloss": "still have"
+            },
+            {
+              "id": "p.s5.v1.t4",
+              "text": "時間",
+              "jyutping": "si4 gaan3",
+              "gloss": "time"
+            },
+            {
+              "id": "p.s5.v1.t5",
+              "text": "，",
+              "jyutping": "",
+              "gloss": "clause punctuation"
+            },
+            {
+              "id": "p.s5.v1.t6",
+              "text": "我哋",
+              "jyutping": "ngo5 dei6",
+              "gloss": "we / us"
+            },
+            {
+              "id": "p.s5.v1.t7",
+              "text": "就",
+              "jyutping": "zau6",
+              "gloss": "then / as a result"
+            },
+            {
+              "id": "p.s5.v1.t8",
+              "text": "去",
+              "jyutping": "heoi3",
+              "gloss": "go"
+            },
+            {
+              "id": "p.s5.v1.t9",
+              "text": "飲杯茶",
+              "jyutping": "jam2 bui1 caa4",
+              "gloss": "have a cup of tea"
+            },
+            {
+              "id": "p.s5.v1.t10",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "p.s5.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "食完飯",
+              "jyutping": "sik6 jyun4 faan6",
+              "english": "after finishing the meal",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s5.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "，",
+              "jyutping": "",
+              "english": "clause punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s5.v1.s2-3",
+              "start": 2,
+              "end": 3,
+              "text": "如果",
+              "jyutping": "jyu4 gwo2",
+              "english": "if",
+              "learningPointIDs": [
+                "condition"
+              ],
+              "mandarin": {
+                "text": "如果",
+                "pinyin": "rúguǒ",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "p.s5.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "仲有",
+              "jyutping": "zung6 jau5",
+              "english": "still have",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s5.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "時間",
+              "jyutping": "si4 gaan3",
+              "english": "time",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s5.v1.s5",
+              "start": 5,
+              "end": 6,
+              "text": "，",
+              "jyutping": "",
+              "english": "clause punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s5.v1.s6",
+              "start": 6,
+              "end": 7,
+              "text": "我哋",
+              "jyutping": "ngo5 dei6",
+              "english": "we / us",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s5.v1.s7-8",
+              "start": 7,
+              "end": 8,
+              "text": "就",
+              "jyutping": "zau6",
+              "english": "then (the result of the condition)",
+              "learningPointIDs": [
+                "condition"
+              ],
+              "mandarin": {
+                "text": "就",
+                "pinyin": "jiù",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "p.s5.v1.s8",
+              "start": 8,
+              "end": 9,
+              "text": "去",
+              "jyutping": "heoi3",
+              "english": "go",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s5.v1.s9",
+              "start": 9,
+              "end": 10,
+              "text": "飲杯茶",
+              "jyutping": "jam2 bui1 caa4",
+              "english": "have a cup of tea",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s5.v1.s10",
+              "start": 10,
+              "end": 11,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.s5.v1.s0-11",
+              "start": 0,
+              "end": 11,
+              "text": "食完飯，如果仲有時間，我哋就去飲杯茶。",
+              "jyutping": "sik6 jyun4 faan6 jyu4 gwo2 zung6 jau5 si4 gaan3 ngo5 dei6 zau6 heoi3 jam2 bui1 caa4",
+              "english": "After dinner, if we still have time, we'll go for a cup of tea.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "吃完饭，如果还有时间，我们就去喝杯茶。",
+                "pinyin": "Chī wán fàn, rúguǒ hái yǒu shíjiān, wǒmen jiù qù hē bēi chá.",
+                "status": "draft"
+              }
+            }
+          ]
+        },
+        {
+          "id": "p.connected.v1",
+          "kind": "passage",
+          "text": "今晚我想同朋友一齊食飯。我哋好耐冇見喇，所以想傾吓偈。",
+          "jyutping": "gam1 maan5 ngo5 soeng2 tung4 pang4 jau5 jat1 cai4 sik6 faan6 ngo5 dei6 hou2 noi6 mou5 gin3 laa3 so2 ji5 soeng2 king1 haa5 gai2",
+          "english": "Tonight, I want to have dinner with a friend. We haven't seen each other for a long time, so we want to catch up.",
+          "mandarin": {
+            "text": "今晚我想和朋友一起吃饭。我们很久没见了，所以想聊聊天。",
+            "pinyin": "Jīnwǎn wǒ xiǎng hé péngyou yìqǐ chī fàn. Wǒmen hěn jiǔ méi jiàn le, suǒyǐ xiǎng liáo liáo tiān.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "p.connected.v1.t0",
+              "text": "今晚",
+              "jyutping": "gam1 maan5",
+              "gloss": "tonight"
+            },
+            {
+              "id": "p.connected.v1.t1",
+              "text": "我",
+              "jyutping": "ngo5",
+              "gloss": "I / me"
+            },
+            {
+              "id": "p.connected.v1.t2",
+              "text": "想",
+              "jyutping": "soeng2",
+              "gloss": "want to"
+            },
+            {
+              "id": "p.connected.v1.t3",
+              "text": "同",
+              "jyutping": "tung4",
+              "gloss": "with"
+            },
+            {
+              "id": "p.connected.v1.t4",
+              "text": "朋友",
+              "jyutping": "pang4 jau5",
+              "gloss": "a friend"
+            },
+            {
+              "id": "p.connected.v1.t5",
+              "text": "一齊",
+              "jyutping": "jat1 cai4",
+              "gloss": "together"
+            },
+            {
+              "id": "p.connected.v1.t6",
+              "text": "食飯",
+              "jyutping": "sik6 faan6",
+              "gloss": "eat a meal"
+            },
+            {
+              "id": "p.connected.v1.t7",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            },
+            {
+              "id": "p.connected.v1.t8",
+              "text": "我哋",
+              "jyutping": "ngo5 dei6",
+              "gloss": "we / us"
+            },
+            {
+              "id": "p.connected.v1.t9",
+              "text": "好耐",
+              "jyutping": "hou2 noi6",
+              "gloss": "a long time"
+            },
+            {
+              "id": "p.connected.v1.t10",
+              "text": "冇見",
+              "jyutping": "mou5 gin3",
+              "gloss": "haven't seen each other"
+            },
+            {
+              "id": "p.connected.v1.t11",
+              "text": "喇",
+              "jyutping": "laa3",
+              "gloss": "particle marking the current situation"
+            },
+            {
+              "id": "p.connected.v1.t12",
+              "text": "，",
+              "jyutping": "",
+              "gloss": "clause punctuation"
+            },
+            {
+              "id": "p.connected.v1.t13",
+              "text": "所以",
+              "jyutping": "so2 ji5",
+              "gloss": "so / therefore"
+            },
+            {
+              "id": "p.connected.v1.t14",
+              "text": "想",
+              "jyutping": "soeng2",
+              "gloss": "want to"
+            },
+            {
+              "id": "p.connected.v1.t15",
+              "text": "傾吓偈",
+              "jyutping": "king1 haa5 gai2",
+              "gloss": "have a chat"
+            },
+            {
+              "id": "p.connected.v1.t16",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "p.connected.v1.s0-1",
+              "start": 0,
+              "end": 1,
+              "text": "今晚",
+              "jyutping": "gam1 maan5",
+              "english": "tonight",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.connected.v1.s1-2",
+              "start": 1,
+              "end": 2,
+              "text": "我",
+              "jyutping": "ngo5",
+              "english": "I / me",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.connected.v1.s2-3",
+              "start": 2,
+              "end": 3,
+              "text": "想",
+              "jyutping": "soeng2",
+              "english": "want to",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.connected.v1.s3-4",
+              "start": 3,
+              "end": 4,
+              "text": "同",
+              "jyutping": "tung4",
+              "english": "with",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.connected.v1.s4-5",
+              "start": 4,
+              "end": 5,
+              "text": "朋友",
+              "jyutping": "pang4 jau5",
+              "english": "a friend",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.connected.v1.s5-6",
+              "start": 5,
+              "end": 6,
+              "text": "一齊",
+              "jyutping": "jat1 cai4",
+              "english": "together",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.connected.v1.s6-7",
+              "start": 6,
+              "end": 7,
+              "text": "食飯",
+              "jyutping": "sik6 faan6",
+              "english": "eat a meal",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.connected.v1.s7-8",
+              "start": 7,
+              "end": 8,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.connected.v1.s0-8",
+              "start": 0,
+              "end": 8,
+              "text": "今晚我想同朋友一齊食飯。",
+              "jyutping": "gam1 maan5 ngo5 soeng2 tung4 pang4 jau5 jat1 cai4 sik6 faan6",
+              "english": "Tonight, I want to have dinner with a friend.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "今晚我想和朋友一起吃饭。",
+                "pinyin": "Jīnwǎn wǒ xiǎng hé péngyou yìqǐ chī fàn.",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "p.connected.v1.s2-7",
+              "start": 2,
+              "end": 7,
+              "text": "想同朋友一齊食飯",
+              "jyutping": "soeng2 tung4 pang4 jau5 jat1 cai4 sik6 faan6",
+              "english": "want to eat together with a friend",
+              "learningPointIDs": [
+                "want"
+              ],
+              "mandarin": {
+                "text": "想和朋友一起吃饭",
+                "pinyin": "xiǎng hé péngyou yìqǐ chī fàn",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "p.connected.v1.s8-9",
+              "start": 8,
+              "end": 9,
+              "text": "我哋",
+              "jyutping": "ngo5 dei6",
+              "english": "we / us",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.connected.v1.s9-10",
+              "start": 9,
+              "end": 10,
+              "text": "好耐",
+              "jyutping": "hou2 noi6",
+              "english": "a long time",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.connected.v1.s10-11",
+              "start": 10,
+              "end": 11,
+              "text": "冇見",
+              "jyutping": "mou5 gin3",
+              "english": "haven't seen each other",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.connected.v1.s11-12",
+              "start": 11,
+              "end": 12,
+              "text": "喇",
+              "jyutping": "laa3",
+              "english": "particle marking the current situation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.connected.v1.s12-13",
+              "start": 12,
+              "end": 13,
+              "text": "，",
+              "jyutping": "",
+              "english": "clause punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.connected.v1.s13-14",
+              "start": 13,
+              "end": 14,
+              "text": "所以",
+              "jyutping": "so2 ji5",
+              "english": "so / therefore",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.connected.v1.s14-15",
+              "start": 14,
+              "end": 15,
+              "text": "想",
+              "jyutping": "soeng2",
+              "english": "want to",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.connected.v1.s15-16",
+              "start": 15,
+              "end": 16,
+              "text": "傾吓偈",
+              "jyutping": "king1 haa5 gai2",
+              "english": "have a chat",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.connected.v1.s16-17",
+              "start": 16,
+              "end": 17,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.connected.v1.s8-17",
+              "start": 8,
+              "end": 17,
+              "text": "我哋好耐冇見喇，所以想傾吓偈。",
+              "jyutping": "ngo5 dei6 hou2 noi6 mou5 gin3 laa3 so2 ji5 soeng2 king1 haa5 gai2",
+              "english": "We haven't seen each other for a long time, so we want to catch up.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "我们很久没见了，所以想聊聊天。",
+                "pinyin": "Wǒmen hěn jiǔ méi jiàn le, suǒyǐ xiǎng liáo liáo tiān.",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "p.connected.v1.s9-11",
+              "start": 9,
+              "end": 11,
+              "text": "好耐冇見",
+              "jyutping": "hou2 noi6 mou5 gin3",
+              "english": "haven't seen each other for a long time",
+              "learningPointIDs": [
+                "catchup"
+              ],
+              "mandarin": {
+                "text": "好久没见",
+                "pinyin": "hǎo jiǔ méi jiàn",
+                "status": "draft"
+              },
+              "explanation": "The implied participants are “we” in this sentence."
+            },
+            {
+              "id": "p.connected.v1.s8-12",
+              "start": 8,
+              "end": 12,
+              "text": "我哋好耐冇見喇",
+              "jyutping": "ngo5 dei6 hou2 noi6 mou5 gin3 laa3",
+              "english": "We haven't seen each other for a long time.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "我们好久没见了",
+                "pinyin": "wǒmen hǎo jiǔ méi jiàn le",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "p.connected.v1.s0-17",
+              "start": 0,
+              "end": 17,
+              "text": "今晚我想同朋友一齊食飯。我哋好耐冇見喇，所以想傾吓偈。",
+              "jyutping": "gam1 maan5 ngo5 soeng2 tung4 pang4 jau5 jat1 cai4 sik6 faan6 ngo5 dei6 hou2 noi6 mou5 gin3 laa3 so2 ji5 soeng2 king1 haa5 gai2",
+              "english": "Tonight, I want to have dinner with a friend. We haven't seen each other for a long time, so we want to catch up.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "今晚我想和朋友一起吃饭。我们很久没见了，所以想聊聊天。",
+                "pinyin": "Jīnwǎn wǒ xiǎng hé péngyou yìqǐ chī fàn. Wǒmen hěn jiǔ méi jiàn le, suǒyǐ xiǎng liáo liáo tiān.",
+                "status": "draft"
+              }
+            }
+          ]
+        },
+        {
+          "id": "p.paragraph.v1",
+          "kind": "paragraph",
+          "text": "今晚我想同朋友一齊食飯。我哋好耐冇見喇，所以想傾吓偈。佢六點先收工，我哋約咗七點見。間餐廳喺我屋企附近，行幾分鐘就到。食完飯，如果仲有時間，我哋就去飲杯茶。",
+          "jyutping": "gam1 maan5 ngo5 soeng2 tung4 pang4 jau5 jat1 cai4 sik6 faan6 ngo5 dei6 hou2 noi6 mou5 gin3 laa3 so2 ji5 soeng2 king1 haa5 gai2 keoi5 luk6 dim2 sin1 sau1 gung1 ngo5 dei6 joek3 zo2 cat1 dim2 gin3 gaan1 caan1 teng1 hai2 ngo5 uk1 kei2 fu6 gan6 haang4 gei2 fan1 zung1 zau6 dou3 sik6 jyun4 faan6 jyu4 gwo2 zung6 jau5 si4 gaan3 ngo5 dei6 zau6 heoi3 jam2 bui1 caa4",
+          "english": "Tonight, I want to have dinner with a friend. We haven't seen each other for a long time, so we want to catch up. My friend doesn't finish work until six, so we've arranged to meet at seven. The restaurant is near my home; it's only a few minutes' walk away. After dinner, if we still have time, we'll go for a cup of tea.",
+          "mandarin": {
+            "text": "今晚我想和朋友一起吃饭。我们很久没见了，所以想聊聊天。朋友六点才下班，我们约好七点见。餐厅就在我家附近，走几分钟就到了。吃完饭，如果还有时间，我们就去喝杯茶。",
+            "pinyin": "Jīnwǎn wǒ xiǎng hé péngyou yìqǐ chī fàn. Wǒmen hěn jiǔ méi jiàn le, suǒyǐ xiǎng liáo liáo tiān. Péngyou liù diǎn cái xiàbān, wǒmen yuē hǎo qī diǎn jiàn. Cāntīng jiù zài wǒ jiā fùjìn, zǒu jǐ fēnzhōng jiù dào le. Chī wán fàn, rúguǒ hái yǒu shíjiān, wǒmen jiù qù hē bēi chá.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "p.paragraph.v1.t0",
+              "text": "今晚",
+              "jyutping": "gam1 maan5",
+              "gloss": "tonight"
+            },
+            {
+              "id": "p.paragraph.v1.t1",
+              "text": "我",
+              "jyutping": "ngo5",
+              "gloss": "I / me"
+            },
+            {
+              "id": "p.paragraph.v1.t2",
+              "text": "想",
+              "jyutping": "soeng2",
+              "gloss": "want to"
+            },
+            {
+              "id": "p.paragraph.v1.t3",
+              "text": "同",
+              "jyutping": "tung4",
+              "gloss": "with"
+            },
+            {
+              "id": "p.paragraph.v1.t4",
+              "text": "朋友",
+              "jyutping": "pang4 jau5",
+              "gloss": "a friend"
+            },
+            {
+              "id": "p.paragraph.v1.t5",
+              "text": "一齊",
+              "jyutping": "jat1 cai4",
+              "gloss": "together"
+            },
+            {
+              "id": "p.paragraph.v1.t6",
+              "text": "食飯",
+              "jyutping": "sik6 faan6",
+              "gloss": "eat a meal"
+            },
+            {
+              "id": "p.paragraph.v1.t7",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            },
+            {
+              "id": "p.paragraph.v1.t8",
+              "text": "我哋",
+              "jyutping": "ngo5 dei6",
+              "gloss": "we / us"
+            },
+            {
+              "id": "p.paragraph.v1.t9",
+              "text": "好耐",
+              "jyutping": "hou2 noi6",
+              "gloss": "a long time"
+            },
+            {
+              "id": "p.paragraph.v1.t10",
+              "text": "冇見",
+              "jyutping": "mou5 gin3",
+              "gloss": "haven't seen each other"
+            },
+            {
+              "id": "p.paragraph.v1.t11",
+              "text": "喇",
+              "jyutping": "laa3",
+              "gloss": "particle marking the current situation"
+            },
+            {
+              "id": "p.paragraph.v1.t12",
+              "text": "，",
+              "jyutping": "",
+              "gloss": "clause punctuation"
+            },
+            {
+              "id": "p.paragraph.v1.t13",
+              "text": "所以",
+              "jyutping": "so2 ji5",
+              "gloss": "so / therefore"
+            },
+            {
+              "id": "p.paragraph.v1.t14",
+              "text": "想",
+              "jyutping": "soeng2",
+              "gloss": "want to"
+            },
+            {
+              "id": "p.paragraph.v1.t15",
+              "text": "傾吓偈",
+              "jyutping": "king1 haa5 gai2",
+              "gloss": "have a chat"
+            },
+            {
+              "id": "p.paragraph.v1.t16",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            },
+            {
+              "id": "p.paragraph.v1.t17",
+              "text": "佢",
+              "jyutping": "keoi5",
+              "gloss": "he / she (our friend here)"
+            },
+            {
+              "id": "p.paragraph.v1.t18",
+              "text": "六點",
+              "jyutping": "luk6 dim2",
+              "gloss": "six o'clock"
+            },
+            {
+              "id": "p.paragraph.v1.t19",
+              "text": "先",
+              "jyutping": "sin1",
+              "gloss": "only then / not until"
+            },
+            {
+              "id": "p.paragraph.v1.t20",
+              "text": "收工",
+              "jyutping": "sau1 gung1",
+              "gloss": "finish work"
+            },
+            {
+              "id": "p.paragraph.v1.t21",
+              "text": "，",
+              "jyutping": "",
+              "gloss": "clause punctuation"
+            },
+            {
+              "id": "p.paragraph.v1.t22",
+              "text": "我哋",
+              "jyutping": "ngo5 dei6",
+              "gloss": "we / us"
+            },
+            {
+              "id": "p.paragraph.v1.t23",
+              "text": "約咗",
+              "jyutping": "joek3 zo2",
+              "gloss": "have arranged to meet"
+            },
+            {
+              "id": "p.paragraph.v1.t24",
+              "text": "七點",
+              "jyutping": "cat1 dim2",
+              "gloss": "seven o'clock"
+            },
+            {
+              "id": "p.paragraph.v1.t25",
+              "text": "見",
+              "jyutping": "gin3",
+              "gloss": "meet / see each other"
+            },
+            {
+              "id": "p.paragraph.v1.t26",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            },
+            {
+              "id": "p.paragraph.v1.t27",
+              "text": "間",
+              "jyutping": "gaan1",
+              "gloss": "classifier for the restaurant"
+            },
+            {
+              "id": "p.paragraph.v1.t28",
+              "text": "餐廳",
+              "jyutping": "caan1 teng1",
+              "gloss": "restaurant"
+            },
+            {
+              "id": "p.paragraph.v1.t29",
+              "text": "喺",
+              "jyutping": "hai2",
+              "gloss": "at / located at"
+            },
+            {
+              "id": "p.paragraph.v1.t30",
+              "text": "我",
+              "jyutping": "ngo5",
+              "gloss": "I / me"
+            },
+            {
+              "id": "p.paragraph.v1.t31",
+              "text": "屋企",
+              "jyutping": "uk1 kei2",
+              "gloss": "home"
+            },
+            {
+              "id": "p.paragraph.v1.t32",
+              "text": "附近",
+              "jyutping": "fu6 gan6",
+              "gloss": "nearby"
+            },
+            {
+              "id": "p.paragraph.v1.t33",
+              "text": "，",
+              "jyutping": "",
+              "gloss": "clause punctuation"
+            },
+            {
+              "id": "p.paragraph.v1.t34",
+              "text": "行",
+              "jyutping": "haang4",
+              "gloss": "walk"
+            },
+            {
+              "id": "p.paragraph.v1.t35",
+              "text": "幾分鐘",
+              "jyutping": "gei2 fan1 zung1",
+              "gloss": "a few minutes"
+            },
+            {
+              "id": "p.paragraph.v1.t36",
+              "text": "就",
+              "jyutping": "zau6",
+              "gloss": "then / as a result"
+            },
+            {
+              "id": "p.paragraph.v1.t37",
+              "text": "到",
+              "jyutping": "dou3",
+              "gloss": "arrive"
+            },
+            {
+              "id": "p.paragraph.v1.t38",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            },
+            {
+              "id": "p.paragraph.v1.t39",
+              "text": "食完飯",
+              "jyutping": "sik6 jyun4 faan6",
+              "gloss": "after finishing the meal"
+            },
+            {
+              "id": "p.paragraph.v1.t40",
+              "text": "，",
+              "jyutping": "",
+              "gloss": "clause punctuation"
+            },
+            {
+              "id": "p.paragraph.v1.t41",
+              "text": "如果",
+              "jyutping": "jyu4 gwo2",
+              "gloss": "if"
+            },
+            {
+              "id": "p.paragraph.v1.t42",
+              "text": "仲有",
+              "jyutping": "zung6 jau5",
+              "gloss": "still have"
+            },
+            {
+              "id": "p.paragraph.v1.t43",
+              "text": "時間",
+              "jyutping": "si4 gaan3",
+              "gloss": "time"
+            },
+            {
+              "id": "p.paragraph.v1.t44",
+              "text": "，",
+              "jyutping": "",
+              "gloss": "clause punctuation"
+            },
+            {
+              "id": "p.paragraph.v1.t45",
+              "text": "我哋",
+              "jyutping": "ngo5 dei6",
+              "gloss": "we / us"
+            },
+            {
+              "id": "p.paragraph.v1.t46",
+              "text": "就",
+              "jyutping": "zau6",
+              "gloss": "then / as a result"
+            },
+            {
+              "id": "p.paragraph.v1.t47",
+              "text": "去",
+              "jyutping": "heoi3",
+              "gloss": "go"
+            },
+            {
+              "id": "p.paragraph.v1.t48",
+              "text": "飲杯茶",
+              "jyutping": "jam2 bui1 caa4",
+              "gloss": "have a cup of tea"
+            },
+            {
+              "id": "p.paragraph.v1.t49",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "p.paragraph.v1.s0-1",
+              "start": 0,
+              "end": 1,
+              "text": "今晚",
+              "jyutping": "gam1 maan5",
+              "english": "tonight",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s1-2",
+              "start": 1,
+              "end": 2,
+              "text": "我",
+              "jyutping": "ngo5",
+              "english": "I / me",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s2-3",
+              "start": 2,
+              "end": 3,
+              "text": "想",
+              "jyutping": "soeng2",
+              "english": "want to",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s3-4",
+              "start": 3,
+              "end": 4,
+              "text": "同",
+              "jyutping": "tung4",
+              "english": "with",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s4-5",
+              "start": 4,
+              "end": 5,
+              "text": "朋友",
+              "jyutping": "pang4 jau5",
+              "english": "a friend",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s5-6",
+              "start": 5,
+              "end": 6,
+              "text": "一齊",
+              "jyutping": "jat1 cai4",
+              "english": "together",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s6-7",
+              "start": 6,
+              "end": 7,
+              "text": "食飯",
+              "jyutping": "sik6 faan6",
+              "english": "eat a meal",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s7-8",
+              "start": 7,
+              "end": 8,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s0-8",
+              "start": 0,
+              "end": 8,
+              "text": "今晚我想同朋友一齊食飯。",
+              "jyutping": "gam1 maan5 ngo5 soeng2 tung4 pang4 jau5 jat1 cai4 sik6 faan6",
+              "english": "Tonight, I want to have dinner with a friend.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "今晚我想和朋友一起吃饭。",
+                "pinyin": "Jīnwǎn wǒ xiǎng hé péngyou yìqǐ chī fàn.",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "p.paragraph.v1.s2-7",
+              "start": 2,
+              "end": 7,
+              "text": "想同朋友一齊食飯",
+              "jyutping": "soeng2 tung4 pang4 jau5 jat1 cai4 sik6 faan6",
+              "english": "want to eat together with a friend",
+              "learningPointIDs": [
+                "want"
+              ],
+              "mandarin": {
+                "text": "想和朋友一起吃饭",
+                "pinyin": "xiǎng hé péngyou yìqǐ chī fàn",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "p.paragraph.v1.s8-9",
+              "start": 8,
+              "end": 9,
+              "text": "我哋",
+              "jyutping": "ngo5 dei6",
+              "english": "we / us",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s9-10",
+              "start": 9,
+              "end": 10,
+              "text": "好耐",
+              "jyutping": "hou2 noi6",
+              "english": "a long time",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s10-11",
+              "start": 10,
+              "end": 11,
+              "text": "冇見",
+              "jyutping": "mou5 gin3",
+              "english": "haven't seen each other",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s11-12",
+              "start": 11,
+              "end": 12,
+              "text": "喇",
+              "jyutping": "laa3",
+              "english": "particle marking the current situation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s12-13",
+              "start": 12,
+              "end": 13,
+              "text": "，",
+              "jyutping": "",
+              "english": "clause punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s13-14",
+              "start": 13,
+              "end": 14,
+              "text": "所以",
+              "jyutping": "so2 ji5",
+              "english": "so / therefore",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s14-15",
+              "start": 14,
+              "end": 15,
+              "text": "想",
+              "jyutping": "soeng2",
+              "english": "want to",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s15-16",
+              "start": 15,
+              "end": 16,
+              "text": "傾吓偈",
+              "jyutping": "king1 haa5 gai2",
+              "english": "have a chat",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s16-17",
+              "start": 16,
+              "end": 17,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s8-17",
+              "start": 8,
+              "end": 17,
+              "text": "我哋好耐冇見喇，所以想傾吓偈。",
+              "jyutping": "ngo5 dei6 hou2 noi6 mou5 gin3 laa3 so2 ji5 soeng2 king1 haa5 gai2",
+              "english": "We haven't seen each other for a long time, so we want to catch up.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "我们很久没见了，所以想聊聊天。",
+                "pinyin": "Wǒmen hěn jiǔ méi jiàn le, suǒyǐ xiǎng liáo liáo tiān.",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "p.paragraph.v1.s9-11",
+              "start": 9,
+              "end": 11,
+              "text": "好耐冇見",
+              "jyutping": "hou2 noi6 mou5 gin3",
+              "english": "haven't seen each other for a long time",
+              "learningPointIDs": [
+                "catchup"
+              ],
+              "mandarin": {
+                "text": "好久没见",
+                "pinyin": "hǎo jiǔ méi jiàn",
+                "status": "draft"
+              },
+              "explanation": "The implied participants are “we” in this sentence."
+            },
+            {
+              "id": "p.paragraph.v1.s8-12",
+              "start": 8,
+              "end": 12,
+              "text": "我哋好耐冇見喇",
+              "jyutping": "ngo5 dei6 hou2 noi6 mou5 gin3 laa3",
+              "english": "We haven't seen each other for a long time.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "我们好久没见了",
+                "pinyin": "wǒmen hǎo jiǔ méi jiàn le",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "p.paragraph.v1.s17-18",
+              "start": 17,
+              "end": 18,
+              "text": "佢",
+              "jyutping": "keoi5",
+              "english": "he / she (our friend here)",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s18-19",
+              "start": 18,
+              "end": 19,
+              "text": "六點",
+              "jyutping": "luk6 dim2",
+              "english": "six o'clock",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s19-20",
+              "start": 19,
+              "end": 20,
+              "text": "先",
+              "jyutping": "sin1",
+              "english": "only then / not until",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s20-21",
+              "start": 20,
+              "end": 21,
+              "text": "收工",
+              "jyutping": "sau1 gung1",
+              "english": "finish work",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s21-22",
+              "start": 21,
+              "end": 22,
+              "text": "，",
+              "jyutping": "",
+              "english": "clause punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s22-23",
+              "start": 22,
+              "end": 23,
+              "text": "我哋",
+              "jyutping": "ngo5 dei6",
+              "english": "we / us",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s23-24",
+              "start": 23,
+              "end": 24,
+              "text": "約咗",
+              "jyutping": "joek3 zo2",
+              "english": "have arranged to meet",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s24-25",
+              "start": 24,
+              "end": 25,
+              "text": "七點",
+              "jyutping": "cat1 dim2",
+              "english": "seven o'clock",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s25-26",
+              "start": 25,
+              "end": 26,
+              "text": "見",
+              "jyutping": "gin3",
+              "english": "meet / see each other",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s26-27",
+              "start": 26,
+              "end": 27,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s17-27",
+              "start": 17,
+              "end": 27,
+              "text": "佢六點先收工，我哋約咗七點見。",
+              "jyutping": "keoi5 luk6 dim2 sin1 sau1 gung1 ngo5 dei6 joek3 zo2 cat1 dim2 gin3",
+              "english": "My friend doesn't finish work until six, so we've arranged to meet at seven.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "朋友六点才下班，我们约好七点见。",
+                "pinyin": "Péngyou liù diǎn cái xiàbān, wǒmen yuē hǎo qī diǎn jiàn.",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "p.paragraph.v1.s27-28",
+              "start": 27,
+              "end": 28,
+              "text": "間",
+              "jyutping": "gaan1",
+              "english": "classifier for the restaurant",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s28-29",
+              "start": 28,
+              "end": 29,
+              "text": "餐廳",
+              "jyutping": "caan1 teng1",
+              "english": "restaurant",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s29-30",
+              "start": 29,
+              "end": 30,
+              "text": "喺",
+              "jyutping": "hai2",
+              "english": "at / located at",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s30-31",
+              "start": 30,
+              "end": 31,
+              "text": "我",
+              "jyutping": "ngo5",
+              "english": "I / me",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s31-32",
+              "start": 31,
+              "end": 32,
+              "text": "屋企",
+              "jyutping": "uk1 kei2",
+              "english": "home",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s32-33",
+              "start": 32,
+              "end": 33,
+              "text": "附近",
+              "jyutping": "fu6 gan6",
+              "english": "nearby",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s33-34",
+              "start": 33,
+              "end": 34,
+              "text": "，",
+              "jyutping": "",
+              "english": "clause punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s34-35",
+              "start": 34,
+              "end": 35,
+              "text": "行",
+              "jyutping": "haang4",
+              "english": "walk",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s35-36",
+              "start": 35,
+              "end": 36,
+              "text": "幾分鐘",
+              "jyutping": "gei2 fan1 zung1",
+              "english": "a few minutes",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s36-37",
+              "start": 36,
+              "end": 37,
+              "text": "就",
+              "jyutping": "zau6",
+              "english": "then / as a result",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s37-38",
+              "start": 37,
+              "end": 38,
+              "text": "到",
+              "jyutping": "dou3",
+              "english": "arrive",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s38-39",
+              "start": 38,
+              "end": 39,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s27-39",
+              "start": 27,
+              "end": 39,
+              "text": "間餐廳喺我屋企附近，行幾分鐘就到。",
+              "jyutping": "gaan1 caan1 teng1 hai2 ngo5 uk1 kei2 fu6 gan6 haang4 gei2 fan1 zung1 zau6 dou3",
+              "english": "The restaurant is near my home; it's only a few minutes' walk away.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "餐厅就在我家附近，走几分钟就到了。",
+                "pinyin": "Cāntīng jiù zài wǒ jiā fùjìn, zǒu jǐ fēnzhōng jiù dào le.",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "p.paragraph.v1.s39-40",
+              "start": 39,
+              "end": 40,
+              "text": "食完飯",
+              "jyutping": "sik6 jyun4 faan6",
+              "english": "after finishing the meal",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s40-41",
+              "start": 40,
+              "end": 41,
+              "text": "，",
+              "jyutping": "",
+              "english": "clause punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s41-42",
+              "start": 41,
+              "end": 42,
+              "text": "如果",
+              "jyutping": "jyu4 gwo2",
+              "english": "if",
+              "learningPointIDs": [
+                "condition"
+              ],
+              "mandarin": {
+                "text": "如果",
+                "pinyin": "rúguǒ",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "p.paragraph.v1.s42-43",
+              "start": 42,
+              "end": 43,
+              "text": "仲有",
+              "jyutping": "zung6 jau5",
+              "english": "still have",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s43-44",
+              "start": 43,
+              "end": 44,
+              "text": "時間",
+              "jyutping": "si4 gaan3",
+              "english": "time",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s44-45",
+              "start": 44,
+              "end": 45,
+              "text": "，",
+              "jyutping": "",
+              "english": "clause punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s45-46",
+              "start": 45,
+              "end": 46,
+              "text": "我哋",
+              "jyutping": "ngo5 dei6",
+              "english": "we / us",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s46-47",
+              "start": 46,
+              "end": 47,
+              "text": "就",
+              "jyutping": "zau6",
+              "english": "then (the result of the condition)",
+              "learningPointIDs": [
+                "condition"
+              ],
+              "mandarin": {
+                "text": "就",
+                "pinyin": "jiù",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "p.paragraph.v1.s47-48",
+              "start": 47,
+              "end": 48,
+              "text": "去",
+              "jyutping": "heoi3",
+              "english": "go",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s48-49",
+              "start": 48,
+              "end": 49,
+              "text": "飲杯茶",
+              "jyutping": "jam2 bui1 caa4",
+              "english": "have a cup of tea",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s49-50",
+              "start": 49,
+              "end": 50,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "p.paragraph.v1.s39-50",
+              "start": 39,
+              "end": 50,
+              "text": "食完飯，如果仲有時間，我哋就去飲杯茶。",
+              "jyutping": "sik6 jyun4 faan6 jyu4 gwo2 zung6 jau5 si4 gaan3 ngo5 dei6 zau6 heoi3 jam2 bui1 caa4",
+              "english": "After dinner, if we still have time, we'll go for a cup of tea.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "吃完饭，如果还有时间，我们就去喝杯茶。",
+                "pinyin": "Chī wán fàn, rúguǒ hái yǒu shíjiān, wǒmen jiù qù hē bēi chá.",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "p.paragraph.v1.s0-50",
+              "start": 0,
+              "end": 50,
+              "text": "今晚我想同朋友一齊食飯。我哋好耐冇見喇，所以想傾吓偈。佢六點先收工，我哋約咗七點見。間餐廳喺我屋企附近，行幾分鐘就到。食完飯，如果仲有時間，我哋就去飲杯茶。",
+              "jyutping": "gam1 maan5 ngo5 soeng2 tung4 pang4 jau5 jat1 cai4 sik6 faan6 ngo5 dei6 hou2 noi6 mou5 gin3 laa3 so2 ji5 soeng2 king1 haa5 gai2 keoi5 luk6 dim2 sin1 sau1 gung1 ngo5 dei6 joek3 zo2 cat1 dim2 gin3 gaan1 caan1 teng1 hai2 ngo5 uk1 kei2 fu6 gan6 haang4 gei2 fan1 zung1 zau6 dou3 sik6 jyun4 faan6 jyu4 gwo2 zung6 jau5 si4 gaan3 ngo5 dei6 zau6 heoi3 jam2 bui1 caa4",
+              "english": "Tonight, I want to have dinner with a friend. We haven't seen each other for a long time, so we want to catch up. My friend doesn't finish work until six, so we've arranged to meet at seven. The restaurant is near my home; it's only a few minutes' walk away. After dinner, if we still have time, we'll go for a cup of tea.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "今晚我想和朋友一起吃饭。我们很久没见了，所以想聊聊天。朋友六点才下班，我们约好七点见。餐厅就在我家附近，走几分钟就到了。吃完饭，如果还有时间，我们就去喝杯茶。",
+                "pinyin": "Jīnwǎn wǒ xiǎng hé péngyou yìqǐ chī fàn. Wǒmen hěn jiǔ méi jiàn le, suǒyǐ xiǎng liáo liáo tiān. Péngyou liù diǎn cái xiàbān, wǒmen yuē hǎo qī diǎn jiàn. Cāntīng jiù zài wǒ jiā fùjìn, zǒu jǐ fēnzhōng jiù dào le. Chī wán fàn, rúguǒ hái yǒu shíjiān, wǒmen jiù qù hē bēi chá.",
+                "status": "draft"
+              }
+            }
+          ]
+        }
+      ],
+      "learningPoints": [
+        {
+          "id": "meal",
+          "category": "vocabulary",
+          "expression": "食飯",
+          "meaning": "eat a meal",
+          "explanation": "A common spoken expression for having a meal."
+        },
+        {
+          "id": "together",
+          "category": "phrase",
+          "expression": "一齊",
+          "meaning": "together",
+          "explanation": "Place before the shared activity."
+        },
+        {
+          "id": "want",
+          "category": "grammar",
+          "expression": "想同朋友…",
+          "meaning": "want to … with a friend",
+          "explanation": "想 expresses a wish; 同 introduces the companion."
+        },
+        {
+          "id": "catchup",
+          "category": "phrase",
+          "expression": "好耐冇見",
+          "meaning": "not have seen each other for a long time",
+          "explanation": "The people involved are understood from the context."
+        },
+        {
+          "id": "condition",
+          "category": "grammar",
+          "expression": "如果…就…",
+          "meaning": "if … then …",
+          "explanation": "A condition followed by a result; these are separate occurrences, not one word."
+        },
+        {
+          "id": "suggest",
+          "category": "grammar",
+          "expression": "不如…啦",
+          "meaning": "how about …",
+          "explanation": "A friendly suggestion rather than an order."
+        },
+        {
+          "id": "finish",
+          "category": "vocabulary",
+          "expression": "收工",
+          "meaning": "finish work",
+          "explanation": "六點先收工 means not finishing until six."
+        },
+        {
+          "id": "place",
+          "category": "vocabulary",
+          "expression": "喺邊度等",
+          "meaning": "where to meet",
+          "explanation": "喺 introduces a location; 邊度 asks where."
+        },
+        {
+          "id": "seat",
+          "category": "colloquial",
+          "expression": "霸位",
+          "meaning": "save a seat / get a table",
+          "explanation": "Colloquial and situation-dependent; use considerately."
+        },
+        {
+          "id": "question",
+          "category": "vocabulary",
+          "expression": "乜嘢",
+          "meaning": "what",
+          "explanation": "Used here to ask what the other person wants to eat."
+        }
+      ],
+      "metadata": {
+        "source": "Bundled P0 author draft based on PROJECT_SPEC.md examples; not native-speaker validated.",
+        "promptVersion": "fixture-1",
+        "validationStatus": "draft"
+      },
+      "stages": [
+        {
+          "id": "p.1",
+          "kind": "word",
+          "title": "One useful word",
+          "unitIDs": [
+            "meal.v1"
+          ],
+          "newLearningPointIDs": [
+            "meal"
+          ]
+        },
+        {
+          "id": "p.2",
+          "kind": "phrase",
+          "title": "Build a phrase",
+          "unitIDs": [
+            "together.v1"
+          ],
+          "newLearningPointIDs": [
+            "together"
+          ]
+        },
+        {
+          "id": "p.3",
+          "kind": "sentence",
+          "title": "Say what you want",
+          "unitIDs": [
+            "p.s1.v1"
+          ],
+          "newLearningPointIDs": [
+            "want"
+          ]
+        },
+        {
+          "id": "p.4",
+          "kind": "connected",
+          "title": "Add a reason",
+          "unitIDs": [
+            "p.connected.v1"
+          ],
+          "newLearningPointIDs": [
+            "catchup"
+          ]
+        },
+        {
+          "id": "p.5",
+          "kind": "paragraph",
+          "title": "One complete paragraph",
+          "unitIDs": [
+            "p.paragraph.v1"
+          ],
+          "newLearningPointIDs": [
+            "condition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dinner.dialogue.v1",
+      "schemaVersion": 1,
+      "revision": 1,
+      "mode": "dialogue",
+      "title": "Let’s make dinner plans",
+      "topic": "Making dinner plans",
+      "difficulty": "Everyday conversation",
+      "seedUnitID": "meal.v1",
+      "units": [
+        {
+          "id": "meal.v1",
+          "kind": "word",
+          "text": "食飯",
+          "jyutping": "sik6 faan6",
+          "english": "eat a meal",
+          "mandarin": {
+            "text": "吃饭",
+            "pinyin": "chī fàn",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "meal.v1.t0",
+              "text": "食飯",
+              "jyutping": "sik6 faan6",
+              "gloss": "eat a meal"
+            }
+          ],
+          "spans": [
+            {
+              "id": "meal.v1.s0-1",
+              "start": 0,
+              "end": 1,
+              "text": "食飯",
+              "jyutping": "sik6 faan6",
+              "english": "eat a meal",
+              "learningPointIDs": [
+                "meal"
+              ],
+              "mandarin": {
+                "text": "吃饭",
+                "pinyin": "chī fàn",
+                "status": "draft"
+              }
+            }
+          ]
+        },
+        {
+          "id": "together.v1",
+          "kind": "phrase",
+          "text": "一齊食飯",
+          "jyutping": "jat1 cai4 sik6 faan6",
+          "english": "eat together",
+          "mandarin": {
+            "text": "一起吃饭",
+            "pinyin": "yìqǐ chī fàn",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "together.v1.t0",
+              "text": "一齊",
+              "jyutping": "jat1 cai4",
+              "gloss": "together"
+            },
+            {
+              "id": "together.v1.t1",
+              "text": "食飯",
+              "jyutping": "sik6 faan6",
+              "gloss": "eat a meal"
+            }
+          ],
+          "spans": [
+            {
+              "id": "together.v1.s0-1",
+              "start": 0,
+              "end": 1,
+              "text": "一齊",
+              "jyutping": "jat1 cai4",
+              "english": "together",
+              "learningPointIDs": [
+                "together"
+              ],
+              "mandarin": {
+                "text": "一起",
+                "pinyin": "yìqǐ",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "together.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "食飯",
+              "jyutping": "sik6 faan6",
+              "english": "eat a meal",
+              "learningPointIDs": []
+            },
+            {
+              "id": "together.v1.s0-2",
+              "start": 0,
+              "end": 2,
+              "text": "一齊食飯",
+              "jyutping": "jat1 cai4 sik6 faan6",
+              "english": "eat together",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "一起吃饭",
+                "pinyin": "yìqǐ chī fàn",
+                "status": "draft"
+              }
+            }
+          ]
+        },
+        {
+          "id": "d.a1.v1",
+          "kind": "turn",
+          "text": "今晚一齊食飯呀？",
+          "jyutping": "gam1 maan5 jat1 cai4 sik6 faan6 aa3",
+          "english": "Shall we have dinner together tonight?",
+          "mandarin": {
+            "text": "今晚一起吃饭吗？",
+            "pinyin": "Jīnwǎn yìqǐ chī fàn ma?",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "d.a1.v1.t0",
+              "text": "今晚",
+              "jyutping": "gam1 maan5",
+              "gloss": "tonight"
+            },
+            {
+              "id": "d.a1.v1.t1",
+              "text": "一齊",
+              "jyutping": "jat1 cai4",
+              "gloss": "together"
+            },
+            {
+              "id": "d.a1.v1.t2",
+              "text": "食飯",
+              "jyutping": "sik6 faan6",
+              "gloss": "eat a meal"
+            },
+            {
+              "id": "d.a1.v1.t3",
+              "text": "呀",
+              "jyutping": "aa3",
+              "gloss": "friendly question or response particle here"
+            },
+            {
+              "id": "d.a1.v1.t4",
+              "text": "？",
+              "jyutping": "",
+              "gloss": "question punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "d.a1.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "今晚",
+              "jyutping": "gam1 maan5",
+              "english": "tonight",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a1.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "一齊",
+              "jyutping": "jat1 cai4",
+              "english": "together",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a1.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "食飯",
+              "jyutping": "sik6 faan6",
+              "english": "eat a meal",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a1.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "呀",
+              "jyutping": "aa3",
+              "english": "friendly question or response particle here",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a1.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "？",
+              "jyutping": "",
+              "english": "question punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a1.v1.s0-5",
+              "start": 0,
+              "end": 5,
+              "text": "今晚一齊食飯呀？",
+              "jyutping": "gam1 maan5 jat1 cai4 sik6 faan6 aa3",
+              "english": "Shall we have dinner together tonight?",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "今晚一起吃饭吗？",
+                "pinyin": "Jīnwǎn yìqǐ chī fàn ma?",
+                "status": "draft"
+              }
+            }
+          ],
+          "speakerID": "A"
+        },
+        {
+          "id": "d.b1.v1",
+          "kind": "turn",
+          "text": "好呀，你想食乜嘢？",
+          "jyutping": "hou2 aa3 nei5 soeng2 sik6 mat1 je5",
+          "english": "Sure. What would you like to eat?",
+          "mandarin": {
+            "text": "好啊，你想吃什么？",
+            "pinyin": "Hǎo a, nǐ xiǎng chī shénme?",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "d.b1.v1.t0",
+              "text": "好呀",
+              "jyutping": "hou2 aa3",
+              "gloss": "sure / sounds good"
+            },
+            {
+              "id": "d.b1.v1.t1",
+              "text": "，",
+              "jyutping": "",
+              "gloss": "clause punctuation"
+            },
+            {
+              "id": "d.b1.v1.t2",
+              "text": "你",
+              "jyutping": "nei5",
+              "gloss": "you"
+            },
+            {
+              "id": "d.b1.v1.t3",
+              "text": "想",
+              "jyutping": "soeng2",
+              "gloss": "want to"
+            },
+            {
+              "id": "d.b1.v1.t4",
+              "text": "食",
+              "jyutping": "sik6",
+              "gloss": "eat"
+            },
+            {
+              "id": "d.b1.v1.t5",
+              "text": "乜嘢",
+              "jyutping": "mat1 je5",
+              "gloss": "what"
+            },
+            {
+              "id": "d.b1.v1.t6",
+              "text": "？",
+              "jyutping": "",
+              "gloss": "question punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "d.b1.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "好呀",
+              "jyutping": "hou2 aa3",
+              "english": "sure / sounds good",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b1.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "，",
+              "jyutping": "",
+              "english": "clause punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b1.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "你",
+              "jyutping": "nei5",
+              "english": "you",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b1.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "想",
+              "jyutping": "soeng2",
+              "english": "want to",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b1.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "食",
+              "jyutping": "sik6",
+              "english": "eat",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b1.v1.s5-6",
+              "start": 5,
+              "end": 6,
+              "text": "乜嘢",
+              "jyutping": "mat1 je5",
+              "english": "what (food)",
+              "learningPointIDs": [
+                "question"
+              ],
+              "mandarin": {
+                "text": "什么",
+                "pinyin": "shénme",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "d.b1.v1.s6",
+              "start": 6,
+              "end": 7,
+              "text": "？",
+              "jyutping": "",
+              "english": "question punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b1.v1.s0-7",
+              "start": 0,
+              "end": 7,
+              "text": "好呀，你想食乜嘢？",
+              "jyutping": "hou2 aa3 nei5 soeng2 sik6 mat1 je5",
+              "english": "Sure. What would you like to eat?",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "好啊，你想吃什么？",
+                "pinyin": "Hǎo a, nǐ xiǎng chī shénme?",
+                "status": "draft"
+              }
+            }
+          ],
+          "speakerID": "B"
+        },
+        {
+          "id": "d.a2.v1",
+          "kind": "turn",
+          "text": "不如食牛肉麵啦。",
+          "jyutping": "bat1 jyu4 sik6 ngau4 juk6 min6 laa1",
+          "english": "How about beef noodles?",
+          "mandarin": {
+            "text": "不如吃牛肉面吧。",
+            "pinyin": "Bùrú chī niúròu miàn ba.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "d.a2.v1.t0",
+              "text": "不如",
+              "jyutping": "bat1 jyu4",
+              "gloss": "how about"
+            },
+            {
+              "id": "d.a2.v1.t1",
+              "text": "食",
+              "jyutping": "sik6",
+              "gloss": "eat"
+            },
+            {
+              "id": "d.a2.v1.t2",
+              "text": "牛肉麵",
+              "jyutping": "ngau4 juk6 min6",
+              "gloss": "beef noodles"
+            },
+            {
+              "id": "d.a2.v1.t3",
+              "text": "啦",
+              "jyutping": "laa1",
+              "gloss": "suggestion or settling-a-plan particle here"
+            },
+            {
+              "id": "d.a2.v1.t4",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "d.a2.v1.s0-1",
+              "start": 0,
+              "end": 1,
+              "text": "不如",
+              "jyutping": "bat1 jyu4",
+              "english": "how about",
+              "learningPointIDs": [
+                "suggest"
+              ],
+              "mandarin": {
+                "text": "不如",
+                "pinyin": "bùrú",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "d.a2.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "食",
+              "jyutping": "sik6",
+              "english": "eat",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a2.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "牛肉麵",
+              "jyutping": "ngau4 juk6 min6",
+              "english": "beef noodles",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a2.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "啦",
+              "jyutping": "laa1",
+              "english": "suggestion or settling-a-plan particle here",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a2.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a2.v1.s0-5",
+              "start": 0,
+              "end": 5,
+              "text": "不如食牛肉麵啦。",
+              "jyutping": "bat1 jyu4 sik6 ngau4 juk6 min6 laa1",
+              "english": "How about beef noodles?",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "不如吃牛肉面吧。",
+                "pinyin": "Bùrú chī niúròu miàn ba.",
+                "status": "draft"
+              }
+            }
+          ],
+          "speakerID": "A"
+        },
+        {
+          "id": "d.b2.v1",
+          "kind": "turn",
+          "text": "好喎，我都好耐冇食喇。",
+          "jyutping": "hou2 wo3 ngo5 dou1 hou2 noi6 mou5 sik6 laa3",
+          "english": "Sounds good. I haven't had them in ages either.",
+          "mandarin": {
+            "text": "好啊，我也很久没吃了。",
+            "pinyin": "Hǎo a, wǒ yě hěn jiǔ méi chī le.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "d.b2.v1.t0",
+              "text": "好喎",
+              "jyutping": "hou2 wo3",
+              "gloss": "that sounds good"
+            },
+            {
+              "id": "d.b2.v1.t1",
+              "text": "，",
+              "jyutping": "",
+              "gloss": "clause punctuation"
+            },
+            {
+              "id": "d.b2.v1.t2",
+              "text": "我",
+              "jyutping": "ngo5",
+              "gloss": "I / me"
+            },
+            {
+              "id": "d.b2.v1.t3",
+              "text": "都",
+              "jyutping": "dou1",
+              "gloss": "also"
+            },
+            {
+              "id": "d.b2.v1.t4",
+              "text": "好耐",
+              "jyutping": "hou2 noi6",
+              "gloss": "a long time"
+            },
+            {
+              "id": "d.b2.v1.t5",
+              "text": "冇食",
+              "jyutping": "mou5 sik6",
+              "gloss": "haven't eaten it"
+            },
+            {
+              "id": "d.b2.v1.t6",
+              "text": "喇",
+              "jyutping": "laa3",
+              "gloss": "particle marking the current situation"
+            },
+            {
+              "id": "d.b2.v1.t7",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "d.b2.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "好喎",
+              "jyutping": "hou2 wo3",
+              "english": "that sounds good",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b2.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "，",
+              "jyutping": "",
+              "english": "clause punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b2.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "我",
+              "jyutping": "ngo5",
+              "english": "I / me",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b2.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "都",
+              "jyutping": "dou1",
+              "english": "also",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b2.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "好耐",
+              "jyutping": "hou2 noi6",
+              "english": "a long time",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b2.v1.s5",
+              "start": 5,
+              "end": 6,
+              "text": "冇食",
+              "jyutping": "mou5 sik6",
+              "english": "haven't eaten it",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b2.v1.s6",
+              "start": 6,
+              "end": 7,
+              "text": "喇",
+              "jyutping": "laa3",
+              "english": "particle marking the current situation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b2.v1.s7",
+              "start": 7,
+              "end": 8,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b2.v1.s0-8",
+              "start": 0,
+              "end": 8,
+              "text": "好喎，我都好耐冇食喇。",
+              "jyutping": "hou2 wo3 ngo5 dou1 hou2 noi6 mou5 sik6 laa3",
+              "english": "Sounds good. I haven't had them in ages either.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "好啊，我也很久没吃了。",
+                "pinyin": "Hǎo a, wǒ yě hěn jiǔ méi chī le.",
+                "status": "draft"
+              }
+            }
+          ],
+          "speakerID": "B"
+        },
+        {
+          "id": "d.a3.v1",
+          "kind": "turn",
+          "text": "你幾點收工呀？",
+          "jyutping": "nei5 gei2 dim2 sau1 gung1 aa3",
+          "english": "What time do you finish work?",
+          "mandarin": {
+            "text": "你几点下班？",
+            "pinyin": "Nǐ jǐ diǎn xiàbān?",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "d.a3.v1.t0",
+              "text": "你",
+              "jyutping": "nei5",
+              "gloss": "you"
+            },
+            {
+              "id": "d.a3.v1.t1",
+              "text": "幾點",
+              "jyutping": "gei2 dim2",
+              "gloss": "what time"
+            },
+            {
+              "id": "d.a3.v1.t2",
+              "text": "收工",
+              "jyutping": "sau1 gung1",
+              "gloss": "finish work"
+            },
+            {
+              "id": "d.a3.v1.t3",
+              "text": "呀",
+              "jyutping": "aa3",
+              "gloss": "friendly question or response particle here"
+            },
+            {
+              "id": "d.a3.v1.t4",
+              "text": "？",
+              "jyutping": "",
+              "gloss": "question punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "d.a3.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "你",
+              "jyutping": "nei5",
+              "english": "you",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a3.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "幾點",
+              "jyutping": "gei2 dim2",
+              "english": "what time",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a3.v1.s2-3",
+              "start": 2,
+              "end": 3,
+              "text": "收工",
+              "jyutping": "sau1 gung1",
+              "english": "finish work",
+              "learningPointIDs": [
+                "finish"
+              ],
+              "mandarin": {
+                "text": "下班",
+                "pinyin": "xiàbān",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "d.a3.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "呀",
+              "jyutping": "aa3",
+              "english": "friendly question or response particle here",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a3.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "？",
+              "jyutping": "",
+              "english": "question punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a3.v1.s0-5",
+              "start": 0,
+              "end": 5,
+              "text": "你幾點收工呀？",
+              "jyutping": "nei5 gei2 dim2 sau1 gung1 aa3",
+              "english": "What time do you finish work?",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "你几点下班？",
+                "pinyin": "Nǐ jǐ diǎn xiàbān?",
+                "status": "draft"
+              }
+            }
+          ],
+          "speakerID": "A"
+        },
+        {
+          "id": "d.b3.v1",
+          "kind": "turn",
+          "text": "我六點先收工。",
+          "jyutping": "ngo5 luk6 dim2 sin1 sau1 gung1",
+          "english": "I don't finish until six.",
+          "mandarin": {
+            "text": "我六点才下班。",
+            "pinyin": "Wǒ liù diǎn cái xiàbān.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "d.b3.v1.t0",
+              "text": "我",
+              "jyutping": "ngo5",
+              "gloss": "I / me"
+            },
+            {
+              "id": "d.b3.v1.t1",
+              "text": "六點",
+              "jyutping": "luk6 dim2",
+              "gloss": "six o'clock"
+            },
+            {
+              "id": "d.b3.v1.t2",
+              "text": "先",
+              "jyutping": "sin1",
+              "gloss": "only then / not until"
+            },
+            {
+              "id": "d.b3.v1.t3",
+              "text": "收工",
+              "jyutping": "sau1 gung1",
+              "gloss": "finish work"
+            },
+            {
+              "id": "d.b3.v1.t4",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "d.b3.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "我",
+              "jyutping": "ngo5",
+              "english": "I / me",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b3.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "六點",
+              "jyutping": "luk6 dim2",
+              "english": "six o'clock",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b3.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "先",
+              "jyutping": "sin1",
+              "english": "only then / not until",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b3.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "收工",
+              "jyutping": "sau1 gung1",
+              "english": "finish work",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b3.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b3.v1.s0-5",
+              "start": 0,
+              "end": 5,
+              "text": "我六點先收工。",
+              "jyutping": "ngo5 luk6 dim2 sin1 sau1 gung1",
+              "english": "I don't finish until six.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "我六点才下班。",
+                "pinyin": "Wǒ liù diǎn cái xiàbān.",
+                "status": "draft"
+              }
+            }
+          ],
+          "speakerID": "B"
+        },
+        {
+          "id": "d.a4.v1",
+          "kind": "turn",
+          "text": "咁我哋約七點啦。",
+          "jyutping": "gam2 ngo5 dei6 joek3 cat1 dim2 laa1",
+          "english": "Then let's meet at seven.",
+          "mandarin": {
+            "text": "那我们约七点吧。",
+            "pinyin": "Nà wǒmen yuē qī diǎn ba.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "d.a4.v1.t0",
+              "text": "咁",
+              "jyutping": "gam2",
+              "gloss": "in that case / then"
+            },
+            {
+              "id": "d.a4.v1.t1",
+              "text": "我哋",
+              "jyutping": "ngo5 dei6",
+              "gloss": "we / us"
+            },
+            {
+              "id": "d.a4.v1.t2",
+              "text": "約",
+              "jyutping": "joek3",
+              "gloss": "arrange to meet"
+            },
+            {
+              "id": "d.a4.v1.t3",
+              "text": "七點",
+              "jyutping": "cat1 dim2",
+              "gloss": "seven o'clock"
+            },
+            {
+              "id": "d.a4.v1.t4",
+              "text": "啦",
+              "jyutping": "laa1",
+              "gloss": "suggestion or settling-a-plan particle here"
+            },
+            {
+              "id": "d.a4.v1.t5",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "d.a4.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "咁",
+              "jyutping": "gam2",
+              "english": "in that case / then",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a4.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "我哋",
+              "jyutping": "ngo5 dei6",
+              "english": "we / us",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a4.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "約",
+              "jyutping": "joek3",
+              "english": "arrange to meet",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a4.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "七點",
+              "jyutping": "cat1 dim2",
+              "english": "seven o'clock",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a4.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "啦",
+              "jyutping": "laa1",
+              "english": "suggestion or settling-a-plan particle here",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a4.v1.s5",
+              "start": 5,
+              "end": 6,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a4.v1.s0-6",
+              "start": 0,
+              "end": 6,
+              "text": "咁我哋約七點啦。",
+              "jyutping": "gam2 ngo5 dei6 joek3 cat1 dim2 laa1",
+              "english": "Then let's meet at seven.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "那我们约七点吧。",
+                "pinyin": "Nà wǒmen yuē qī diǎn ba.",
+                "status": "draft"
+              }
+            }
+          ],
+          "speakerID": "A"
+        },
+        {
+          "id": "d.b4.v1",
+          "kind": "turn",
+          "text": "七點喺邊度等呀？",
+          "jyutping": "cat1 dim2 hai2 bin1 dou6 dang2 aa3",
+          "english": "Where shall we meet at seven?",
+          "mandarin": {
+            "text": "七点在哪里等？",
+            "pinyin": "Qī diǎn zài nǎlǐ děng?",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "d.b4.v1.t0",
+              "text": "七點",
+              "jyutping": "cat1 dim2",
+              "gloss": "seven o'clock"
+            },
+            {
+              "id": "d.b4.v1.t1",
+              "text": "喺",
+              "jyutping": "hai2",
+              "gloss": "at / located at"
+            },
+            {
+              "id": "d.b4.v1.t2",
+              "text": "邊度",
+              "jyutping": "bin1 dou6",
+              "gloss": "where"
+            },
+            {
+              "id": "d.b4.v1.t3",
+              "text": "等",
+              "jyutping": "dang2",
+              "gloss": "wait / meet up"
+            },
+            {
+              "id": "d.b4.v1.t4",
+              "text": "呀",
+              "jyutping": "aa3",
+              "gloss": "friendly question or response particle here"
+            },
+            {
+              "id": "d.b4.v1.t5",
+              "text": "？",
+              "jyutping": "",
+              "gloss": "question punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "d.b4.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "七點",
+              "jyutping": "cat1 dim2",
+              "english": "seven o'clock",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b4.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "喺",
+              "jyutping": "hai2",
+              "english": "at / located at",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b4.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "邊度",
+              "jyutping": "bin1 dou6",
+              "english": "where",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b4.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "等",
+              "jyutping": "dang2",
+              "english": "wait / meet up",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b4.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "呀",
+              "jyutping": "aa3",
+              "english": "friendly question or response particle here",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b4.v1.s5",
+              "start": 5,
+              "end": 6,
+              "text": "？",
+              "jyutping": "",
+              "english": "question punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b4.v1.s0-6",
+              "start": 0,
+              "end": 6,
+              "text": "七點喺邊度等呀？",
+              "jyutping": "cat1 dim2 hai2 bin1 dou6 dang2 aa3",
+              "english": "Where shall we meet at seven?",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "七点在哪里等？",
+                "pinyin": "Qī diǎn zài nǎlǐ děng?",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "d.b4.v1.s1-4",
+              "start": 1,
+              "end": 4,
+              "text": "喺邊度等",
+              "jyutping": "hai2 bin1 dou6 dang2",
+              "english": "where to meet",
+              "learningPointIDs": [
+                "place"
+              ],
+              "mandarin": {
+                "text": "在哪里等",
+                "pinyin": "zài nǎlǐ děng",
+                "status": "draft"
+              }
+            }
+          ],
+          "speakerID": "B"
+        },
+        {
+          "id": "d.a5.v1",
+          "kind": "turn",
+          "text": "喺你屋企附近嗰間餐廳門口等啦。",
+          "jyutping": "hai2 nei5 uk1 kei2 fu6 gan6 go2 gaan1 caan1 teng1 mun4 hau2 dang2 laa1",
+          "english": "Let's meet outside that restaurant near your home.",
+          "mandarin": {
+            "text": "在你家附近那家餐厅门口等吧。",
+            "pinyin": "Zài nǐ jiā fùjìn nà jiā cāntīng ménkǒu děng ba.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "d.a5.v1.t0",
+              "text": "喺",
+              "jyutping": "hai2",
+              "gloss": "at / located at"
+            },
+            {
+              "id": "d.a5.v1.t1",
+              "text": "你",
+              "jyutping": "nei5",
+              "gloss": "you"
+            },
+            {
+              "id": "d.a5.v1.t2",
+              "text": "屋企",
+              "jyutping": "uk1 kei2",
+              "gloss": "home"
+            },
+            {
+              "id": "d.a5.v1.t3",
+              "text": "附近",
+              "jyutping": "fu6 gan6",
+              "gloss": "nearby"
+            },
+            {
+              "id": "d.a5.v1.t4",
+              "text": "嗰間",
+              "jyutping": "go2 gaan1",
+              "gloss": "that place (restaurant)"
+            },
+            {
+              "id": "d.a5.v1.t5",
+              "text": "餐廳",
+              "jyutping": "caan1 teng1",
+              "gloss": "restaurant"
+            },
+            {
+              "id": "d.a5.v1.t6",
+              "text": "門口",
+              "jyutping": "mun4 hau2",
+              "gloss": "entrance"
+            },
+            {
+              "id": "d.a5.v1.t7",
+              "text": "等",
+              "jyutping": "dang2",
+              "gloss": "wait / meet up"
+            },
+            {
+              "id": "d.a5.v1.t8",
+              "text": "啦",
+              "jyutping": "laa1",
+              "gloss": "suggestion or settling-a-plan particle here"
+            },
+            {
+              "id": "d.a5.v1.t9",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "d.a5.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "喺",
+              "jyutping": "hai2",
+              "english": "at / located at",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a5.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "你",
+              "jyutping": "nei5",
+              "english": "you",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a5.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "屋企",
+              "jyutping": "uk1 kei2",
+              "english": "home",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a5.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "附近",
+              "jyutping": "fu6 gan6",
+              "english": "nearby",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a5.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "嗰間",
+              "jyutping": "go2 gaan1",
+              "english": "that place (restaurant)",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a5.v1.s5",
+              "start": 5,
+              "end": 6,
+              "text": "餐廳",
+              "jyutping": "caan1 teng1",
+              "english": "restaurant",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a5.v1.s6",
+              "start": 6,
+              "end": 7,
+              "text": "門口",
+              "jyutping": "mun4 hau2",
+              "english": "entrance",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a5.v1.s7",
+              "start": 7,
+              "end": 8,
+              "text": "等",
+              "jyutping": "dang2",
+              "english": "wait / meet up",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a5.v1.s8",
+              "start": 8,
+              "end": 9,
+              "text": "啦",
+              "jyutping": "laa1",
+              "english": "suggestion or settling-a-plan particle here",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a5.v1.s9",
+              "start": 9,
+              "end": 10,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a5.v1.s0-10",
+              "start": 0,
+              "end": 10,
+              "text": "喺你屋企附近嗰間餐廳門口等啦。",
+              "jyutping": "hai2 nei5 uk1 kei2 fu6 gan6 go2 gaan1 caan1 teng1 mun4 hau2 dang2 laa1",
+              "english": "Let's meet outside that restaurant near your home.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "在你家附近那家餐厅门口等吧。",
+                "pinyin": "Zài nǐ jiā fùjìn nà jiā cāntīng ménkǒu děng ba.",
+                "status": "draft"
+              }
+            }
+          ],
+          "speakerID": "A"
+        },
+        {
+          "id": "d.b5.v1",
+          "kind": "turn",
+          "text": "即係上次嗰間？",
+          "jyutping": "zik1 hai6 soeng6 ci3 go2 gaan1",
+          "english": "You mean the one we went to last time?",
+          "mandarin": {
+            "text": "就是上次那家吗？",
+            "pinyin": "Jiù shì shàng cì nà jiā ma?",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "d.b5.v1.t0",
+              "text": "即係",
+              "jyutping": "zik1 hai6",
+              "gloss": "you mean / that is"
+            },
+            {
+              "id": "d.b5.v1.t1",
+              "text": "上次",
+              "jyutping": "soeng6 ci3",
+              "gloss": "last time"
+            },
+            {
+              "id": "d.b5.v1.t2",
+              "text": "嗰間",
+              "jyutping": "go2 gaan1",
+              "gloss": "that place (restaurant)"
+            },
+            {
+              "id": "d.b5.v1.t3",
+              "text": "？",
+              "jyutping": "",
+              "gloss": "question punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "d.b5.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "即係",
+              "jyutping": "zik1 hai6",
+              "english": "you mean / that is",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b5.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "上次",
+              "jyutping": "soeng6 ci3",
+              "english": "last time",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b5.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "嗰間",
+              "jyutping": "go2 gaan1",
+              "english": "that place (restaurant)",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b5.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "？",
+              "jyutping": "",
+              "english": "question punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b5.v1.s0-4",
+              "start": 0,
+              "end": 4,
+              "text": "即係上次嗰間？",
+              "jyutping": "zik1 hai6 soeng6 ci3 go2 gaan1",
+              "english": "You mean the one we went to last time?",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "就是上次那家吗？",
+                "pinyin": "Jiù shì shàng cì nà jiā ma?",
+                "status": "draft"
+              }
+            }
+          ],
+          "speakerID": "B"
+        },
+        {
+          "id": "d.a6.v1",
+          "kind": "turn",
+          "text": "係呀，就係嗰間。",
+          "jyutping": "hai6 aa3 zau6 hai6 go2 gaan1",
+          "english": "Yes, that's the one.",
+          "mandarin": {
+            "text": "对，就是那家。",
+            "pinyin": "Duì, jiù shì nà jiā.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "d.a6.v1.t0",
+              "text": "係呀",
+              "jyutping": "hai6 aa3",
+              "gloss": "yes, that's right"
+            },
+            {
+              "id": "d.a6.v1.t1",
+              "text": "，",
+              "jyutping": "",
+              "gloss": "clause punctuation"
+            },
+            {
+              "id": "d.a6.v1.t2",
+              "text": "就係",
+              "jyutping": "zau6 hai6",
+              "gloss": "is exactly"
+            },
+            {
+              "id": "d.a6.v1.t3",
+              "text": "嗰間",
+              "jyutping": "go2 gaan1",
+              "gloss": "that place (restaurant)"
+            },
+            {
+              "id": "d.a6.v1.t4",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "d.a6.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "係呀",
+              "jyutping": "hai6 aa3",
+              "english": "yes, that's right",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a6.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "，",
+              "jyutping": "",
+              "english": "clause punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a6.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "就係",
+              "jyutping": "zau6 hai6",
+              "english": "is exactly",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a6.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "嗰間",
+              "jyutping": "go2 gaan1",
+              "english": "that place (restaurant)",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a6.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a6.v1.s0-5",
+              "start": 0,
+              "end": 5,
+              "text": "係呀，就係嗰間。",
+              "jyutping": "hai6 aa3 zau6 hai6 go2 gaan1",
+              "english": "Yes, that's the one.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "对，就是那家。",
+                "pinyin": "Duì, jiù shì nà jiā.",
+                "status": "draft"
+              }
+            }
+          ],
+          "speakerID": "A"
+        },
+        {
+          "id": "d.b6.v1",
+          "kind": "turn",
+          "text": "嗰間嘢成日好多人喎。",
+          "jyutping": "go2 gaan1 je5 seng4 jat6 hou2 do1 jan4 wo3",
+          "english": "That place is often really busy, though.",
+          "mandarin": {
+            "text": "那家店经常很多人呢。",
+            "pinyin": "Nà jiā diàn jīngcháng hěn duō rén ne.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "d.b6.v1.t0",
+              "text": "嗰間",
+              "jyutping": "go2 gaan1",
+              "gloss": "that place (restaurant)"
+            },
+            {
+              "id": "d.b6.v1.t1",
+              "text": "嘢",
+              "jyutping": "je5",
+              "gloss": "thing; with 嗰間, that place here"
+            },
+            {
+              "id": "d.b6.v1.t2",
+              "text": "成日",
+              "jyutping": "seng4 jat6",
+              "gloss": "often / all the time"
+            },
+            {
+              "id": "d.b6.v1.t3",
+              "text": "好多人",
+              "jyutping": "hou2 do1 jan4",
+              "gloss": "a lot of people"
+            },
+            {
+              "id": "d.b6.v1.t4",
+              "text": "喎",
+              "jyutping": "wo3",
+              "gloss": "particle drawing attention to information"
+            },
+            {
+              "id": "d.b6.v1.t5",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "d.b6.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "嗰間",
+              "jyutping": "go2 gaan1",
+              "english": "that place (restaurant)",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b6.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "嘢",
+              "jyutping": "je5",
+              "english": "thing; with 嗰間, that place here",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b6.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "成日",
+              "jyutping": "seng4 jat6",
+              "english": "often / all the time",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b6.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "好多人",
+              "jyutping": "hou2 do1 jan4",
+              "english": "a lot of people",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b6.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "喎",
+              "jyutping": "wo3",
+              "english": "particle drawing attention to information",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b6.v1.s5",
+              "start": 5,
+              "end": 6,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b6.v1.s0-6",
+              "start": 0,
+              "end": 6,
+              "text": "嗰間嘢成日好多人喎。",
+              "jyutping": "go2 gaan1 je5 seng4 jat6 hou2 do1 jan4 wo3",
+              "english": "That place is often really busy, though.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "那家店经常很多人呢。",
+                "pinyin": "Nà jiā diàn jīngcháng hěn duō rén ne.",
+                "status": "draft"
+              }
+            }
+          ],
+          "speakerID": "B"
+        },
+        {
+          "id": "d.a7.v1",
+          "kind": "turn",
+          "text": "唔緊要，我早啲去霸位咪得囉。",
+          "jyutping": "m4 gan2 jiu3 ngo5 zou2 di1 heoi3 baa3 wai2 mai6 dak1 lo1",
+          "english": "No problem. I'll just go a little earlier and get us a table.",
+          "mandarin": {
+            "text": "没关系，我早点去占个座就行了。",
+            "pinyin": "Méi guānxi, wǒ zǎo diǎn qù zhàn ge zuò jiù xíng le.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "d.a7.v1.t0",
+              "text": "唔緊要",
+              "jyutping": "m4 gan2 jiu3",
+              "gloss": "no problem / it doesn't matter"
+            },
+            {
+              "id": "d.a7.v1.t1",
+              "text": "，",
+              "jyutping": "",
+              "gloss": "clause punctuation"
+            },
+            {
+              "id": "d.a7.v1.t2",
+              "text": "我",
+              "jyutping": "ngo5",
+              "gloss": "I / me"
+            },
+            {
+              "id": "d.a7.v1.t3",
+              "text": "早啲",
+              "jyutping": "zou2 di1",
+              "gloss": "a bit earlier"
+            },
+            {
+              "id": "d.a7.v1.t4",
+              "text": "去",
+              "jyutping": "heoi3",
+              "gloss": "go"
+            },
+            {
+              "id": "d.a7.v1.t5",
+              "text": "霸位",
+              "jyutping": "baa3 wai2",
+              "gloss": "save a seat / get a table (colloquial)"
+            },
+            {
+              "id": "d.a7.v1.t6",
+              "text": "咪",
+              "jyutping": "mai6",
+              "gloss": "then simply (suggesting an obvious solution)"
+            },
+            {
+              "id": "d.a7.v1.t7",
+              "text": "得",
+              "jyutping": "dak1",
+              "gloss": "be okay / work"
+            },
+            {
+              "id": "d.a7.v1.t8",
+              "text": "囉",
+              "jyutping": "lo1",
+              "gloss": "particle presenting a natural conclusion"
+            },
+            {
+              "id": "d.a7.v1.t9",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "d.a7.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "唔緊要",
+              "jyutping": "m4 gan2 jiu3",
+              "english": "no problem / it doesn't matter",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a7.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "，",
+              "jyutping": "",
+              "english": "clause punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a7.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "我",
+              "jyutping": "ngo5",
+              "english": "I / me",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a7.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "早啲",
+              "jyutping": "zou2 di1",
+              "english": "a bit earlier",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a7.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "去",
+              "jyutping": "heoi3",
+              "english": "go",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a7.v1.s5-6",
+              "start": 5,
+              "end": 6,
+              "text": "霸位",
+              "jyutping": "baa3 wai2",
+              "english": "get us a table / save seats",
+              "learningPointIDs": [
+                "seat"
+              ],
+              "mandarin": {
+                "text": "占个座",
+                "pinyin": "zhàn ge zuò",
+                "status": "draft"
+              }
+            },
+            {
+              "id": "d.a7.v1.s6",
+              "start": 6,
+              "end": 7,
+              "text": "咪",
+              "jyutping": "mai6",
+              "english": "then simply (suggesting an obvious solution)",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a7.v1.s7",
+              "start": 7,
+              "end": 8,
+              "text": "得",
+              "jyutping": "dak1",
+              "english": "be okay / work",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a7.v1.s8",
+              "start": 8,
+              "end": 9,
+              "text": "囉",
+              "jyutping": "lo1",
+              "english": "particle presenting a natural conclusion",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a7.v1.s9",
+              "start": 9,
+              "end": 10,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a7.v1.s0-10",
+              "start": 0,
+              "end": 10,
+              "text": "唔緊要，我早啲去霸位咪得囉。",
+              "jyutping": "m4 gan2 jiu3 ngo5 zou2 di1 heoi3 baa3 wai2 mai6 dak1 lo1",
+              "english": "No problem. I'll just go a little earlier and get us a table.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "没关系，我早点去占个座就行了。",
+                "pinyin": "Méi guānxi, wǒ zǎo diǎn qù zhàn ge zuò jiù xíng le.",
+                "status": "draft"
+              }
+            }
+          ],
+          "speakerID": "A"
+        },
+        {
+          "id": "d.b7.v1",
+          "kind": "turn",
+          "text": "好呀，唔該晒。",
+          "jyutping": "hou2 aa3 m4 goi1 saai3",
+          "english": "Great, thanks very much.",
+          "mandarin": {
+            "text": "好啊，太谢谢你了。",
+            "pinyin": "Hǎo a, tài xièxie nǐ le.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "d.b7.v1.t0",
+              "text": "好呀",
+              "jyutping": "hou2 aa3",
+              "gloss": "sure / sounds good"
+            },
+            {
+              "id": "d.b7.v1.t1",
+              "text": "，",
+              "jyutping": "",
+              "gloss": "clause punctuation"
+            },
+            {
+              "id": "d.b7.v1.t2",
+              "text": "唔該晒",
+              "jyutping": "m4 goi1 saai3",
+              "gloss": "thanks very much (for the help)"
+            },
+            {
+              "id": "d.b7.v1.t3",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "d.b7.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "好呀",
+              "jyutping": "hou2 aa3",
+              "english": "sure / sounds good",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b7.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "，",
+              "jyutping": "",
+              "english": "clause punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b7.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "唔該晒",
+              "jyutping": "m4 goi1 saai3",
+              "english": "thanks very much (for the help)",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b7.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b7.v1.s0-4",
+              "start": 0,
+              "end": 4,
+              "text": "好呀，唔該晒。",
+              "jyutping": "hou2 aa3 m4 goi1 saai3",
+              "english": "Great, thanks very much.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "好啊，太谢谢你了。",
+                "pinyin": "Hǎo a, tài xièxie nǐ le.",
+                "status": "draft"
+              }
+            }
+          ],
+          "speakerID": "B"
+        },
+        {
+          "id": "d.a8.v1",
+          "kind": "turn",
+          "text": "食完飯不如去飲杯茶？",
+          "jyutping": "sik6 jyun4 faan6 bat1 jyu4 heoi3 jam2 bui1 caa4",
+          "english": "How about going for tea after dinner?",
+          "mandarin": {
+            "text": "吃完饭不如去喝杯茶？",
+            "pinyin": "Chī wán fàn bùrú qù hē bēi chá?",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "d.a8.v1.t0",
+              "text": "食完飯",
+              "jyutping": "sik6 jyun4 faan6",
+              "gloss": "after finishing the meal"
+            },
+            {
+              "id": "d.a8.v1.t1",
+              "text": "不如",
+              "jyutping": "bat1 jyu4",
+              "gloss": "how about"
+            },
+            {
+              "id": "d.a8.v1.t2",
+              "text": "去",
+              "jyutping": "heoi3",
+              "gloss": "go"
+            },
+            {
+              "id": "d.a8.v1.t3",
+              "text": "飲杯茶",
+              "jyutping": "jam2 bui1 caa4",
+              "gloss": "have a cup of tea"
+            },
+            {
+              "id": "d.a8.v1.t4",
+              "text": "？",
+              "jyutping": "",
+              "gloss": "question punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "d.a8.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "食完飯",
+              "jyutping": "sik6 jyun4 faan6",
+              "english": "after finishing the meal",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a8.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "不如",
+              "jyutping": "bat1 jyu4",
+              "english": "how about",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a8.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "去",
+              "jyutping": "heoi3",
+              "english": "go",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a8.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "飲杯茶",
+              "jyutping": "jam2 bui1 caa4",
+              "english": "have a cup of tea",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a8.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "？",
+              "jyutping": "",
+              "english": "question punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a8.v1.s0-5",
+              "start": 0,
+              "end": 5,
+              "text": "食完飯不如去飲杯茶？",
+              "jyutping": "sik6 jyun4 faan6 bat1 jyu4 heoi3 jam2 bui1 caa4",
+              "english": "How about going for tea after dinner?",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "吃完饭不如去喝杯茶？",
+                "pinyin": "Chī wán fàn bùrú qù hē bēi chá?",
+                "status": "draft"
+              }
+            }
+          ],
+          "speakerID": "A"
+        },
+        {
+          "id": "d.b8.v1",
+          "kind": "turn",
+          "text": "睇吓到時幾點先啦。",
+          "jyutping": "tai2 haa5 dou3 si4 gei2 dim2 sin1 laa1",
+          "english": "Let's see what time it is then.",
+          "mandarin": {
+            "text": "到时候先看看几点了吧。",
+            "pinyin": "Dào shíhou xiān kànkan jǐ diǎn le ba.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "d.b8.v1.t0",
+              "text": "睇吓",
+              "jyutping": "tai2 haa5",
+              "gloss": "let's see"
+            },
+            {
+              "id": "d.b8.v1.t1",
+              "text": "到時",
+              "jyutping": "dou3 si4",
+              "gloss": "when the time comes"
+            },
+            {
+              "id": "d.b8.v1.t2",
+              "text": "幾點",
+              "jyutping": "gei2 dim2",
+              "gloss": "what time"
+            },
+            {
+              "id": "d.b8.v1.t3",
+              "text": "先",
+              "jyutping": "sin1",
+              "gloss": "first / before deciding"
+            },
+            {
+              "id": "d.b8.v1.t4",
+              "text": "啦",
+              "jyutping": "laa1",
+              "gloss": "suggestion or settling-a-plan particle here"
+            },
+            {
+              "id": "d.b8.v1.t5",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "d.b8.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "睇吓",
+              "jyutping": "tai2 haa5",
+              "english": "let's see",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b8.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "到時",
+              "jyutping": "dou3 si4",
+              "english": "when the time comes",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b8.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "幾點",
+              "jyutping": "gei2 dim2",
+              "english": "what time",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b8.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "先",
+              "jyutping": "sin1",
+              "english": "first / before deciding",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b8.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "啦",
+              "jyutping": "laa1",
+              "english": "suggestion or settling-a-plan particle here",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b8.v1.s5",
+              "start": 5,
+              "end": 6,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b8.v1.s0-6",
+              "start": 0,
+              "end": 6,
+              "text": "睇吓到時幾點先啦。",
+              "jyutping": "tai2 haa5 dou3 si4 gei2 dim2 sin1 laa1",
+              "english": "Let's see what time it is then.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "到时候先看看几点了吧。",
+                "pinyin": "Dào shíhou xiān kànkan jǐ diǎn le ba.",
+                "status": "draft"
+              }
+            }
+          ],
+          "speakerID": "B"
+        },
+        {
+          "id": "d.a9.v1",
+          "kind": "turn",
+          "text": "如果你攰，我哋下次先去都得。",
+          "jyutping": "jyu4 gwo2 nei5 gui6 ngo5 dei6 haa6 ci3 sin1 heoi3 dou1 dak1",
+          "english": "If you're tired, we can go another time instead.",
+          "mandarin": {
+            "text": "如果你累了，我们下次再去也行。",
+            "pinyin": "Rúguǒ nǐ lèi le, wǒmen xià cì zài qù yě xíng.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "d.a9.v1.t0",
+              "text": "如果",
+              "jyutping": "jyu4 gwo2",
+              "gloss": "if"
+            },
+            {
+              "id": "d.a9.v1.t1",
+              "text": "你",
+              "jyutping": "nei5",
+              "gloss": "you"
+            },
+            {
+              "id": "d.a9.v1.t2",
+              "text": "攰",
+              "jyutping": "gui6",
+              "gloss": "tired"
+            },
+            {
+              "id": "d.a9.v1.t3",
+              "text": "，",
+              "jyutping": "",
+              "gloss": "clause punctuation"
+            },
+            {
+              "id": "d.a9.v1.t4",
+              "text": "我哋",
+              "jyutping": "ngo5 dei6",
+              "gloss": "we / us"
+            },
+            {
+              "id": "d.a9.v1.t5",
+              "text": "下次",
+              "jyutping": "haa6 ci3",
+              "gloss": "next time"
+            },
+            {
+              "id": "d.a9.v1.t6",
+              "text": "先",
+              "jyutping": "sin1",
+              "gloss": "later / on that occasion"
+            },
+            {
+              "id": "d.a9.v1.t7",
+              "text": "去",
+              "jyutping": "heoi3",
+              "gloss": "go"
+            },
+            {
+              "id": "d.a9.v1.t8",
+              "text": "都",
+              "jyutping": "dou1",
+              "gloss": "also"
+            },
+            {
+              "id": "d.a9.v1.t9",
+              "text": "得",
+              "jyutping": "dak1",
+              "gloss": "be okay / work"
+            },
+            {
+              "id": "d.a9.v1.t10",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "d.a9.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "如果",
+              "jyutping": "jyu4 gwo2",
+              "english": "if",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a9.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "你",
+              "jyutping": "nei5",
+              "english": "you",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a9.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "攰",
+              "jyutping": "gui6",
+              "english": "tired",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a9.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "，",
+              "jyutping": "",
+              "english": "clause punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a9.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "我哋",
+              "jyutping": "ngo5 dei6",
+              "english": "we / us",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a9.v1.s5",
+              "start": 5,
+              "end": 6,
+              "text": "下次",
+              "jyutping": "haa6 ci3",
+              "english": "next time",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a9.v1.s6",
+              "start": 6,
+              "end": 7,
+              "text": "先",
+              "jyutping": "sin1",
+              "english": "later / on that occasion",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a9.v1.s7",
+              "start": 7,
+              "end": 8,
+              "text": "去",
+              "jyutping": "heoi3",
+              "english": "go",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a9.v1.s8",
+              "start": 8,
+              "end": 9,
+              "text": "都",
+              "jyutping": "dou1",
+              "english": "also",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a9.v1.s9",
+              "start": 9,
+              "end": 10,
+              "text": "得",
+              "jyutping": "dak1",
+              "english": "be okay / work",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a9.v1.s10",
+              "start": 10,
+              "end": 11,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a9.v1.s0-11",
+              "start": 0,
+              "end": 11,
+              "text": "如果你攰，我哋下次先去都得。",
+              "jyutping": "jyu4 gwo2 nei5 gui6 ngo5 dei6 haa6 ci3 sin1 heoi3 dou1 dak1",
+              "english": "If you're tired, we can go another time instead.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "如果你累了，我们下次再去也行。",
+                "pinyin": "Rúguǒ nǐ lèi le, wǒmen xià cì zài qù yě xíng.",
+                "status": "draft"
+              }
+            }
+          ],
+          "speakerID": "A"
+        },
+        {
+          "id": "d.b9.v1",
+          "kind": "turn",
+          "text": "好呀，到時再算啦。",
+          "jyutping": "hou2 aa3 dou3 si4 zoi3 syun3 laa1",
+          "english": "Okay, we'll decide then.",
+          "mandarin": {
+            "text": "好啊，到时候再说吧。",
+            "pinyin": "Hǎo a, dào shíhou zài shuō ba.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "d.b9.v1.t0",
+              "text": "好呀",
+              "jyutping": "hou2 aa3",
+              "gloss": "sure / sounds good"
+            },
+            {
+              "id": "d.b9.v1.t1",
+              "text": "，",
+              "jyutping": "",
+              "gloss": "clause punctuation"
+            },
+            {
+              "id": "d.b9.v1.t2",
+              "text": "到時",
+              "jyutping": "dou3 si4",
+              "gloss": "when the time comes"
+            },
+            {
+              "id": "d.b9.v1.t3",
+              "text": "再算",
+              "jyutping": "zoi3 syun3",
+              "gloss": "decide later"
+            },
+            {
+              "id": "d.b9.v1.t4",
+              "text": "啦",
+              "jyutping": "laa1",
+              "gloss": "suggestion or settling-a-plan particle here"
+            },
+            {
+              "id": "d.b9.v1.t5",
+              "text": "。",
+              "jyutping": "",
+              "gloss": "sentence punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "d.b9.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "好呀",
+              "jyutping": "hou2 aa3",
+              "english": "sure / sounds good",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b9.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "，",
+              "jyutping": "",
+              "english": "clause punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b9.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "到時",
+              "jyutping": "dou3 si4",
+              "english": "when the time comes",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b9.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "再算",
+              "jyutping": "zoi3 syun3",
+              "english": "decide later",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b9.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "啦",
+              "jyutping": "laa1",
+              "english": "suggestion or settling-a-plan particle here",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b9.v1.s5",
+              "start": 5,
+              "end": 6,
+              "text": "。",
+              "jyutping": "",
+              "english": "sentence punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b9.v1.s0-6",
+              "start": 0,
+              "end": 6,
+              "text": "好呀，到時再算啦。",
+              "jyutping": "hou2 aa3 dou3 si4 zoi3 syun3 laa1",
+              "english": "Okay, we'll decide then.",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "好啊，到时候再说吧。",
+                "pinyin": "Hǎo a, dào shíhou zài shuō ba.",
+                "status": "draft"
+              }
+            }
+          ],
+          "speakerID": "B"
+        },
+        {
+          "id": "d.a10.v1",
+          "kind": "turn",
+          "text": "咁就七點見啦！",
+          "jyutping": "gam2 zau6 cat1 dim2 gin3 laa1",
+          "english": "Then I'll see you at seven!",
+          "mandarin": {
+            "text": "那就七点见！",
+            "pinyin": "Nà jiù qī diǎn jiàn!",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "d.a10.v1.t0",
+              "text": "咁就",
+              "jyutping": "gam2 zau6",
+              "gloss": "then it's settled"
+            },
+            {
+              "id": "d.a10.v1.t1",
+              "text": "七點",
+              "jyutping": "cat1 dim2",
+              "gloss": "seven o'clock"
+            },
+            {
+              "id": "d.a10.v1.t2",
+              "text": "見",
+              "jyutping": "gin3",
+              "gloss": "meet / see each other"
+            },
+            {
+              "id": "d.a10.v1.t3",
+              "text": "啦",
+              "jyutping": "laa1",
+              "gloss": "suggestion or settling-a-plan particle here"
+            },
+            {
+              "id": "d.a10.v1.t4",
+              "text": "！",
+              "jyutping": "",
+              "gloss": "exclamation punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "d.a10.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "咁就",
+              "jyutping": "gam2 zau6",
+              "english": "then it's settled",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a10.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "七點",
+              "jyutping": "cat1 dim2",
+              "english": "seven o'clock",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a10.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "見",
+              "jyutping": "gin3",
+              "english": "meet / see each other",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a10.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "啦",
+              "jyutping": "laa1",
+              "english": "suggestion or settling-a-plan particle here",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a10.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "！",
+              "jyutping": "",
+              "english": "exclamation punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.a10.v1.s0-5",
+              "start": 0,
+              "end": 5,
+              "text": "咁就七點見啦！",
+              "jyutping": "gam2 zau6 cat1 dim2 gin3 laa1",
+              "english": "Then I'll see you at seven!",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "那就七点见！",
+                "pinyin": "Nà jiù qī diǎn jiàn!",
+                "status": "draft"
+              }
+            }
+          ],
+          "speakerID": "A"
+        },
+        {
+          "id": "d.b10.v1",
+          "kind": "turn",
+          "text": "好，一陣見！",
+          "jyutping": "hou2 jat1 zan6 gin3",
+          "english": "Okay, see you soon!",
+          "mandarin": {
+            "text": "好，一会儿见！",
+            "pinyin": "Hǎo, yíhuìr jiàn!",
+            "status": "draft"
+          },
+          "hokkien": {
+            "status": "unavailable",
+            "notes": "Philippine Hokkien equivalent not validated. Dialect and orthography are not assigned; no fallback is claimed.",
+            "sources": []
+          },
+          "tokens": [
+            {
+              "id": "d.b10.v1.t0",
+              "text": "好",
+              "jyutping": "hou2",
+              "gloss": "okay"
+            },
+            {
+              "id": "d.b10.v1.t1",
+              "text": "，",
+              "jyutping": "",
+              "gloss": "clause punctuation"
+            },
+            {
+              "id": "d.b10.v1.t2",
+              "text": "一陣",
+              "jyutping": "jat1 zan6",
+              "gloss": "in a little while"
+            },
+            {
+              "id": "d.b10.v1.t3",
+              "text": "見",
+              "jyutping": "gin3",
+              "gloss": "meet / see each other"
+            },
+            {
+              "id": "d.b10.v1.t4",
+              "text": "！",
+              "jyutping": "",
+              "gloss": "exclamation punctuation"
+            }
+          ],
+          "spans": [
+            {
+              "id": "d.b10.v1.s0",
+              "start": 0,
+              "end": 1,
+              "text": "好",
+              "jyutping": "hou2",
+              "english": "okay",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b10.v1.s1",
+              "start": 1,
+              "end": 2,
+              "text": "，",
+              "jyutping": "",
+              "english": "clause punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b10.v1.s2",
+              "start": 2,
+              "end": 3,
+              "text": "一陣",
+              "jyutping": "jat1 zan6",
+              "english": "in a little while",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b10.v1.s3",
+              "start": 3,
+              "end": 4,
+              "text": "見",
+              "jyutping": "gin3",
+              "english": "meet / see each other",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b10.v1.s4",
+              "start": 4,
+              "end": 5,
+              "text": "！",
+              "jyutping": "",
+              "english": "exclamation punctuation",
+              "learningPointIDs": []
+            },
+            {
+              "id": "d.b10.v1.s0-5",
+              "start": 0,
+              "end": 5,
+              "text": "好，一陣見！",
+              "jyutping": "hou2 jat1 zan6 gin3",
+              "english": "Okay, see you soon!",
+              "learningPointIDs": [],
+              "mandarin": {
+                "text": "好，一会儿见！",
+                "pinyin": "Hǎo, yíhuìr jiàn!",
+                "status": "draft"
+              }
+            }
+          ],
+          "speakerID": "B"
+        }
+      ],
+      "learningPoints": [
+        {
+          "id": "meal",
+          "category": "vocabulary",
+          "expression": "食飯",
+          "meaning": "eat a meal",
+          "explanation": "A common spoken expression for having a meal."
+        },
+        {
+          "id": "together",
+          "category": "phrase",
+          "expression": "一齊",
+          "meaning": "together",
+          "explanation": "Place before the shared activity."
+        },
+        {
+          "id": "want",
+          "category": "grammar",
+          "expression": "想同朋友…",
+          "meaning": "want to … with a friend",
+          "explanation": "想 expresses a wish; 同 introduces the companion."
+        },
+        {
+          "id": "catchup",
+          "category": "phrase",
+          "expression": "好耐冇見",
+          "meaning": "not have seen each other for a long time",
+          "explanation": "The people involved are understood from the context."
+        },
+        {
+          "id": "condition",
+          "category": "grammar",
+          "expression": "如果…就…",
+          "meaning": "if … then …",
+          "explanation": "A condition followed by a result; these are separate occurrences, not one word."
+        },
+        {
+          "id": "suggest",
+          "category": "grammar",
+          "expression": "不如…啦",
+          "meaning": "how about …",
+          "explanation": "A friendly suggestion rather than an order."
+        },
+        {
+          "id": "finish",
+          "category": "vocabulary",
+          "expression": "收工",
+          "meaning": "finish work",
+          "explanation": "六點先收工 means not finishing until six."
+        },
+        {
+          "id": "place",
+          "category": "vocabulary",
+          "expression": "喺邊度等",
+          "meaning": "where to meet",
+          "explanation": "喺 introduces a location; 邊度 asks where."
+        },
+        {
+          "id": "seat",
+          "category": "colloquial",
+          "expression": "霸位",
+          "meaning": "save a seat / get a table",
+          "explanation": "Colloquial and situation-dependent; use considerately."
+        },
+        {
+          "id": "question",
+          "category": "vocabulary",
+          "expression": "乜嘢",
+          "meaning": "what",
+          "explanation": "Used here to ask what the other person wants to eat."
+        }
+      ],
+      "metadata": {
+        "source": "Bundled P0 author draft based on PROJECT_SPEC.md examples; not native-speaker validated.",
+        "promptVersion": "fixture-1",
+        "validationStatus": "draft"
+      },
+      "stages": [
+        {
+          "id": "d.1",
+          "kind": "word",
+          "title": "Start with a word",
+          "unitIDs": [
+            "meal.v1"
+          ],
+          "newLearningPointIDs": [
+            "meal"
+          ]
+        },
+        {
+          "id": "d.2",
+          "kind": "phrase",
+          "title": "Phrase and model sentence",
+          "unitIDs": [
+            "together.v1",
+            "d.a1.v1"
+          ],
+          "newLearningPointIDs": [
+            "together"
+          ]
+        },
+        {
+          "id": "d.3",
+          "kind": "dialogue",
+          "title": "2 turns · 1 per speaker",
+          "unitIDs": [
+            "d.a1.v1",
+            "d.b1.v1"
+          ],
+          "newLearningPointIDs": [
+            "question"
+          ]
+        },
+        {
+          "id": "d.4",
+          "kind": "dialogue",
+          "title": "6 turns · 3 per speaker",
+          "unitIDs": [
+            "d.a1.v1",
+            "d.b1.v1",
+            "d.a2.v1",
+            "d.b2.v1",
+            "d.a3.v1",
+            "d.b3.v1"
+          ],
+          "newLearningPointIDs": [
+            "suggest",
+            "finish"
+          ]
+        },
+        {
+          "id": "d.5",
+          "kind": "dialogue",
+          "title": "10 turns · 5 per speaker",
+          "unitIDs": [
+            "d.a1.v1",
+            "d.b1.v1",
+            "d.a2.v1",
+            "d.b2.v1",
+            "d.a3.v1",
+            "d.b3.v1",
+            "d.a4.v1",
+            "d.b4.v1",
+            "d.a5.v1",
+            "d.b5.v1"
+          ],
+          "newLearningPointIDs": [
+            "place"
+          ]
+        },
+        {
+          "id": "d.6",
+          "kind": "dialogue",
+          "title": "20 turns · 10 per speaker",
+          "unitIDs": [
+            "d.a1.v1",
+            "d.b1.v1",
+            "d.a2.v1",
+            "d.b2.v1",
+            "d.a3.v1",
+            "d.b3.v1",
+            "d.a4.v1",
+            "d.b4.v1",
+            "d.a5.v1",
+            "d.b5.v1",
+            "d.a6.v1",
+            "d.b6.v1",
+            "d.a7.v1",
+            "d.b7.v1",
+            "d.a8.v1",
+            "d.b8.v1",
+            "d.a9.v1",
+            "d.b9.v1",
+            "d.a10.v1",
+            "d.b10.v1"
+          ],
+          "newLearningPointIDs": [
+            "seat"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2938 @@
+{
+  "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb",
+  "schemaVersion": 1,
+  "revision": 1,
+  "mode": "paragraph",
+  "title": "Breakfast with a Friend at a Hong Kong Café",
+  "topic": "Ordering breakfast with a friend in Hong Kong",
+  "difficulty": "Beginner",
+  "seedUnitID": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.seed",
+  "units": [
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.seed",
+      "kind": "word",
+      "speakerID": null,
+      "text": "早餐",
+      "jyutping": "zou2 caan1",
+      "english": "breakfast",
+      "mandarin": {
+        "text": "早餐",
+        "pinyin": "zǎocān",
+        "status": "draft"
+      },
+      "hokkien": {
+        "text": "早頓",
+        "romanization": "chá-tǹg",
+        "dialect": "General Southern Min",
+        "orthography": "POJ",
+        "status": "draft",
+        "sources": [],
+        "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+      },
+      "tokens": [
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.seed.t0",
+          "text": "早餐",
+          "jyutping": "zou2 caan1",
+          "gloss": "breakfast"
+        }
+      ],
+      "spans": [
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.seed.s0",
+          "start": 0,
+          "end": 1,
+          "text": "早餐",
+          "jyutping": "zou2 caan1",
+          "english": "breakfast",
+          "explanation": null,
+          "mandarin": {
+            "text": "早餐",
+            "pinyin": "zǎocān",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": "早頓",
+            "romanization": "chá-tǹg",
+            "dialect": "General Southern Min",
+            "orthography": "POJ",
+            "status": "draft",
+            "sources": [],
+            "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+          },
+          "learningPointIDs": [
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.seed.p0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.phrase",
+      "kind": "phrase",
+      "speakerID": null,
+      "text": "一齊食早餐",
+      "jyutping": "jat1 cai4 sik6 zou2 caan1",
+      "english": "have breakfast together",
+      "mandarin": {
+        "text": "一起吃早餐",
+        "pinyin": "yìqǐ chī zǎocān",
+        "status": "draft"
+      },
+      "hokkien": {
+        "text": "做伙食早頓",
+        "romanization": "chò-hóe chia̍h chá-tǹg",
+        "dialect": "General Southern Min",
+        "orthography": "POJ",
+        "status": "draft",
+        "sources": [],
+        "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+      },
+      "tokens": [
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.phrase.t0",
+          "text": "一齊",
+          "jyutping": "jat1 cai4",
+          "gloss": "together"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.phrase.t1",
+          "text": "食",
+          "jyutping": "sik6",
+          "gloss": "eat"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.phrase.t2",
+          "text": "早餐",
+          "jyutping": "zou2 caan1",
+          "gloss": "breakfast"
+        }
+      ],
+      "spans": [
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.phrase.s0",
+          "start": 0,
+          "end": 1,
+          "text": "一齊",
+          "jyutping": "jat1 cai4",
+          "english": "together",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.phrase.s1",
+          "start": 1,
+          "end": 2,
+          "text": "食",
+          "jyutping": "sik6",
+          "english": "eat",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.phrase.s2",
+          "start": 2,
+          "end": 3,
+          "text": "早餐",
+          "jyutping": "zou2 caan1",
+          "english": "breakfast",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.phrase.s3",
+          "start": 0,
+          "end": 2,
+          "text": "一齊食",
+          "jyutping": "jat1 cai4 sik6",
+          "english": "eat together",
+          "explanation": "一齊 comes before 食 to show that people share the activity.",
+          "mandarin": {
+            "text": "一起吃",
+            "pinyin": "yìqǐ chī",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": "做伙食",
+            "romanization": "chò-hóe chia̍h",
+            "dialect": "General Southern Min",
+            "orthography": "POJ",
+            "status": "draft",
+            "sources": [],
+            "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+          },
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.phrase.full",
+          "start": 0,
+          "end": 3,
+          "text": "一齊食早餐",
+          "jyutping": "jat1 cai4 sik6 zou2 caan1",
+          "english": "have breakfast together",
+          "explanation": null,
+          "mandarin": {
+            "text": "一起吃早餐",
+            "pinyin": "yìqǐ chī zǎocān",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": "做伙食早頓",
+            "romanization": "chò-hóe chia̍h chá-tǹg",
+            "dialect": "General Southern Min",
+            "orthography": "POJ",
+            "status": "draft",
+            "sources": [],
+            "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+          },
+          "learningPointIDs": [
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.phrase.p0",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.phrase.p1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0",
+      "kind": "sentence",
+      "speakerID": null,
+      "text": "我同朋友一齊食早餐。",
+      "jyutping": "ngo5 tung4 pang4 jau5 jat1 cai4 sik6 zou2 caan1",
+      "english": "I’m having breakfast with a friend.",
+      "mandarin": {
+        "text": "我和朋友一起吃早餐。",
+        "pinyin": "Wǒ hé péngyou yìqǐ chī zǎocān.",
+        "status": "draft"
+      },
+      "hokkien": {
+        "text": "我佮朋友做伙食早頓。",
+        "romanization": "Góa kah pêng-iú chò-hóe chia̍h chá-tǹg.",
+        "dialect": "General Southern Min",
+        "orthography": "POJ",
+        "status": "draft",
+        "sources": [],
+        "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+      },
+      "tokens": [
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.t0",
+          "text": "我",
+          "jyutping": "ngo5",
+          "gloss": "I"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.t1",
+          "text": "同",
+          "jyutping": "tung4",
+          "gloss": "with"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.t2",
+          "text": "朋友",
+          "jyutping": "pang4 jau5",
+          "gloss": "a friend"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.t3",
+          "text": "一齊",
+          "jyutping": "jat1 cai4",
+          "gloss": "together"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.t4",
+          "text": "食",
+          "jyutping": "sik6",
+          "gloss": "eat"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.t5",
+          "text": "早餐",
+          "jyutping": "zou2 caan1",
+          "gloss": "breakfast"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.t6",
+          "text": "。",
+          "jyutping": "",
+          "gloss": "punctuation"
+        }
+      ],
+      "spans": [
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.s0",
+          "start": 0,
+          "end": 1,
+          "text": "我",
+          "jyutping": "ngo5",
+          "english": "I",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.s1",
+          "start": 1,
+          "end": 2,
+          "text": "同",
+          "jyutping": "tung4",
+          "english": "with",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.s2",
+          "start": 2,
+          "end": 3,
+          "text": "朋友",
+          "jyutping": "pang4 jau5",
+          "english": "a friend",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.s3",
+          "start": 3,
+          "end": 4,
+          "text": "一齊",
+          "jyutping": "jat1 cai4",
+          "english": "together",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.s4",
+          "start": 4,
+          "end": 5,
+          "text": "食",
+          "jyutping": "sik6",
+          "english": "eat",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.s5",
+          "start": 5,
+          "end": 6,
+          "text": "早餐",
+          "jyutping": "zou2 caan1",
+          "english": "breakfast",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.s6",
+          "start": 6,
+          "end": 7,
+          "text": "。",
+          "jyutping": "",
+          "english": "punctuation",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.s7",
+          "start": 1,
+          "end": 3,
+          "text": "同朋友",
+          "jyutping": "tung4 pang4 jau5",
+          "english": "with a friend",
+          "explanation": "同 introduces the person accompanying the speaker.",
+          "mandarin": {
+            "text": "和朋友",
+            "pinyin": "hé péngyou",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": "佮朋友",
+            "romanization": "kah pêng-iú",
+            "dialect": "General Southern Min",
+            "orthography": "POJ",
+            "status": "draft",
+            "sources": [],
+            "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+          },
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.s8",
+          "start": 3,
+          "end": 6,
+          "text": "一齊食早餐",
+          "jyutping": "jat1 cai4 sik6 zou2 caan1",
+          "english": "have breakfast together",
+          "explanation": "一齊 goes before the activity that the speaker and friend share.",
+          "mandarin": {
+            "text": "一起吃早餐",
+            "pinyin": "yìqǐ chī zǎocān",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": "做伙食早頓",
+            "romanization": "chò-hóe chia̍h chá-tǹg",
+            "dialect": "General Southern Min",
+            "orthography": "POJ",
+            "status": "draft",
+            "sources": [],
+            "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+          },
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.full",
+          "start": 0,
+          "end": 7,
+          "text": "我同朋友一齊食早餐。",
+          "jyutping": "ngo5 tung4 pang4 jau5 jat1 cai4 sik6 zou2 caan1",
+          "english": "I’m having breakfast with a friend.",
+          "explanation": null,
+          "mandarin": {
+            "text": "我和朋友一起吃早餐。",
+            "pinyin": "Wǒ hé péngyou yìqǐ chī zǎocān.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": "我佮朋友做伙食早頓。",
+            "romanization": "Góa kah pêng-iú chò-hóe chia̍h chá-tǹg.",
+            "dialect": "General Southern Min",
+            "orthography": "POJ",
+            "status": "draft",
+            "sources": [],
+            "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+          },
+          "learningPointIDs": [
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.p0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1",
+      "kind": "sentence",
+      "speakerID": null,
+      "text": "我哋喺茶餐廳坐低。",
+      "jyutping": "ngo5 dei6 hai2 caa4 caan1 teng1 co5 dai1",
+      "english": "We sit down at a Hong Kong-style café.",
+      "mandarin": {
+        "text": "我们在茶餐厅坐下。",
+        "pinyin": "Wǒmen zài chácāntīng zuòxià.",
+        "status": "draft"
+      },
+      "hokkien": {
+        "text": null,
+        "romanization": null,
+        "dialect": null,
+        "orthography": null,
+        "status": "unavailable",
+        "notes": "No reliable Hokkien equivalent was supplied for this context.",
+        "sources": []
+      },
+      "tokens": [
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.t0",
+          "text": "我哋",
+          "jyutping": "ngo5 dei6",
+          "gloss": "we"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.t1",
+          "text": "喺",
+          "jyutping": "hai2",
+          "gloss": "at"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.t2",
+          "text": "茶餐廳",
+          "jyutping": "caa4 caan1 teng1",
+          "gloss": "Hong Kong-style café"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.t3",
+          "text": "坐低",
+          "jyutping": "co5 dai1",
+          "gloss": "sit down"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.t4",
+          "text": "。",
+          "jyutping": "",
+          "gloss": "punctuation"
+        }
+      ],
+      "spans": [
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.s0",
+          "start": 0,
+          "end": 1,
+          "text": "我哋",
+          "jyutping": "ngo5 dei6",
+          "english": "we",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.s1",
+          "start": 1,
+          "end": 2,
+          "text": "喺",
+          "jyutping": "hai2",
+          "english": "at",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.s2",
+          "start": 2,
+          "end": 3,
+          "text": "茶餐廳",
+          "jyutping": "caa4 caan1 teng1",
+          "english": "Hong Kong-style café",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.s3",
+          "start": 3,
+          "end": 4,
+          "text": "坐低",
+          "jyutping": "co5 dai1",
+          "english": "sit down",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.s4",
+          "start": 4,
+          "end": 5,
+          "text": "。",
+          "jyutping": "",
+          "english": "punctuation",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.s5",
+          "start": 1,
+          "end": 3,
+          "text": "喺茶餐廳",
+          "jyutping": "hai2 caa4 caan1 teng1",
+          "english": "at a Hong Kong-style café",
+          "explanation": "The location phrase comes before 坐低, the action.",
+          "mandarin": {
+            "text": "在茶餐厅",
+            "pinyin": "zài chácāntīng",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": null,
+            "romanization": null,
+            "dialect": null,
+            "orthography": null,
+            "status": "unavailable",
+            "notes": "No reliable Hokkien equivalent was supplied for this context.",
+            "sources": []
+          },
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.full",
+          "start": 0,
+          "end": 5,
+          "text": "我哋喺茶餐廳坐低。",
+          "jyutping": "ngo5 dei6 hai2 caa4 caan1 teng1 co5 dai1",
+          "english": "We sit down at a Hong Kong-style café.",
+          "explanation": null,
+          "mandarin": {
+            "text": "我们在茶餐厅坐下。",
+            "pinyin": "Wǒmen zài chácāntīng zuòxià.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": null,
+            "romanization": null,
+            "dialect": null,
+            "orthography": null,
+            "status": "unavailable",
+            "notes": "No reliable Hokkien equivalent was supplied for this context.",
+            "sources": []
+          },
+          "learningPointIDs": [
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.p0",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.p1",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.p2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2",
+      "kind": "sentence",
+      "speakerID": null,
+      "text": "我想叫個火腿蛋三文治。",
+      "jyutping": "ngo5 soeng2 giu3 go3 fo2 teoi2 daan2 saam1 man4 zi6",
+      "english": "I’d like to order a ham and egg sandwich.",
+      "mandarin": {
+        "text": "我想点一个火腿鸡蛋三明治。",
+        "pinyin": "Wǒ xiǎng diǎn yí ge huǒtuǐ jīdàn sānmíngzhì.",
+        "status": "draft"
+      },
+      "hokkien": {
+        "text": null,
+        "romanization": null,
+        "dialect": null,
+        "orthography": null,
+        "status": "unavailable",
+        "notes": "No reliable Hokkien equivalent was supplied for this context.",
+        "sources": []
+      },
+      "tokens": [
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.t0",
+          "text": "我",
+          "jyutping": "ngo5",
+          "gloss": "I"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.t1",
+          "text": "想",
+          "jyutping": "soeng2",
+          "gloss": "would like to"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.t2",
+          "text": "叫",
+          "jyutping": "giu3",
+          "gloss": "order"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.t3",
+          "text": "個",
+          "jyutping": "go3",
+          "gloss": "a; one (classifier)"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.t4",
+          "text": "火腿",
+          "jyutping": "fo2 teoi2",
+          "gloss": "ham"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.t5",
+          "text": "蛋",
+          "jyutping": "daan2",
+          "gloss": "egg"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.t6",
+          "text": "三文治",
+          "jyutping": "saam1 man4 zi6",
+          "gloss": "sandwich"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.t7",
+          "text": "。",
+          "jyutping": "",
+          "gloss": "punctuation"
+        }
+      ],
+      "spans": [
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.s0",
+          "start": 0,
+          "end": 1,
+          "text": "我",
+          "jyutping": "ngo5",
+          "english": "I",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.s1",
+          "start": 1,
+          "end": 2,
+          "text": "想",
+          "jyutping": "soeng2",
+          "english": "would like to",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.s2",
+          "start": 2,
+          "end": 3,
+          "text": "叫",
+          "jyutping": "giu3",
+          "english": "order",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.s3",
+          "start": 3,
+          "end": 4,
+          "text": "個",
+          "jyutping": "go3",
+          "english": "a; one (classifier)",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.s4",
+          "start": 4,
+          "end": 5,
+          "text": "火腿",
+          "jyutping": "fo2 teoi2",
+          "english": "ham",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.s5",
+          "start": 5,
+          "end": 6,
+          "text": "蛋",
+          "jyutping": "daan2",
+          "english": "egg",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.s6",
+          "start": 6,
+          "end": 7,
+          "text": "三文治",
+          "jyutping": "saam1 man4 zi6",
+          "english": "sandwich",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.s7",
+          "start": 7,
+          "end": 8,
+          "text": "。",
+          "jyutping": "",
+          "english": "punctuation",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.s8",
+          "start": 1,
+          "end": 3,
+          "text": "想叫",
+          "jyutping": "soeng2 giu3",
+          "english": "would like to order",
+          "explanation": "想 softens the statement into what the speaker would like to order.",
+          "mandarin": {
+            "text": "想点",
+            "pinyin": "xiǎng diǎn",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": null,
+            "romanization": null,
+            "dialect": null,
+            "orthography": null,
+            "status": "unavailable",
+            "notes": "No reliable Hokkien equivalent was supplied for this context.",
+            "sources": []
+          },
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.s9",
+          "start": 3,
+          "end": 7,
+          "text": "個火腿蛋三文治",
+          "jyutping": "go3 fo2 teoi2 daan2 saam1 man4 zi6",
+          "english": "a ham and egg sandwich",
+          "explanation": "個 counts the sandwich. In this casual ordering context, 一 is omitted before 個.",
+          "mandarin": {
+            "text": "一个火腿鸡蛋三明治",
+            "pinyin": "yí ge huǒtuǐ jīdàn sānmíngzhì",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": null,
+            "romanization": null,
+            "dialect": null,
+            "orthography": null,
+            "status": "unavailable",
+            "notes": "No reliable Hokkien equivalent was supplied for this context.",
+            "sources": []
+          },
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.full",
+          "start": 0,
+          "end": 8,
+          "text": "我想叫個火腿蛋三文治。",
+          "jyutping": "ngo5 soeng2 giu3 go3 fo2 teoi2 daan2 saam1 man4 zi6",
+          "english": "I’d like to order a ham and egg sandwich.",
+          "explanation": null,
+          "mandarin": {
+            "text": "我想点一个火腿鸡蛋三明治。",
+            "pinyin": "Wǒ xiǎng diǎn yí ge huǒtuǐ jīdàn sānmíngzhì.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": null,
+            "romanization": null,
+            "dialect": null,
+            "orthography": null,
+            "status": "unavailable",
+            "notes": "No reliable Hokkien equivalent was supplied for this context.",
+            "sources": []
+          },
+          "learningPointIDs": [
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.p0",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.p1",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.p2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3",
+      "kind": "sentence",
+      "speakerID": null,
+      "text": "我朋友就想食菠蘿包。",
+      "jyutping": "ngo5 pang4 jau5 zau6 soeng2 sik6 bo1 lo4 baau1",
+      "english": "My friend, on the other hand, wants a pineapple bun.",
+      "mandarin": {
+        "text": "我朋友则想吃菠萝包。",
+        "pinyin": "Wǒ péngyou zé xiǎng chī bōluóbāo.",
+        "status": "draft"
+      },
+      "hokkien": {
+        "text": null,
+        "romanization": null,
+        "dialect": null,
+        "orthography": null,
+        "status": "unavailable",
+        "notes": "No reliable Hokkien equivalent was supplied for this context.",
+        "sources": []
+      },
+      "tokens": [
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.t0",
+          "text": "我",
+          "jyutping": "ngo5",
+          "gloss": "my"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.t1",
+          "text": "朋友",
+          "jyutping": "pang4 jau5",
+          "gloss": "friend"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.t2",
+          "text": "就",
+          "jyutping": "zau6",
+          "gloss": "for their part"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.t3",
+          "text": "想",
+          "jyutping": "soeng2",
+          "gloss": "wants to"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.t4",
+          "text": "食",
+          "jyutping": "sik6",
+          "gloss": "eat"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.t5",
+          "text": "菠蘿包",
+          "jyutping": "bo1 lo4 baau1",
+          "gloss": "pineapple bun"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.t6",
+          "text": "。",
+          "jyutping": "",
+          "gloss": "punctuation"
+        }
+      ],
+      "spans": [
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.s0",
+          "start": 0,
+          "end": 1,
+          "text": "我",
+          "jyutping": "ngo5",
+          "english": "my",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.s1",
+          "start": 1,
+          "end": 2,
+          "text": "朋友",
+          "jyutping": "pang4 jau5",
+          "english": "friend",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.s2",
+          "start": 2,
+          "end": 3,
+          "text": "就",
+          "jyutping": "zau6",
+          "english": "for their part",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.s3",
+          "start": 3,
+          "end": 4,
+          "text": "想",
+          "jyutping": "soeng2",
+          "english": "wants to",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.s4",
+          "start": 4,
+          "end": 5,
+          "text": "食",
+          "jyutping": "sik6",
+          "english": "eat",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.s5",
+          "start": 5,
+          "end": 6,
+          "text": "菠蘿包",
+          "jyutping": "bo1 lo4 baau1",
+          "english": "pineapple bun",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.s6",
+          "start": 6,
+          "end": 7,
+          "text": "。",
+          "jyutping": "",
+          "english": "punctuation",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.s7",
+          "start": 0,
+          "end": 2,
+          "text": "我朋友",
+          "jyutping": "ngo5 pang4 jau5",
+          "english": "my friend",
+          "explanation": "With a close personal relationship, Cantonese often leaves out the possessive 嘅.",
+          "mandarin": {
+            "text": "我的朋友",
+            "pinyin": "wǒ de péngyou",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": "我的朋友",
+            "romanization": "góa ê pêng-iú",
+            "dialect": "General Southern Min",
+            "orthography": "POJ",
+            "status": "draft",
+            "sources": [],
+            "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+          },
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.s8",
+          "start": 3,
+          "end": 6,
+          "text": "想食菠蘿包",
+          "jyutping": "soeng2 sik6 bo1 lo4 baau1",
+          "english": "wants to eat a pineapple bun",
+          "explanation": "This reuses 想 before 食 and names the friend’s choice.",
+          "mandarin": {
+            "text": "想吃菠萝包",
+            "pinyin": "xiǎng chī bōluóbāo",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": null,
+            "romanization": null,
+            "dialect": null,
+            "orthography": null,
+            "status": "unavailable",
+            "notes": "No reliable Hokkien equivalent was supplied for this context.",
+            "sources": []
+          },
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.full",
+          "start": 0,
+          "end": 7,
+          "text": "我朋友就想食菠蘿包。",
+          "jyutping": "ngo5 pang4 jau5 zau6 soeng2 sik6 bo1 lo4 baau1",
+          "english": "My friend, on the other hand, wants a pineapple bun.",
+          "explanation": null,
+          "mandarin": {
+            "text": "我朋友则想吃菠萝包。",
+            "pinyin": "Wǒ péngyou zé xiǎng chī bōluóbāo.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": null,
+            "romanization": null,
+            "dialect": null,
+            "orthography": null,
+            "status": "unavailable",
+            "notes": "No reliable Hokkien equivalent was supplied for this context.",
+            "sources": []
+          },
+          "learningPointIDs": [
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.p0",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.p1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4",
+      "kind": "sentence",
+      "speakerID": null,
+      "text": "我哋再叫兩杯熱奶茶。",
+      "jyutping": "ngo5 dei6 zoi3 giu3 loeng5 bui1 jit6 naai5 caa4",
+      "english": "We also order two cups of hot milk tea.",
+      "mandarin": {
+        "text": "我们再点两杯热奶茶。",
+        "pinyin": "Wǒmen zài diǎn liǎng bēi rè nǎichá.",
+        "status": "draft"
+      },
+      "hokkien": {
+        "text": "阮閣叫兩杯燒奶茶。",
+        "romanization": "Goán koh kiò nn̄g poe sio leng-tê.",
+        "dialect": "General Southern Min",
+        "orthography": "POJ",
+        "status": "draft",
+        "sources": [],
+        "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+      },
+      "tokens": [
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.t0",
+          "text": "我哋",
+          "jyutping": "ngo5 dei6",
+          "gloss": "we"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.t1",
+          "text": "再",
+          "jyutping": "zoi3",
+          "gloss": "also; then"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.t2",
+          "text": "叫",
+          "jyutping": "giu3",
+          "gloss": "order"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.t3",
+          "text": "兩",
+          "jyutping": "loeng5",
+          "gloss": "two"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.t4",
+          "text": "杯",
+          "jyutping": "bui1",
+          "gloss": "cups (classifier)"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.t5",
+          "text": "熱",
+          "jyutping": "jit6",
+          "gloss": "hot"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.t6",
+          "text": "奶茶",
+          "jyutping": "naai5 caa4",
+          "gloss": "milk tea"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.t7",
+          "text": "。",
+          "jyutping": "",
+          "gloss": "punctuation"
+        }
+      ],
+      "spans": [
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.s0",
+          "start": 0,
+          "end": 1,
+          "text": "我哋",
+          "jyutping": "ngo5 dei6",
+          "english": "we",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.s1",
+          "start": 1,
+          "end": 2,
+          "text": "再",
+          "jyutping": "zoi3",
+          "english": "also; then",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.s2",
+          "start": 2,
+          "end": 3,
+          "text": "叫",
+          "jyutping": "giu3",
+          "english": "order",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.s3",
+          "start": 3,
+          "end": 4,
+          "text": "兩",
+          "jyutping": "loeng5",
+          "english": "two",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.s4",
+          "start": 4,
+          "end": 5,
+          "text": "杯",
+          "jyutping": "bui1",
+          "english": "cups (classifier)",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.s5",
+          "start": 5,
+          "end": 6,
+          "text": "熱",
+          "jyutping": "jit6",
+          "english": "hot",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.s6",
+          "start": 6,
+          "end": 7,
+          "text": "奶茶",
+          "jyutping": "naai5 caa4",
+          "english": "milk tea",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.s7",
+          "start": 7,
+          "end": 8,
+          "text": "。",
+          "jyutping": "",
+          "english": "punctuation",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.s8",
+          "start": 1,
+          "end": 3,
+          "text": "再叫",
+          "jyutping": "zoi3 giu3",
+          "english": "also order",
+          "explanation": "再 adds the drinks to the food choices already mentioned; it does not mean ordering the same drinks twice here.",
+          "mandarin": {
+            "text": "再点",
+            "pinyin": "zài diǎn",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": "閣叫",
+            "romanization": "koh kiò",
+            "dialect": "General Southern Min",
+            "orthography": "POJ",
+            "status": "draft",
+            "sources": [],
+            "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+          },
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.s9",
+          "start": 3,
+          "end": 7,
+          "text": "兩杯熱奶茶",
+          "jyutping": "loeng5 bui1 jit6 naai5 caa4",
+          "english": "two cups of hot milk tea",
+          "explanation": "Use 兩 before the classifier 杯. 熱 specifies that the milk tea is hot.",
+          "mandarin": {
+            "text": "两杯热奶茶",
+            "pinyin": "liǎng bēi rè nǎichá",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": "兩杯燒奶茶",
+            "romanization": "nn̄g poe sio leng-tê",
+            "dialect": "General Southern Min",
+            "orthography": "POJ",
+            "status": "draft",
+            "sources": [],
+            "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+          },
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.full",
+          "start": 0,
+          "end": 8,
+          "text": "我哋再叫兩杯熱奶茶。",
+          "jyutping": "ngo5 dei6 zoi3 giu3 loeng5 bui1 jit6 naai5 caa4",
+          "english": "We also order two cups of hot milk tea.",
+          "explanation": null,
+          "mandarin": {
+            "text": "我们再点两杯热奶茶。",
+            "pinyin": "Wǒmen zài diǎn liǎng bēi rè nǎichá.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": "阮閣叫兩杯燒奶茶。",
+            "romanization": "Goán koh kiò nn̄g poe sio leng-tê.",
+            "dialect": "General Southern Min",
+            "orthography": "POJ",
+            "status": "draft",
+            "sources": [],
+            "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+          },
+          "learningPointIDs": [
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.p0",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.p1",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.p2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected",
+      "kind": "passage",
+      "speakerID": null,
+      "text": "我同朋友一齊食早餐。我哋喺茶餐廳坐低。",
+      "jyutping": "ngo5 tung4 pang4 jau5 jat1 cai4 sik6 zou2 caan1 ngo5 dei6 hai2 caa4 caan1 teng1 co5 dai1",
+      "english": "I’m having breakfast with a friend. We sit down at a Hong Kong-style café.",
+      "mandarin": {
+        "status": "draft",
+        "text": "我和朋友一起吃早餐。我们在茶餐厅坐下。",
+        "pinyin": "Wǒ hé péngyou yìqǐ chī zǎocān. Wǒmen zài chácāntīng zuòxià."
+      },
+      "hokkien": {
+        "text": null,
+        "romanization": null,
+        "dialect": null,
+        "orthography": null,
+        "status": "unavailable",
+        "notes": "No reliable Hokkien equivalent was supplied for this context.",
+        "sources": []
+      },
+      "tokens": [
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.t0",
+          "text": "我",
+          "jyutping": "ngo5",
+          "gloss": "I"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.t1",
+          "text": "同",
+          "jyutping": "tung4",
+          "gloss": "with"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.t2",
+          "text": "朋友",
+          "jyutping": "pang4 jau5",
+          "gloss": "a friend"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.t3",
+          "text": "一齊",
+          "jyutping": "jat1 cai4",
+          "gloss": "together"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.t4",
+          "text": "食",
+          "jyutping": "sik6",
+          "gloss": "eat"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.t5",
+          "text": "早餐",
+          "jyutping": "zou2 caan1",
+          "gloss": "breakfast"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.t6",
+          "text": "。",
+          "jyutping": "",
+          "gloss": "punctuation"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.t7",
+          "text": "我哋",
+          "jyutping": "ngo5 dei6",
+          "gloss": "we"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.t8",
+          "text": "喺",
+          "jyutping": "hai2",
+          "gloss": "at"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.t9",
+          "text": "茶餐廳",
+          "jyutping": "caa4 caan1 teng1",
+          "gloss": "Hong Kong-style café"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.t10",
+          "text": "坐低",
+          "jyutping": "co5 dai1",
+          "gloss": "sit down"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.t11",
+          "text": "。",
+          "jyutping": "",
+          "gloss": "punctuation"
+        }
+      ],
+      "spans": [
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.s0",
+          "start": 0,
+          "end": 1,
+          "text": "我",
+          "jyutping": "ngo5",
+          "english": "I",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.s1",
+          "start": 1,
+          "end": 2,
+          "text": "同",
+          "jyutping": "tung4",
+          "english": "with",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.s2",
+          "start": 2,
+          "end": 3,
+          "text": "朋友",
+          "jyutping": "pang4 jau5",
+          "english": "a friend",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.s3",
+          "start": 3,
+          "end": 4,
+          "text": "一齊",
+          "jyutping": "jat1 cai4",
+          "english": "together",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.s4",
+          "start": 4,
+          "end": 5,
+          "text": "食",
+          "jyutping": "sik6",
+          "english": "eat",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.s5",
+          "start": 5,
+          "end": 6,
+          "text": "早餐",
+          "jyutping": "zou2 caan1",
+          "english": "breakfast",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.s6",
+          "start": 6,
+          "end": 7,
+          "text": "。",
+          "jyutping": "",
+          "english": "punctuation",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.s7",
+          "start": 1,
+          "end": 3,
+          "text": "同朋友",
+          "jyutping": "tung4 pang4 jau5",
+          "english": "with a friend",
+          "explanation": "同 introduces the person accompanying the speaker.",
+          "mandarin": {
+            "text": "和朋友",
+            "pinyin": "hé péngyou",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": "佮朋友",
+            "romanization": "kah pêng-iú",
+            "dialect": "General Southern Min",
+            "orthography": "POJ",
+            "status": "draft",
+            "sources": [],
+            "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+          },
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.s8",
+          "start": 3,
+          "end": 6,
+          "text": "一齊食早餐",
+          "jyutping": "jat1 cai4 sik6 zou2 caan1",
+          "english": "have breakfast together",
+          "explanation": "一齊 goes before the activity that the speaker and friend share.",
+          "mandarin": {
+            "text": "一起吃早餐",
+            "pinyin": "yìqǐ chī zǎocān",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": "做伙食早頓",
+            "romanization": "chò-hóe chia̍h chá-tǹg",
+            "dialect": "General Southern Min",
+            "orthography": "POJ",
+            "status": "draft",
+            "sources": [],
+            "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+          },
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.s9",
+          "start": 0,
+          "end": 7,
+          "text": "我同朋友一齊食早餐。",
+          "jyutping": "ngo5 tung4 pang4 jau5 jat1 cai4 sik6 zou2 caan1",
+          "english": "I’m having breakfast with a friend.",
+          "explanation": null,
+          "mandarin": {
+            "text": "我和朋友一起吃早餐。",
+            "pinyin": "Wǒ hé péngyou yìqǐ chī zǎocān.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": "我佮朋友做伙食早頓。",
+            "romanization": "Góa kah pêng-iú chò-hóe chia̍h chá-tǹg.",
+            "dialect": "General Southern Min",
+            "orthography": "POJ",
+            "status": "draft",
+            "sources": [],
+            "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+          },
+          "learningPointIDs": [
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.p0"
+          ]
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.s10",
+          "start": 7,
+          "end": 8,
+          "text": "我哋",
+          "jyutping": "ngo5 dei6",
+          "english": "we",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.s11",
+          "start": 8,
+          "end": 9,
+          "text": "喺",
+          "jyutping": "hai2",
+          "english": "at",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.s12",
+          "start": 9,
+          "end": 10,
+          "text": "茶餐廳",
+          "jyutping": "caa4 caan1 teng1",
+          "english": "Hong Kong-style café",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.s13",
+          "start": 10,
+          "end": 11,
+          "text": "坐低",
+          "jyutping": "co5 dai1",
+          "english": "sit down",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.s14",
+          "start": 11,
+          "end": 12,
+          "text": "。",
+          "jyutping": "",
+          "english": "punctuation",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.s15",
+          "start": 8,
+          "end": 10,
+          "text": "喺茶餐廳",
+          "jyutping": "hai2 caa4 caan1 teng1",
+          "english": "at a Hong Kong-style café",
+          "explanation": "The location phrase comes before 坐低, the action.",
+          "mandarin": {
+            "text": "在茶餐厅",
+            "pinyin": "zài chácāntīng",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": null,
+            "romanization": null,
+            "dialect": null,
+            "orthography": null,
+            "status": "unavailable",
+            "notes": "No reliable Hokkien equivalent was supplied for this context.",
+            "sources": []
+          },
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.s16",
+          "start": 7,
+          "end": 12,
+          "text": "我哋喺茶餐廳坐低。",
+          "jyutping": "ngo5 dei6 hai2 caa4 caan1 teng1 co5 dai1",
+          "english": "We sit down at a Hong Kong-style café.",
+          "explanation": null,
+          "mandarin": {
+            "text": "我们在茶餐厅坐下。",
+            "pinyin": "Wǒmen zài chácāntīng zuòxià.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": null,
+            "romanization": null,
+            "dialect": null,
+            "orthography": null,
+            "status": "unavailable",
+            "notes": "No reliable Hokkien equivalent was supplied for this context.",
+            "sources": []
+          },
+          "learningPointIDs": [
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.p0",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.p1",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.p2"
+          ]
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected.full",
+          "start": 0,
+          "end": 12,
+          "text": "我同朋友一齊食早餐。我哋喺茶餐廳坐低。",
+          "jyutping": "ngo5 tung4 pang4 jau5 jat1 cai4 sik6 zou2 caan1 ngo5 dei6 hai2 caa4 caan1 teng1 co5 dai1",
+          "english": "I’m having breakfast with a friend. We sit down at a Hong Kong-style café.",
+          "explanation": null,
+          "mandarin": {
+            "status": "draft",
+            "text": "我和朋友一起吃早餐。我们在茶餐厅坐下。",
+            "pinyin": "Wǒ hé péngyou yìqǐ chī zǎocān. Wǒmen zài chácāntīng zuòxià."
+          },
+          "hokkien": {
+            "text": null,
+            "romanization": null,
+            "dialect": null,
+            "orthography": null,
+            "status": "unavailable",
+            "notes": "No reliable Hokkien equivalent was supplied for this context.",
+            "sources": []
+          },
+          "learningPointIDs": [
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.p0",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.p0",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.p1",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.p2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph",
+      "kind": "paragraph",
+      "speakerID": null,
+      "text": "我同朋友一齊食早餐。我哋喺茶餐廳坐低。我想叫個火腿蛋三文治。我朋友就想食菠蘿包。我哋再叫兩杯熱奶茶。",
+      "jyutping": "ngo5 tung4 pang4 jau5 jat1 cai4 sik6 zou2 caan1 ngo5 dei6 hai2 caa4 caan1 teng1 co5 dai1 ngo5 soeng2 giu3 go3 fo2 teoi2 daan2 saam1 man4 zi6 ngo5 pang4 jau5 zau6 soeng2 sik6 bo1 lo4 baau1 ngo5 dei6 zoi3 giu3 loeng5 bui1 jit6 naai5 caa4",
+      "english": "I’m having breakfast with a friend. We sit down at a Hong Kong-style café. I’d like to order a ham and egg sandwich. My friend, on the other hand, wants a pineapple bun. We also order two cups of hot milk tea.",
+      "mandarin": {
+        "status": "draft",
+        "text": "我和朋友一起吃早餐。我们在茶餐厅坐下。我想点一个火腿鸡蛋三明治。我朋友则想吃菠萝包。我们再点两杯热奶茶。",
+        "pinyin": "Wǒ hé péngyou yìqǐ chī zǎocān. Wǒmen zài chácāntīng zuòxià. Wǒ xiǎng diǎn yí ge huǒtuǐ jīdàn sānmíngzhì. Wǒ péngyou zé xiǎng chī bōluóbāo. Wǒmen zài diǎn liǎng bēi rè nǎichá."
+      },
+      "hokkien": {
+        "text": null,
+        "romanization": null,
+        "dialect": null,
+        "orthography": null,
+        "status": "unavailable",
+        "notes": "No reliable Hokkien equivalent was supplied for this context.",
+        "sources": []
+      },
+      "tokens": [
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t0",
+          "text": "我",
+          "jyutping": "ngo5",
+          "gloss": "I"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t1",
+          "text": "同",
+          "jyutping": "tung4",
+          "gloss": "with"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t2",
+          "text": "朋友",
+          "jyutping": "pang4 jau5",
+          "gloss": "a friend"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t3",
+          "text": "一齊",
+          "jyutping": "jat1 cai4",
+          "gloss": "together"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t4",
+          "text": "食",
+          "jyutping": "sik6",
+          "gloss": "eat"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t5",
+          "text": "早餐",
+          "jyutping": "zou2 caan1",
+          "gloss": "breakfast"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t6",
+          "text": "。",
+          "jyutping": "",
+          "gloss": "punctuation"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t7",
+          "text": "我哋",
+          "jyutping": "ngo5 dei6",
+          "gloss": "we"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t8",
+          "text": "喺",
+          "jyutping": "hai2",
+          "gloss": "at"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t9",
+          "text": "茶餐廳",
+          "jyutping": "caa4 caan1 teng1",
+          "gloss": "Hong Kong-style café"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t10",
+          "text": "坐低",
+          "jyutping": "co5 dai1",
+          "gloss": "sit down"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t11",
+          "text": "。",
+          "jyutping": "",
+          "gloss": "punctuation"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t12",
+          "text": "我",
+          "jyutping": "ngo5",
+          "gloss": "I"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t13",
+          "text": "想",
+          "jyutping": "soeng2",
+          "gloss": "would like to"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t14",
+          "text": "叫",
+          "jyutping": "giu3",
+          "gloss": "order"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t15",
+          "text": "個",
+          "jyutping": "go3",
+          "gloss": "a; one (classifier)"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t16",
+          "text": "火腿",
+          "jyutping": "fo2 teoi2",
+          "gloss": "ham"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t17",
+          "text": "蛋",
+          "jyutping": "daan2",
+          "gloss": "egg"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t18",
+          "text": "三文治",
+          "jyutping": "saam1 man4 zi6",
+          "gloss": "sandwich"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t19",
+          "text": "。",
+          "jyutping": "",
+          "gloss": "punctuation"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t20",
+          "text": "我",
+          "jyutping": "ngo5",
+          "gloss": "my"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t21",
+          "text": "朋友",
+          "jyutping": "pang4 jau5",
+          "gloss": "friend"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t22",
+          "text": "就",
+          "jyutping": "zau6",
+          "gloss": "for their part"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t23",
+          "text": "想",
+          "jyutping": "soeng2",
+          "gloss": "wants to"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t24",
+          "text": "食",
+          "jyutping": "sik6",
+          "gloss": "eat"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t25",
+          "text": "菠蘿包",
+          "jyutping": "bo1 lo4 baau1",
+          "gloss": "pineapple bun"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t26",
+          "text": "。",
+          "jyutping": "",
+          "gloss": "punctuation"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t27",
+          "text": "我哋",
+          "jyutping": "ngo5 dei6",
+          "gloss": "we"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t28",
+          "text": "再",
+          "jyutping": "zoi3",
+          "gloss": "also; then"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t29",
+          "text": "叫",
+          "jyutping": "giu3",
+          "gloss": "order"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t30",
+          "text": "兩",
+          "jyutping": "loeng5",
+          "gloss": "two"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t31",
+          "text": "杯",
+          "jyutping": "bui1",
+          "gloss": "cups (classifier)"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t32",
+          "text": "熱",
+          "jyutping": "jit6",
+          "gloss": "hot"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t33",
+          "text": "奶茶",
+          "jyutping": "naai5 caa4",
+          "gloss": "milk tea"
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.t34",
+          "text": "。",
+          "jyutping": "",
+          "gloss": "punctuation"
+        }
+      ],
+      "spans": [
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s0",
+          "start": 0,
+          "end": 1,
+          "text": "我",
+          "jyutping": "ngo5",
+          "english": "I",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s1",
+          "start": 1,
+          "end": 2,
+          "text": "同",
+          "jyutping": "tung4",
+          "english": "with",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s2",
+          "start": 2,
+          "end": 3,
+          "text": "朋友",
+          "jyutping": "pang4 jau5",
+          "english": "a friend",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s3",
+          "start": 3,
+          "end": 4,
+          "text": "一齊",
+          "jyutping": "jat1 cai4",
+          "english": "together",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s4",
+          "start": 4,
+          "end": 5,
+          "text": "食",
+          "jyutping": "sik6",
+          "english": "eat",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s5",
+          "start": 5,
+          "end": 6,
+          "text": "早餐",
+          "jyutping": "zou2 caan1",
+          "english": "breakfast",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s6",
+          "start": 6,
+          "end": 7,
+          "text": "。",
+          "jyutping": "",
+          "english": "punctuation",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s7",
+          "start": 1,
+          "end": 3,
+          "text": "同朋友",
+          "jyutping": "tung4 pang4 jau5",
+          "english": "with a friend",
+          "explanation": "同 introduces the person accompanying the speaker.",
+          "mandarin": {
+            "text": "和朋友",
+            "pinyin": "hé péngyou",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": "佮朋友",
+            "romanization": "kah pêng-iú",
+            "dialect": "General Southern Min",
+            "orthography": "POJ",
+            "status": "draft",
+            "sources": [],
+            "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+          },
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s8",
+          "start": 3,
+          "end": 6,
+          "text": "一齊食早餐",
+          "jyutping": "jat1 cai4 sik6 zou2 caan1",
+          "english": "have breakfast together",
+          "explanation": "一齊 goes before the activity that the speaker and friend share.",
+          "mandarin": {
+            "text": "一起吃早餐",
+            "pinyin": "yìqǐ chī zǎocān",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": "做伙食早頓",
+            "romanization": "chò-hóe chia̍h chá-tǹg",
+            "dialect": "General Southern Min",
+            "orthography": "POJ",
+            "status": "draft",
+            "sources": [],
+            "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+          },
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s9",
+          "start": 0,
+          "end": 7,
+          "text": "我同朋友一齊食早餐。",
+          "jyutping": "ngo5 tung4 pang4 jau5 jat1 cai4 sik6 zou2 caan1",
+          "english": "I’m having breakfast with a friend.",
+          "explanation": null,
+          "mandarin": {
+            "text": "我和朋友一起吃早餐。",
+            "pinyin": "Wǒ hé péngyou yìqǐ chī zǎocān.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": "我佮朋友做伙食早頓。",
+            "romanization": "Góa kah pêng-iú chò-hóe chia̍h chá-tǹg.",
+            "dialect": "General Southern Min",
+            "orthography": "POJ",
+            "status": "draft",
+            "sources": [],
+            "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+          },
+          "learningPointIDs": [
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.p0"
+          ]
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s10",
+          "start": 7,
+          "end": 8,
+          "text": "我哋",
+          "jyutping": "ngo5 dei6",
+          "english": "we",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s11",
+          "start": 8,
+          "end": 9,
+          "text": "喺",
+          "jyutping": "hai2",
+          "english": "at",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s12",
+          "start": 9,
+          "end": 10,
+          "text": "茶餐廳",
+          "jyutping": "caa4 caan1 teng1",
+          "english": "Hong Kong-style café",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s13",
+          "start": 10,
+          "end": 11,
+          "text": "坐低",
+          "jyutping": "co5 dai1",
+          "english": "sit down",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s14",
+          "start": 11,
+          "end": 12,
+          "text": "。",
+          "jyutping": "",
+          "english": "punctuation",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s15",
+          "start": 8,
+          "end": 10,
+          "text": "喺茶餐廳",
+          "jyutping": "hai2 caa4 caan1 teng1",
+          "english": "at a Hong Kong-style café",
+          "explanation": "The location phrase comes before 坐低, the action.",
+          "mandarin": {
+            "text": "在茶餐厅",
+            "pinyin": "zài chácāntīng",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": null,
+            "romanization": null,
+            "dialect": null,
+            "orthography": null,
+            "status": "unavailable",
+            "notes": "No reliable Hokkien equivalent was supplied for this context.",
+            "sources": []
+          },
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s16",
+          "start": 7,
+          "end": 12,
+          "text": "我哋喺茶餐廳坐低。",
+          "jyutping": "ngo5 dei6 hai2 caa4 caan1 teng1 co5 dai1",
+          "english": "We sit down at a Hong Kong-style café.",
+          "explanation": null,
+          "mandarin": {
+            "text": "我们在茶餐厅坐下。",
+            "pinyin": "Wǒmen zài chácāntīng zuòxià.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": null,
+            "romanization": null,
+            "dialect": null,
+            "orthography": null,
+            "status": "unavailable",
+            "notes": "No reliable Hokkien equivalent was supplied for this context.",
+            "sources": []
+          },
+          "learningPointIDs": [
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.p0",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.p1",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.p2"
+          ]
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s17",
+          "start": 12,
+          "end": 13,
+          "text": "我",
+          "jyutping": "ngo5",
+          "english": "I",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s18",
+          "start": 13,
+          "end": 14,
+          "text": "想",
+          "jyutping": "soeng2",
+          "english": "would like to",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s19",
+          "start": 14,
+          "end": 15,
+          "text": "叫",
+          "jyutping": "giu3",
+          "english": "order",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s20",
+          "start": 15,
+          "end": 16,
+          "text": "個",
+          "jyutping": "go3",
+          "english": "a; one (classifier)",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s21",
+          "start": 16,
+          "end": 17,
+          "text": "火腿",
+          "jyutping": "fo2 teoi2",
+          "english": "ham",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s22",
+          "start": 17,
+          "end": 18,
+          "text": "蛋",
+          "jyutping": "daan2",
+          "english": "egg",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s23",
+          "start": 18,
+          "end": 19,
+          "text": "三文治",
+          "jyutping": "saam1 man4 zi6",
+          "english": "sandwich",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s24",
+          "start": 19,
+          "end": 20,
+          "text": "。",
+          "jyutping": "",
+          "english": "punctuation",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s25",
+          "start": 13,
+          "end": 15,
+          "text": "想叫",
+          "jyutping": "soeng2 giu3",
+          "english": "would like to order",
+          "explanation": "想 softens the statement into what the speaker would like to order.",
+          "mandarin": {
+            "text": "想点",
+            "pinyin": "xiǎng diǎn",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": null,
+            "romanization": null,
+            "dialect": null,
+            "orthography": null,
+            "status": "unavailable",
+            "notes": "No reliable Hokkien equivalent was supplied for this context.",
+            "sources": []
+          },
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s26",
+          "start": 15,
+          "end": 19,
+          "text": "個火腿蛋三文治",
+          "jyutping": "go3 fo2 teoi2 daan2 saam1 man4 zi6",
+          "english": "a ham and egg sandwich",
+          "explanation": "個 counts the sandwich. In this casual ordering context, 一 is omitted before 個.",
+          "mandarin": {
+            "text": "一个火腿鸡蛋三明治",
+            "pinyin": "yí ge huǒtuǐ jīdàn sānmíngzhì",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": null,
+            "romanization": null,
+            "dialect": null,
+            "orthography": null,
+            "status": "unavailable",
+            "notes": "No reliable Hokkien equivalent was supplied for this context.",
+            "sources": []
+          },
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s27",
+          "start": 12,
+          "end": 20,
+          "text": "我想叫個火腿蛋三文治。",
+          "jyutping": "ngo5 soeng2 giu3 go3 fo2 teoi2 daan2 saam1 man4 zi6",
+          "english": "I’d like to order a ham and egg sandwich.",
+          "explanation": null,
+          "mandarin": {
+            "text": "我想点一个火腿鸡蛋三明治。",
+            "pinyin": "Wǒ xiǎng diǎn yí ge huǒtuǐ jīdàn sānmíngzhì.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": null,
+            "romanization": null,
+            "dialect": null,
+            "orthography": null,
+            "status": "unavailable",
+            "notes": "No reliable Hokkien equivalent was supplied for this context.",
+            "sources": []
+          },
+          "learningPointIDs": [
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.p0",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.p1",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.p2"
+          ]
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s28",
+          "start": 20,
+          "end": 21,
+          "text": "我",
+          "jyutping": "ngo5",
+          "english": "my",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s29",
+          "start": 21,
+          "end": 22,
+          "text": "朋友",
+          "jyutping": "pang4 jau5",
+          "english": "friend",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s30",
+          "start": 22,
+          "end": 23,
+          "text": "就",
+          "jyutping": "zau6",
+          "english": "for their part",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s31",
+          "start": 23,
+          "end": 24,
+          "text": "想",
+          "jyutping": "soeng2",
+          "english": "wants to",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s32",
+          "start": 24,
+          "end": 25,
+          "text": "食",
+          "jyutping": "sik6",
+          "english": "eat",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s33",
+          "start": 25,
+          "end": 26,
+          "text": "菠蘿包",
+          "jyutping": "bo1 lo4 baau1",
+          "english": "pineapple bun",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s34",
+          "start": 26,
+          "end": 27,
+          "text": "。",
+          "jyutping": "",
+          "english": "punctuation",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s35",
+          "start": 20,
+          "end": 22,
+          "text": "我朋友",
+          "jyutping": "ngo5 pang4 jau5",
+          "english": "my friend",
+          "explanation": "With a close personal relationship, Cantonese often leaves out the possessive 嘅.",
+          "mandarin": {
+            "text": "我的朋友",
+            "pinyin": "wǒ de péngyou",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": "我的朋友",
+            "romanization": "góa ê pêng-iú",
+            "dialect": "General Southern Min",
+            "orthography": "POJ",
+            "status": "draft",
+            "sources": [],
+            "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+          },
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s36",
+          "start": 23,
+          "end": 26,
+          "text": "想食菠蘿包",
+          "jyutping": "soeng2 sik6 bo1 lo4 baau1",
+          "english": "wants to eat a pineapple bun",
+          "explanation": "This reuses 想 before 食 and names the friend’s choice.",
+          "mandarin": {
+            "text": "想吃菠萝包",
+            "pinyin": "xiǎng chī bōluóbāo",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": null,
+            "romanization": null,
+            "dialect": null,
+            "orthography": null,
+            "status": "unavailable",
+            "notes": "No reliable Hokkien equivalent was supplied for this context.",
+            "sources": []
+          },
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s37",
+          "start": 20,
+          "end": 27,
+          "text": "我朋友就想食菠蘿包。",
+          "jyutping": "ngo5 pang4 jau5 zau6 soeng2 sik6 bo1 lo4 baau1",
+          "english": "My friend, on the other hand, wants a pineapple bun.",
+          "explanation": null,
+          "mandarin": {
+            "text": "我朋友则想吃菠萝包。",
+            "pinyin": "Wǒ péngyou zé xiǎng chī bōluóbāo.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": null,
+            "romanization": null,
+            "dialect": null,
+            "orthography": null,
+            "status": "unavailable",
+            "notes": "No reliable Hokkien equivalent was supplied for this context.",
+            "sources": []
+          },
+          "learningPointIDs": [
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.p0",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.p1"
+          ]
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s38",
+          "start": 27,
+          "end": 28,
+          "text": "我哋",
+          "jyutping": "ngo5 dei6",
+          "english": "we",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s39",
+          "start": 28,
+          "end": 29,
+          "text": "再",
+          "jyutping": "zoi3",
+          "english": "also; then",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s40",
+          "start": 29,
+          "end": 30,
+          "text": "叫",
+          "jyutping": "giu3",
+          "english": "order",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s41",
+          "start": 30,
+          "end": 31,
+          "text": "兩",
+          "jyutping": "loeng5",
+          "english": "two",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s42",
+          "start": 31,
+          "end": 32,
+          "text": "杯",
+          "jyutping": "bui1",
+          "english": "cups (classifier)",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s43",
+          "start": 32,
+          "end": 33,
+          "text": "熱",
+          "jyutping": "jit6",
+          "english": "hot",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s44",
+          "start": 33,
+          "end": 34,
+          "text": "奶茶",
+          "jyutping": "naai5 caa4",
+          "english": "milk tea",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s45",
+          "start": 34,
+          "end": 35,
+          "text": "。",
+          "jyutping": "",
+          "english": "punctuation",
+          "explanation": null,
+          "mandarin": null,
+          "hokkien": null,
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s46",
+          "start": 28,
+          "end": 30,
+          "text": "再叫",
+          "jyutping": "zoi3 giu3",
+          "english": "also order",
+          "explanation": "再 adds the drinks to the food choices already mentioned; it does not mean ordering the same drinks twice here.",
+          "mandarin": {
+            "text": "再点",
+            "pinyin": "zài diǎn",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": "閣叫",
+            "romanization": "koh kiò",
+            "dialect": "General Southern Min",
+            "orthography": "POJ",
+            "status": "draft",
+            "sources": [],
+            "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+          },
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s47",
+          "start": 30,
+          "end": 34,
+          "text": "兩杯熱奶茶",
+          "jyutping": "loeng5 bui1 jit6 naai5 caa4",
+          "english": "two cups of hot milk tea",
+          "explanation": "Use 兩 before the classifier 杯. 熱 specifies that the milk tea is hot.",
+          "mandarin": {
+            "text": "两杯热奶茶",
+            "pinyin": "liǎng bēi rè nǎichá",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": "兩杯燒奶茶",
+            "romanization": "nn̄g poe sio leng-tê",
+            "dialect": "General Southern Min",
+            "orthography": "POJ",
+            "status": "draft",
+            "sources": [],
+            "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+          },
+          "learningPointIDs": []
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.s48",
+          "start": 27,
+          "end": 35,
+          "text": "我哋再叫兩杯熱奶茶。",
+          "jyutping": "ngo5 dei6 zoi3 giu3 loeng5 bui1 jit6 naai5 caa4",
+          "english": "We also order two cups of hot milk tea.",
+          "explanation": null,
+          "mandarin": {
+            "text": "我们再点两杯热奶茶。",
+            "pinyin": "Wǒmen zài diǎn liǎng bēi rè nǎichá.",
+            "status": "draft"
+          },
+          "hokkien": {
+            "text": "阮閣叫兩杯燒奶茶。",
+            "romanization": "Goán koh kiò nn̄g poe sio leng-tê.",
+            "dialect": "General Southern Min",
+            "orthography": "POJ",
+            "status": "draft",
+            "sources": [],
+            "notes": "AI draft general Southern Min fallback, not verified Philippine Hokkien. POJ spelling. Fluent-speaker review needed."
+          },
+          "learningPointIDs": [
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.p0",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.p1",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.p2"
+          ]
+        },
+        {
+          "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph.full",
+          "start": 0,
+          "end": 35,
+          "text": "我同朋友一齊食早餐。我哋喺茶餐廳坐低。我想叫個火腿蛋三文治。我朋友就想食菠蘿包。我哋再叫兩杯熱奶茶。",
+          "jyutping": "ngo5 tung4 pang4 jau5 jat1 cai4 sik6 zou2 caan1 ngo5 dei6 hai2 caa4 caan1 teng1 co5 dai1 ngo5 soeng2 giu3 go3 fo2 teoi2 daan2 saam1 man4 zi6 ngo5 pang4 jau5 zau6 soeng2 sik6 bo1 lo4 baau1 ngo5 dei6 zoi3 giu3 loeng5 bui1 jit6 naai5 caa4",
+          "english": "I’m having breakfast with a friend. We sit down at a Hong Kong-style café. I’d like to order a ham and egg sandwich. My friend, on the other hand, wants a pineapple bun. We also order two cups of hot milk tea.",
+          "explanation": null,
+          "mandarin": {
+            "status": "draft",
+            "text": "我和朋友一起吃早餐。我们在茶餐厅坐下。我想点一个火腿鸡蛋三明治。我朋友则想吃菠萝包。我们再点两杯热奶茶。",
+            "pinyin": "Wǒ hé péngyou yìqǐ chī zǎocān. Wǒmen zài chácāntīng zuòxià. Wǒ xiǎng diǎn yí ge huǒtuǐ jīdàn sānmíngzhì. Wǒ péngyou zé xiǎng chī bōluóbāo. Wǒmen zài diǎn liǎng bēi rè nǎichá."
+          },
+          "hokkien": {
+            "text": null,
+            "romanization": null,
+            "dialect": null,
+            "orthography": null,
+            "status": "unavailable",
+            "notes": "No reliable Hokkien equivalent was supplied for this context.",
+            "sources": []
+          },
+          "learningPointIDs": [
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.p0",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.p0",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.p1",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.p2",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.p0",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.p1",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.p2",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.p0",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.p1",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.p0",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.p1",
+            "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.p2"
+          ]
+        }
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.stage0",
+      "kind": "word",
+      "title": "Start with a word",
+      "unitIDs": [
+        "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.seed"
+      ],
+      "newLearningPointIDs": [
+        "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.seed.p0"
+      ]
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.stage1",
+      "kind": "phrase",
+      "title": "Build a phrase",
+      "unitIDs": [
+        "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.phrase"
+      ],
+      "newLearningPointIDs": [
+        "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.phrase.p0",
+        "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.phrase.p1"
+      ]
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.stage2",
+      "kind": "sentence",
+      "title": "Make a sentence",
+      "unitIDs": [
+        "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0"
+      ],
+      "newLearningPointIDs": [
+        "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.p0"
+      ]
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.stage3",
+      "kind": "connected",
+      "title": "Connect the ideas",
+      "unitIDs": [
+        "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.connected"
+      ],
+      "newLearningPointIDs": [
+        "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.p0",
+        "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.p1",
+        "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.p2"
+      ]
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.stage4",
+      "kind": "paragraph",
+      "title": "One complete paragraph",
+      "unitIDs": [
+        "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.paragraph"
+      ],
+      "newLearningPointIDs": [
+        "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.p0",
+        "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.p1",
+        "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.p2",
+        "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.p0",
+        "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.p1",
+        "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.p0",
+        "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.p1",
+        "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.p2"
+      ]
+    }
+  ],
+  "learningPoints": [
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.seed.p0",
+      "category": "vocabulary",
+      "expression": "早餐",
+      "meaning": "breakfast",
+      "explanation": "早餐 names the morning meal. Use 食早餐 to say “have breakfast.”"
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.phrase.p0",
+      "category": "vocabulary",
+      "expression": "一齊",
+      "meaning": "together",
+      "explanation": "The everyday Cantonese word for “together”; place it before the action."
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.phrase.p1",
+      "category": "expression",
+      "expression": "食早餐",
+      "meaning": "have breakfast",
+      "explanation": "Cantonese uses 食 for eating a meal, where English often uses “have.”"
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part0.p0",
+      "category": "grammar",
+      "expression": "同朋友",
+      "meaning": "with a friend",
+      "explanation": "Use 同 before a person to say who you do something with."
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.p0",
+      "category": "vocabulary",
+      "expression": "我哋",
+      "meaning": "we; us",
+      "explanation": "我哋 refers to the speaker and other people—here, the friend too."
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.p1",
+      "category": "grammar",
+      "expression": "喺＋地方＋動作",
+      "meaning": "do something at a place",
+      "explanation": "Put 喺 plus a place before the action to say where it happens."
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part1.p2",
+      "category": "vocabulary",
+      "expression": "坐低",
+      "meaning": "sit down",
+      "explanation": "低 adds the idea of moving down. 坐低 is the everyday way to say “sit down.”"
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.p0",
+      "category": "grammar",
+      "expression": "想＋動詞",
+      "meaning": "would like to do something",
+      "explanation": "想 before a verb expresses what you want or would like to do."
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.p1",
+      "category": "vocabulary",
+      "expression": "叫",
+      "meaning": "order",
+      "explanation": "In a café or restaurant, 叫 commonly means to order food or drinks."
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part2.p2",
+      "category": "vocabulary",
+      "expression": "三文治",
+      "meaning": "sandwich",
+      "explanation": "This is the usual Hong Kong Cantonese word for a sandwich."
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.p0",
+      "category": "grammar",
+      "expression": "就",
+      "meaning": "for their part; on the other hand",
+      "explanation": "Here 就 gently contrasts the friend’s choice with the speaker’s sandwich."
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part3.p1",
+      "category": "vocabulary",
+      "expression": "菠蘿包",
+      "meaning": "pineapple bun",
+      "explanation": "A Hong Kong sweet bun named for its pineapple-like crust; it usually contains no pineapple."
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.p0",
+      "category": "grammar",
+      "expression": "再叫",
+      "meaning": "also order; order additionally",
+      "explanation": "再 before 叫 introduces something else to add to the order."
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.p1",
+      "category": "grammar",
+      "expression": "兩杯",
+      "meaning": "two cups",
+      "explanation": "Use 兩, rather than 二, when counting two cups of a drink."
+    },
+    {
+      "id": "generated.901f192d-642c-4a4e-97b9-f00f8395eadb.part4.p2",
+      "category": "vocabulary",
+      "expression": "熱奶茶",
+      "meaning": "hot milk tea",
+      "explanation": "Put 熱 before a drink to request the hot version."
+    }
+  ],
+  "metadata": {
+    "source": "OpenAI structured generation; language draft, not fluent-speaker verified.",
+    "promptVersion": "lesson-2",
+    "validationStatus": "draft",
+    "modelID": "gpt-6.1-sol",
+    "createdAt": "2026-12-02T05:55:17.917Z"
+  }
+}
