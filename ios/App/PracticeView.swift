@@ -14,16 +14,24 @@ import UIKit
     private var timeout: Task<Void, Never>?
     private var requestID = UUID()
     private var recognizer: SFSpeechRecognizer?
+    private let authorize: () async -> Bool
+    private let makeRecognizer: () -> SFSpeechRecognizer?
+    init(authorize: @escaping () async -> Bool = {
+        await withCheckedContinuation { continuation in
+            SFSpeechRecognizer.requestAuthorization { continuation.resume(returning: $0 == .authorized) }
+        }
+    }, makeRecognizer: @escaping () -> SFSpeechRecognizer? = { SFSpeechRecognizer(locale: Locale(identifier: "zh-HK")) }) {
+        self.authorize = authorize; self.makeRecognizer = makeRecognizer
+    }
     func check(file: URL, target: String) {
         cancel(); transcript = nil; message = nil; busy = true
+        guard file.isFileURL else { finish("Only a local practice recording can be checked."); return }
         let id = UUID(); requestID = id
         Task {
-            let authorized = await withCheckedContinuation { continuation in
-                SFSpeechRecognizer.requestAuthorization { continuation.resume(returning: $0 == .authorized) }
-            }
+            let authorized = await authorize()
             guard requestID == id else { return }
             guard authorized else { finish("Speech permission is off. You can still record and compare by listening."); return }
-            guard let recognizer = SFSpeechRecognizer(locale: Locale(identifier: "zh-HK")),
+            guard let recognizer = makeRecognizer(), CantoneseVoiceLocale.accepts(recognizer.locale.identifier),
                   recognizer.supportsOnDeviceRecognition, recognizer.isAvailable else {
                 finish("On-device Cantonese recognition is unavailable on this iPad. Nothing was uploaded. You can still compare your recording with the reference."); return
             }

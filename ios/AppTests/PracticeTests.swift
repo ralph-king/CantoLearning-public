@@ -4,6 +4,39 @@ import XCTest
 @testable import CantoLearning
 
 final class PracticeTests: XCTestCase {
+    @MainActor func testSpeechDenialAndUnavailableRecognizerRetainFileWithoutStartingRecognition() async throws {
+        let file = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString + ".m4a")
+        try Data([1, 2, 3]).write(to: file)
+        defer { try? FileManager.default.removeItem(at: file) }
+        var factories = 0
+        let denied = LocalTranscriptCheck(authorize: { false }, makeRecognizer: { factories += 1; return nil })
+        denied.check(file: file, target: "食飯")
+        for _ in 0..<20 { if !denied.busy { break }; try await Task.sleep(for: .milliseconds(10)) }
+        XCTAssertEqual(factories, 0)
+        XCTAssertTrue(denied.message?.contains("permission is off") == true)
+        let unavailable = LocalTranscriptCheck(authorize: { true }, makeRecognizer: { factories += 1; return nil })
+        unavailable.check(file: file, target: "食飯")
+        for _ in 0..<20 { if !unavailable.busy { break }; try await Task.sleep(for: .milliseconds(10)) }
+        XCTAssertEqual(factories, 1)
+        XCTAssertTrue(unavailable.message?.contains("Nothing was uploaded") == true)
+        XCTAssertNil(unavailable.transcript)
+        XCTAssertEqual(try Data(contentsOf: file), Data([1, 2, 3]))
+    }
+    @MainActor func testSpeechCancellationInvalidatesLatePermissionAndRejectsRemoteFiles() async throws {
+        var factories = 0
+        let check = LocalTranscriptCheck(authorize: {
+            try? await Task.sleep(for: .milliseconds(80)); return true
+        }, makeRecognizer: { factories += 1; return nil })
+        check.check(file: URL(fileURLWithPath: "/unused-local-test.m4a"), target: "食飯")
+        check.cancel()
+        try await Task.sleep(for: .milliseconds(150))
+        XCTAssertFalse(check.busy); XCTAssertNil(check.transcript); XCTAssertNil(check.message)
+        XCTAssertEqual(factories, 0)
+        check.check(file: URL(string: "https://example.invalid/recording.m4a")!, target: "食飯")
+        XCTAssertFalse(check.busy)
+        XCTAssertTrue(check.message?.contains("Only a local") == true)
+        XCTAssertEqual(factories, 0)
+    }
     @MainActor func testDeniedPermissionNeverCreatesARecordingAndCanRetry() async throws {
         let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
         let recording = PracticeRecording(identifier: "test", text: "食飯", directory: directory, permission: { false })

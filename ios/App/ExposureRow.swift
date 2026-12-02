@@ -21,7 +21,7 @@ struct ExposureRow: View {
             }.padding(.vertical, 8)
         } label: {
             VStack(alignment: .leading, spacing: 8) {
-                HStack { Text(point.expression).font(.title3.bold()); Spacer(); Text("\(exposure.encounters) encounters").font(.caption) }
+                HStack { Text(point.expression).font(.title3.bold()).accessibilityIdentifier("exposure.\(point.id)"); Spacer(); Text("\(exposure.encounters) encounters").font(.caption) }
                 if let (unit, selection) = context {
                     if selection.surface(in: unit) != point.expression { Text("Example: \(selection.surface(in: unit) ?? "")").font(.caption) }
                     ReferenceText(value: selection.displayReading(in: unit)).foregroundStyle(.secondary)
@@ -29,6 +29,6 @@ struct ExposureRow: View {
                 else { Text("Jyutping unavailable for this saved expression").font(.caption) }
                 Text(point.meaning)
             }.padding(.vertical, 8)
-        }.accessibilityIdentifier("exposure.\(point.id)")
+        }
     }
 }

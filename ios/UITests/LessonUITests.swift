@@ -3,6 +3,21 @@ import UIKit
 
 final class LessonUITests: XCTestCase {
     override func setUpWithError() throws { continueAfterFailure = false }
+    /// SwiftUI can report controls below the viewport or behind the stage footer
+    /// as hittable. Require the entire control inside the visible content area.
+    private func reveal(_ element: XCUIElement, in app: XCUIApplication) {
+        for _ in 0..<12 {
+            if element.exists {
+                let frame = element.frame
+                let top = app.navigationBars.firstMatch.frame.maxY + 12
+                let footer = app.buttons["stage.next"]
+                let bottom = footer.exists ? footer.frame.minY - 30 : app.frame.maxY - 80
+                if frame.minY >= top, frame.maxY <= bottom, element.isHittable { return }
+                if frame.minY < top { app.swipeDown() } else { app.swipeUp() }
+            } else { app.swipeUp() }
+        }
+        XCTFail("Could not reveal \(element)")
+    }
     func testSelectionSeedsLessonAndPracticeScreenStartsWithoutRecording() throws {
         let app = XCUIApplication(); app.launch()
         XCTAssertTrue(app.buttons["lesson.paragraph"].waitForExistence(timeout: 15))
@@ -11,7 +26,7 @@ final class LessonUITests: XCTestCase {
         app.buttons["4. Add a reason"].tap()
         app.buttons["phrases.p.connected.v1"].tap(); app.buttons["好耐冇見"].tap()
         let create = app.buttons["selection.create"]
-        for _ in 0..<8 { if create.isHittable { break }; app.swipeUp() }
+        reveal(create, in: app)
         XCTAssertTrue(app.buttons["Listen to selection"].exists)
         create.tap()
         XCTAssertTrue(app.textFields["create.seed"].waitForExistence(timeout: 5))
@@ -19,7 +34,7 @@ final class LessonUITests: XCTestCase {
         XCTAssertTrue(app.buttons["create.generate"].isEnabled)
         app.buttons["Close"].tap() // Do not make a paid generation call.
         let practice = app.buttons["practice.p.connected.v1"]
-        for _ in 0..<8 { if practice.isHittable { break }; app.swipeDown() }
+        reveal(practice, in: app)
         practice.tap()
         XCTAssertTrue(app.buttons["practice.record"].waitForExistence(timeout: 5))
         XCTAssertFalse(app.buttons["practice.check"].isEnabled)
@@ -75,10 +90,7 @@ final class LessonUITests: XCTestCase {
         let font = UIFont.preferredFont(forTextStyle: .title2)
         text.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: font.pointSize / 2, dy: 8 + font.lineHeight / 2)).tap()
         XCTAssertEqual(app.staticTexts["selection.surface"].label, "Selected · 食飯")
-        for _ in 0..<8 {
-            if app.buttons["Adjust characters"].isHittable { break }
-            app.swipeUp()
-        }
+        reveal(app.buttons["Adjust characters"], in: app)
         app.buttons["Adjust characters"].tap()
         app.buttons["Remove last character"].tap()
         XCTAssertEqual(app.staticTexts["selection.surface"].label, "Selected · 食")
@@ -139,10 +151,7 @@ final class LessonUITests: XCTestCase {
         app.buttons["phrases.p.connected.v1"].tap()
         app.buttons["好耐冇見"].tap()
         XCTAssertEqual(app.staticTexts["selection.gloss"].label, "haven't seen each other for a long time")
-        for _ in 0..<5 {
-            if app.buttons["Add next"].isHittable { break }
-            app.swipeUp()
-        }
+        reveal(app.buttons["Add next"], in: app)
         app.buttons["Add next"].tap()
         XCTAssertEqual(app.staticTexts["selection.surface"].label, "Selected · 好耐冇見喇")
         app.buttons["Remove last"].tap()

@@ -6,6 +6,8 @@ Implemented: A/B Cantonese voice choices and sequential per-turn cached playback
 
 Local contract/service tests: 56 passed; fixture and build configuration audits passed. Added core/app/UI tests await native CI. No new package verified yet. Stable bundle ID com.ralph.cantolearning; no live provider calls or recording uploads in automated tests. Physical recording permissions, route interruptions, recognition availability/quality and separate voice playback require device acceptance. Siri voices remain unavailable when not exposed by Apple's public speech API.
 
+Initial native run [46984741614](https://github.com/ralph-king/CantoLearning-public/actions/runs/46984741614) compiled source 7741106 and passed all 39 core / 29 app tests, including sequential local playback and real Cantonese rendering, plus 56 portable/service tests. Six UI tests passed; three failed. Two automated taps targeted offscreen/footer-covered controls despite XCTest reporting hittability; exposure details were displayed but inherited the row container identifier. Corrected scrolling and identifier scope without removing assertions. Added local speech denial/unavailability/cancel tests. Full rerun pending; the failed test gate produced no arm64 package or IPA.
+
 ## 0.3.1 (6)
 
 Implemented: Cantonese voice picker, saved device-local choice, explicit compatible locale recognition, direct-language lookup fallback, separate voice caches and shareable voice diagnostics. No Mandarin or personal-voice fallback. Existing lessons, identifiers and audio cache format remain unchanged.
