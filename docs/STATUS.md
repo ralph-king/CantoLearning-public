@@ -1,5 +1,11 @@
 # Public build status
 
+## 0.4.0 (7) — native verification pending
+
+Implemented: A/B Cantonese voice choices and sequential per-turn cached playback, selected-range audio, unified word/character highlighter, expandable exposure rows with contextual references/English/Jyutping, and a prefilled lesson form from selection. Generation remains explicit. Local microphone capture is limited to 60 seconds; replay/retry/Keep/delete are available. Temporary recordings are discarded on close unless explicitly kept, retained attempts are excluded from iCloud and lesson backups. Optional on-device Cantonese transcript comparison refuses cloud fallback and does not assess pronunciation or tones.
+
+Local contract/service tests: 56 passed; fixture and build configuration audits passed. Added core/app/UI tests await native CI. No new package verified yet. Stable bundle ID com.ralph.cantolearning; no live provider calls or recording uploads in automated tests. Physical recording permissions, route interruptions, recognition availability/quality and separate voice playback require device acceptance. Siri voices remain unavailable when not exposed by Apple's public speech API.
+
 ## 0.3.1 (6)
 
 Implemented: Cantonese voice picker, saved device-local choice, explicit compatible locale recognition, direct-language lookup fallback, separate voice caches and shareable voice diagnostics. No Mandarin or personal-voice fallback. Existing lessons, identifiers and audio cache format remain unchanged.

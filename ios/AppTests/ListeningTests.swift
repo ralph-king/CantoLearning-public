@@ -3,6 +3,38 @@ import XCTest
 @testable import CantoLearning
 
 final class ListeningTests: XCTestCase {
+    @MainActor func testDialogueUsesSpeakerVoicesInOrderAndReplaysWithoutNewRendering() async throws {
+        let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
+        defer { try? FileManager.default.removeItem(at: directory) }
+        let suite = "DialogueTests." + UUID().uuidString
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: suite))
+        defer { defaults.removePersistentDomain(forName: suite) }
+        let renderer = TestSpeechRenderer()
+        renderer.voices = [ListeningVoice(id: "hk-a", name: "A", language: "zh-HK"), ListeningVoice(id: "hk-b", name: "B", language: "yue-HK")]
+        let listening = CantoneseListening(renderer: renderer, directory: directory, defaults: defaults)
+        await listening.checkVoices()
+        listening.selectSpeakerVoice("hk-a", speaker: "A")
+        listening.selectSpeakerVoice("hk-b", speaker: "B")
+        listening.playSegments([("你好", "A"), ("你好", "B"), ("食飯", "A")], rate: 0.75, identifier: "dialogue")
+        for _ in 0..<100 {
+            if listening.message?.hasPrefix("Finished") == true { break }
+            try await Task.sleep(for: .milliseconds(100))
+        }
+        XCTAssertTrue(listening.message?.hasPrefix("Finished") == true, listening.message ?? "No playback result")
+        XCTAssertEqual(renderer.renderedVoices, ["hk-a", "hk-b", "hk-a"])
+        XCTAssertEqual(listening.player.loadedFileURL?.lastPathComponent, CantoneseListening.key(text: "食飯", voiceID: "hk-a") + ".wav")
+        listening.replay()
+        XCTAssertEqual(listening.player.loadedFileURL?.lastPathComponent, CantoneseListening.key(text: "你好", voiceID: "hk-a") + ".wav")
+        XCTAssertEqual(renderer.calls, 3)
+        listening.cancel()
+        let reopened = CantoneseListening(renderer: renderer, directory: directory, defaults: defaults)
+        XCTAssertEqual(reopened.speakerVoices, ["A": "hk-a", "B": "hk-b"])
+        renderer.voices = []
+        _ = try await reopened.file(for: "你好", speaker: "B")
+        XCTAssertEqual(renderer.calls, 3)
+        do { _ = try await reopened.file(for: "飲茶", speaker: "B"); XCTFail("No silent fallback") }
+        catch ListeningError.selectedVoiceUnavailable { }
+    }
     @MainActor func testCantoneseAliasIsPlayableAndDiagnosticsDoNotRenderOrSelectMandarin() async throws {
         let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
         defer { try? FileManager.default.removeItem(at: directory) }
@@ -134,11 +166,13 @@ final class ListeningTests: XCTestCase {
 @MainActor private final class TestSpeechRenderer: SpeechRendering {
     var voices = [ListeningVoice(id: "test-hk", name: "Test only", language: "zh-HK")]
     var calls = 0
+    var renderedVoices: [String] = []
     var fail = false
     func availableVoices() async -> [ListeningVoice] { voices }
     func cancel() {}
     func render(_ text: String, voiceID: String, to url: URL) async throws {
         calls += 1
+        renderedVoices.append(voiceID)
         if fail { try Data("partial".utf8).write(to: url); throw ListeningError.empty }
         // Neutral test tone, never a claimed Cantonese voice or app asset.
         let format = AVAudioFormat(standardFormatWithSampleRate: 22050, channels: 1)!

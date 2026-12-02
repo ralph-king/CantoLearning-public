@@ -1,5 +1,7 @@
 # CantoLearning
 
+Version 0.4.0 (7) adds separate dialogue voice choices, one word/character highlighter with selection audio and lesson creation, expanded exposure details, and local recording with optional on-device transcript comparison. Transcript comparison is experimental and does not grade pronunciation or tones. See docs/STATUS.md for actual build and device verification.
+
 Native SwiftUI iPad app for colloquial Hong Kong Cantonese. This public source snapshot contains the app, sample teaching content, tests and an unsigned IPA build pipeline. Personal operational notes, account details, credentials and private development history are excluded.
 
 ## Current implementation

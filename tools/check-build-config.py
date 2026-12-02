@@ -38,7 +38,8 @@ with (ROOT / "ios/App/Info.plist").open("rb") as handle:
 assert plist["CFBundlePackageType"] == "APPL"
 assert len(plist["UISupportedInterfaceOrientations~ipad"]) == 4
 assert plist["UIApplicationSceneManifest"]["UIApplicationSupportsMultipleScenes"] is False
-assert "NSMicrophoneUsageDescription" not in plist  # No recording feature in P0.
+assert "never uploaded" in plist["NSMicrophoneUsageDescription"]
+assert "on-device" in plist["NSSpeechRecognitionUsageDescription"]
 assert "NSAppTransportSecurity" not in plist
 contract = yaml.load((ROOT / ".github/workflows/service-contract.yml").read_text(), Loader=yaml.BaseLoader)
 assert set(contract["on"]) == {"workflow_dispatch"}

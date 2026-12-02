@@ -57,4 +57,14 @@ public struct TokenTextMap {
         let start = ranges[selection.start].location
         return NSRange(location: start, length: NSMaxRange(ranges[selection.end - 1]) - start)
     }
+
+    /// A single highlighter: whole-token ranges retain authored phrase semantics;
+    /// partial-token ranges retain exact grapheme boundaries for character lookup.
+    public func unifiedSelection(covering range: NSRange) -> TokenSelection? {
+        guard var result = selection(covering: range, characterMode: true),
+              let exact = self.range(for: result) else { return nil }
+        let whole = TokenSelection(start: result.start, end: result.end)
+        if self.range(for: whole) == exact { result.characters = nil }
+        return result
+    }
 }

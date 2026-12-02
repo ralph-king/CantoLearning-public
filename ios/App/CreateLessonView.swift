@@ -14,6 +14,10 @@ struct CreateLessonView: View {
     @State private var title = ""
     @State private var saveMessage: String?
     @State private var startAgain = false
+    init(seed: String = "", topic: String = "") {
+        _seed = State(initialValue: seed)
+        _topic = State(initialValue: topic)
+    }
     var body: some View {
         NavigationStack {
             Form {

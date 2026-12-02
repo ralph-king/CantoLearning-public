@@ -35,9 +35,9 @@ struct LibraryView: View {
                         Section("Exposure history") {
                             if state.exposures.isEmpty { Text("Visit a stage to begin tracking exposure. No mastery score is inferred.").foregroundStyle(.secondary) }
                             ForEach(state.exposures.keys.sorted(), id: \.self) { id in
-                                let point = state.lessons.flatMap(\.learningPoints).first { $0.id == id }
-                                if let exposure = state.exposures[id] {
-                                    LabeledContent(point?.expression ?? id, value: "\(exposure.encounters) encounters")
+                                if let lesson = state.lessons.first(where: { lesson in lesson.learningPoints.contains(where: { $0.id == id && lesson.context(for: $0) != nil }) }) ?? state.lessons.first(where: { $0.learningPoints.contains(where: { $0.id == id }) }),
+                                   let point = lesson.learningPoints.first(where: { $0.id == id }), let exposure = state.exposures[id] {
+                                    ExposureRow(lesson: lesson, point: point, exposure: exposure)
                                 }
                             }
                         }
@@ -120,7 +120,7 @@ struct SettingsView: View {
                 Section("Privacy and storage") {
                     NavigationLink("Backup and restore") { BackupView() }.accessibilityIdentifier("settings.backup")
                     NavigationLink("Lesson service") { ConnectionView() }.accessibilityIdentifier("settings.connection")
-                    Text("Saved lessons, progress and settings stay on this iPad. Generation sends only the inputs shown on its screen to your private service and OpenAI. No microphone recordings are collected or uploaded.").font(.caption)
+                    Text("Saved lessons, progress and settings stay on this iPad. Generation sends only the inputs shown on its screen to your private service and OpenAI. Practice recordings stay on this iPad and are discarded on closing unless you choose Keep. Recordings are excluded from lesson and iCloud backups. Transcript checks require on-device Cantonese recognition; there is no cloud fallback.").font(.caption)
                     Text("Export a backup before changing devices or reinstalling. Keep the same app identity for ordinary updates.").font(.caption)
                 }
                 SaveFailureView()

@@ -11,6 +11,8 @@
   <key>CFBundleShortVersionString</key><string>$(MARKETING_VERSION)</string>
   <key>CFBundleVersion</key><string>$(CURRENT_PROJECT_VERSION)</string>
   <key>LSRequiresIPhoneOS</key><true/>
+  <key>NSMicrophoneUsageDescription</key><string>Record Cantonese practice on this iPad. Recordings are never uploaded and are kept only when you choose Keep.</string>
+  <key>NSSpeechRecognitionUsageDescription</key><string>Compare your practice with an on-device Cantonese transcript when supported. CantoLearning never uses cloud recognition.</string>
   <key>UILaunchScreen</key><dict/>
   <key>UIApplicationSceneManifest</key><dict>
     <key>UIApplicationSupportsMultipleScenes</key><false/>

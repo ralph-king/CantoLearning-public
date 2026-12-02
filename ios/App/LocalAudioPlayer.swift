@@ -13,7 +13,8 @@ protocol LocalAudioPlaying {
 
 /// Local-file-only, pitch-preserving playback for persisted Cantonese audio.
 @MainActor
-final class LocalAudioPlayer: NSObject, LocalAudioPlaying {
+final class LocalAudioPlayer: NSObject, LocalAudioPlaying, AVAudioPlayerDelegate {
+    var onFinish: ((Bool) -> Void)?
     private var player: AVAudioPlayer?
     private(set) var loadedFileURL: URL?
     var playbackRate: Double { Double(player?.rate ?? 1) }
@@ -47,6 +48,7 @@ final class LocalAudioPlayer: NSObject, LocalAudioPlaying {
         guard next.duration > 0, next.prepareToPlay() else { throw PlaybackError.invalidAudio }
         player?.stop()
         player = next
+        next.delegate = self
         loadedFileURL = fileURL
     }
     func play() throws {
@@ -69,6 +71,9 @@ final class LocalAudioPlayer: NSObject, LocalAudioPlaying {
         try validateRate(rate)
         guard let player else { throw PlaybackError.missingAudio }
         player.rate = Float(rate)
+    }
+    nonisolated func audioPlayerDidFinishPlaying(_ player: AVAudioPlayer, successfully flag: Bool) {
+        Task { @MainActor [weak self] in self?.onFinish?(flag) }
     }
     private func validateRate(_ rate: Double) throws {
         guard rate.isFinite, (0.5...1.5).contains(rate) else { throw PlaybackError.invalidRate }

@@ -61,11 +61,15 @@ final class TextSelectionTests: XCTestCase {
         view.onSelectionChange = { published = $0 }
         view.selectedRange = partial
         view.textViewDidChangeSelection(view)
-        XCTAssertEqual(published, phrase)
-        XCTAssertEqual(published?.cachedSpan(in: unit)?.english, "haven't seen each other for a long time")
+        XCTAssertEqual(published?.surface(in: unit), "耐冇")
+        XCTAssertNil(published?.cachedSpan(in: unit), "A partial phrase must not inherit the whole phrase's meaning")
         view.configure(unit: unit, newPointIDs: [], selection: published)
         XCTAssertEqual(view.selectedRange, partial, "SwiftUI feedback must not reset a live native drag")
-        XCTAssertEqual(view.semanticSelection, phrase)
+        XCTAssertEqual(view.semanticSelection, published)
+        view.selectedRange = native
+        view.textViewDidChangeSelection(view)
+        XCTAssertEqual(published, phrase)
+        XCTAssertEqual(published?.cachedSpan(in: unit)?.english, "haven't seen each other for a long time")
         let smaller = TokenSelection(start: start, end: start + 1)
         view.configure(unit: unit, newPointIDs: [], selection: smaller)
         XCTAssertEqual(view.selectedRange, view.tokenMap?.range(for: smaller))

@@ -163,6 +163,11 @@ private final class SpeechBufferWriter: @unchecked Sendable {
     @Published private(set) var voiceReport: String?
     @Published private(set) var installedVoices: [ListeningVoice] = []
     @Published private(set) var selectedVoiceID: String?
+    @Published private(set) var speakerVoices: [String: String] = [:]
+    @Published private(set) var activeIdentifier: String?
+    private var playlist: [URL] = []
+    private var playlistIndex = 0
+    private var rate: Double = 1
     private let renderer: any SpeechRendering
     private let directory: URL
     let player: LocalAudioPlayer
@@ -174,17 +179,19 @@ private final class SpeechBufferWriter: @unchecked Sendable {
         self.directory = directory ?? URL.applicationSupportDirectory.appendingPathComponent("CantoLearning/Audio", isDirectory: true)
         self.defaults = defaults
         selectedVoiceID = defaults.string(forKey: "canto.listening.selectedVoice")
+        speakerVoices = defaults.dictionary(forKey: "canto.listening.speakers") as? [String: String] ?? [:]
         player = LocalAudioPlayer()
+        player.onFinish = { [weak self] success in self?.advance(success: success) }
     }
     nonisolated static func key(text: String, voiceID: String) -> String {
         // Fixed synthesis rate; playback speed is deliberately excluded.
         let value = "apple-zh-HK-native-wav-v1\u{0}" + voiceID + "\u{0}" + text.precomposedStringWithCanonicalMapping
         return SHA256.hash(data: Data(value.utf8)).map { String(format: "%02x", $0) }.joined()
     }
-    func file(for text: String) async throws -> URL {
+    func file(for text: String, speaker: String? = nil) async throws -> URL {
         guard !text.isEmpty, text.count <= 10_000 else { throw ListeningError.tooLarge }
         // Try the last exact voice's saved audio even if that voice was later removed.
-        let requestedVoice = selectedVoiceID
+        let requestedVoice = speaker.flatMap { speakerVoices[$0] } ?? selectedVoiceID
         if let previous = requestedVoice ?? defaults.string(forKey: "canto.listening.voice") {
             let url = directory.appendingPathComponent(Self.key(text: text, voiceID: previous) + ".wav")
             if FileManager.default.fileExists(atPath: url.path) { try validate(url); return url }
@@ -220,30 +227,62 @@ private final class SpeechBufferWriter: @unchecked Sendable {
         let audio = try AVAudioPlayer(contentsOf: url)
         guard audio.duration > 0 else { throw ListeningError.empty }
     }
-    func play(_ text: String, rate: Double) {
+    func play(_ text: String, rate: Double, speaker: String? = nil, identifier: String? = nil) {
+        playSegments([(text, speaker)], rate: rate, identifier: identifier)
+    }
+    func playSegments(_ segments: [(String, String?)], rate: Double, identifier: String? = nil) {
         guard !preparing, !checkingVoices else { return }
-        player.pause(); message = nil; preparing = true; ready = false; activeText = text
+        guard !segments.isEmpty, segments.count <= 20 else { return }
+        player.pause(); playlist = []; self.rate = rate
+        message = nil; preparing = true; ready = false
+        activeText = segments.map { $0.0 }.joined(separator: "\n"); activeIdentifier = identifier
         task = Task {
             defer { preparing = false; task = nil }
             do {
-                let url = try await file(for: text)
+                var files: [URL] = []
+                for (text, speaker) in segments {
+                    files.append(try await file(for: text, speaker: speaker))
+                    try Task.checkCancellation()
+                }
                 try Task.checkCancellation()
-                try player.load(fileURL: url, rate: rate)
-                try player.play()
+                playlist = files; playlistIndex = 0
+                try playCurrent()
                 ready = true
                 message = "Playing saved Cantonese audio. Replay and speed changes use no API calls."
             } catch is CancellationError { message = "Audio preparation cancelled." }
             catch { message = error.localizedDescription }
         }
     }
+    private func playCurrent() throws {
+        guard playlist.indices.contains(playlistIndex) else { return }
+        try player.load(fileURL: playlist[playlistIndex], rate: rate)
+        try player.play()
+    }
+    private func advance(success: Bool) {
+        guard ready, !playlist.isEmpty else { return }
+        guard success else { message = "Playback stopped. Replay to try again."; return }
+        if playlistIndex + 1 < playlist.count {
+            playlistIndex += 1
+            do { try playCurrent() } catch { message = error.localizedDescription }
+        } else { player.pause(); message = "Finished. Replay uses the same saved audio." }
+    }
     func pause() { player.pause() }
     func resume() { do { try player.play() } catch { message = error.localizedDescription } }
-    func replay() { do { try player.replay() } catch { message = error.localizedDescription } }
+    func replay() { do { playlistIndex = 0; try playCurrent() } catch { message = error.localizedDescription } }
     func setRate(_ rate: Double) {
+        self.rate = rate
         guard player.loadedFileURL != nil else { return }
         do { try player.setRate(rate) } catch { message = error.localizedDescription }
     }
-    func cancel() { task?.cancel(); renderer.cancel(); player.pause() }
+    func cancel() { task?.cancel(); renderer.cancel(); player.pause(); playlist = []; ready = false }
+
+    func selectSpeakerVoice(_ id: String?, speaker: String) {
+        guard ["A", "B"].contains(speaker), !preparing, !checkingVoices,
+              id == nil || installedVoices.contains(where: { $0.id == id }) else { return }
+        speakerVoices[speaker] = id
+        defaults.set(speakerVoices, forKey: "canto.listening.speakers")
+        cancel(); activeText = nil; activeIdentifier = nil
+    }
 
     func checkVoices() async {
         guard !preparing, !checkingVoices else { return }
@@ -258,7 +297,7 @@ private final class SpeechBufferWriter: @unchecked Sendable {
         selectedVoiceID = id
         if let id { defaults.set(id, forKey: "canto.listening.selectedVoice") }
         else { defaults.removeObject(forKey: "canto.listening.selectedVoice") }
-        player.pause(); ready = false; activeText = nil; voiceName = nil; message = nil
+        cancel(); activeText = nil; activeIdentifier = nil; voiceName = nil; message = nil
     }
     nonisolated static func report(_ voices: [ListeningVoice]) -> String {
         let compatible = voices.filter(\.isHongKongCantonese)
@@ -275,11 +314,15 @@ struct ListeningControls: View {
     let text: String
     let identifier: String
     var title = "Listen in Cantonese"
+    var speaker: String? = nil
+    var segments: [(String, String?)]? = nil
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
-            Button(title, systemImage: "speaker.wave.2") { listening.play(text, rate: model.settings.playbackRate) }
+            Button(title, systemImage: "speaker.wave.2") {
+                listening.playSegments(segments ?? [(text, speaker)], rate: model.settings.playbackRate, identifier: identifier)
+            }
                 .disabled(listening.preparing || listening.checkingVoices).accessibilityIdentifier("listen." + identifier)
-            if listening.activeText == text {
+            if listening.activeIdentifier == identifier {
                 if listening.preparing {
                     HStack { ProgressView("Preparing local audio"); Button("Cancel") { listening.cancel() } }
                 } else if listening.ready {

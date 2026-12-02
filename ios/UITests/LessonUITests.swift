@@ -3,6 +3,48 @@ import UIKit
 
 final class LessonUITests: XCTestCase {
     override func setUpWithError() throws { continueAfterFailure = false }
+    func testSelectionSeedsLessonAndPracticeScreenStartsWithoutRecording() throws {
+        let app = XCUIApplication(); app.launch()
+        XCTAssertTrue(app.buttons["lesson.paragraph"].waitForExistence(timeout: 15))
+        app.buttons["lesson.paragraph"].tap()
+        app.buttons["Jump to stage"].tap()
+        app.buttons["4. Add a reason"].tap()
+        app.buttons["phrases.p.connected.v1"].tap(); app.buttons["好耐冇見"].tap()
+        let create = app.buttons["selection.create"]
+        for _ in 0..<8 { if create.isHittable { break }; app.swipeUp() }
+        XCTAssertTrue(app.buttons["Listen to selection"].exists)
+        create.tap()
+        XCTAssertTrue(app.textFields["create.seed"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.textFields["create.seed"].value as? String, "好耐冇見")
+        XCTAssertTrue(app.buttons["create.generate"].isEnabled)
+        app.buttons["Close"].tap() // Do not make a paid generation call.
+        let practice = app.buttons["practice.p.connected.v1"]
+        for _ in 0..<8 { if practice.isHittable { break }; app.swipeDown() }
+        practice.tap()
+        XCTAssertTrue(app.buttons["practice.record"].waitForExistence(timeout: 5))
+        XCTAssertFalse(app.buttons["practice.check"].isEnabled)
+        XCTAssertFalse(app.buttons["practice.stop"].exists)
+        let shot = XCTAttachment(screenshot: app.screenshot())
+        shot.name = "Local recording and honest transcript feedback controls"; shot.lifetime = .keepAlways; add(shot)
+        app.buttons["Done"].tap()
+    }
+    func testExposureRowsExpandIntoContextWithReadingAndEnglish() throws {
+        let app = XCUIApplication(); app.launch()
+        XCTAssertTrue(app.buttons["lesson.paragraph"].waitForExistence(timeout: 15))
+        app.buttons["lesson.paragraph"].tap()
+        app.buttons["Jump to stage"].tap()
+        app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "1.")).firstMatch.tap()
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        let row = app.descendants(matching: .any)["exposure.meal"].firstMatch
+        for _ in 0..<12 { if row.isHittable { break }; app.swipeUp() }
+        XCTAssertTrue(row.exists)
+        row.tap()
+        for _ in 0..<8 { if app.staticTexts["selection.surface"].isHittable { break }; app.swipeUp() }
+        XCTAssertEqual(app.staticTexts["selection.surface"].label, "Selected · 食飯")
+        XCTAssertTrue(app.staticTexts["selection.gloss"].exists)
+        let shot = XCTAttachment(screenshot: app.screenshot())
+        shot.name = "Expanded exposure with contextual meaning"; shot.lifetime = .keepAlways; add(shot)
+    }
     func testVoiceSettingsExposePickerAndLocalDiagnosticReport() throws {
         let app = XCUIApplication()
         app.launch()
@@ -21,22 +63,28 @@ final class LessonUITests: XCTestCase {
         let shot = XCTAttachment(screenshot: app.screenshot())
         shot.name = "Cantonese voice picker and diagnostic report"; shot.lifetime = .keepAlways; add(shot)
     }
-    @MainActor func testCharacterModeOffersExplicitLookupWithoutStartingAPaidCall() throws {
+    @MainActor func testUnifiedHighlighterOffersExplicitCharacterLookupWithoutPaidCall() throws {
         let app = XCUIApplication()
         app.launch()
         XCTAssertTrue(app.buttons["lesson.paragraph"].waitForExistence(timeout: 15))
         app.buttons["lesson.paragraph"].tap()
         app.buttons["Jump to stage"].tap()
         app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "1.")).firstMatch.tap()
-        app.segmentedControls["selection.mode.meal.v1"].buttons["Characters"].tap()
         let text = app.textViews["text.meal.v1"]
         XCTAssertTrue(text.waitForExistence(timeout: 5))
         let font = UIFont.preferredFont(forTextStyle: .title2)
         text.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: font.pointSize / 2, dy: 8 + font.lineHeight / 2)).tap()
+        XCTAssertEqual(app.staticTexts["selection.surface"].label, "Selected · 食飯")
+        for _ in 0..<8 {
+            if app.buttons["Adjust characters"].isHittable { break }
+            app.swipeUp()
+        }
+        app.buttons["Adjust characters"].tap()
+        app.buttons["Remove last character"].tap()
         XCTAssertEqual(app.staticTexts["selection.surface"].label, "Selected · 食")
         XCTAssertTrue(app.buttons["character.lookup"].exists)
         let shot = XCTAttachment(screenshot: app.screenshot())
-        shot.name = "Character mode offers explicit contextual lookup"; shot.lifetime = .keepAlways; add(shot)
+        shot.name = "Unified highlighter offers explicit contextual lookup"; shot.lifetime = .keepAlways; add(shot)
         // Deliberately do not tap the paid lookup button in CI.
     }
     @MainActor func testSelectedCantoneseShowsNaturalMandarinEquivalent() throws {

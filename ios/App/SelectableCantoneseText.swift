@@ -116,7 +116,7 @@ final class CantoneseTextView: UITextView, UITextViewDelegate, UIGestureRecogniz
     }
 
     func textViewDidChangeSelection(_ textView: UITextView) {
-        guard !updating, let next = tokenMap?.selection(covering: selectedRange, characterMode: characterMode), next != semanticSelection else { return }
+        guard !updating, let next = characterMode ? tokenMap?.selection(covering: selectedRange, characterMode: true) : tokenMap?.unifiedSelection(covering: selectedRange), next != semanticSelection else { return }
         updating = true
         paintSelection(next)
         updating = false

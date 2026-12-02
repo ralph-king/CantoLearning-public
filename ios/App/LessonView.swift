@@ -34,14 +34,14 @@ struct LessonView: View {
                         Text("Listening · Apple Hong Kong Cantonese").font(.headline)
                         Text("On-device voice; pronunciation quality needs your review. Audio is saved on this iPad. No API credits or microphone access.").font(.caption).foregroundStyle(.secondary)
                         if lesson.units(in: stage).count > 1 {
-                            ListeningControls(text: lesson.units(in: stage).map(\.text).joined(separator: "\n"), identifier: stage.id, title: "Listen to the whole stage")
+                            ListeningControls(text: lesson.units(in: stage).map(\.text).joined(separator: "\n"), identifier: stage.id, title: "Listen to the whole stage", segments: lesson.units(in: stage).map { ($0.text, lesson.voiceSlot(for: $0)) })
                         }
                     }
                     ForEach(lesson.units(in: stage)) { unit in
-                        UnitCard(unit: unit, newPointIDs: stage.newLearningPointIDs).id("\(stage.id).\(unit.id)")
+                        UnitCard(unit: unit, newPointIDs: stage.newLearningPointIDs, speaker: lesson.voiceSlot(for: unit)).id("\(stage.id).\(unit.id)")
                     }
                     VStack(alignment: .leading, spacing: 8) {
-                        Label("Recording and pronunciation feedback are on hold.", systemImage: "mic.slash")
+                        Text("Practice is optional. Local transcript checks are experimental and do not grade tones.")
                     }.font(.callout).foregroundStyle(.secondary)
                     if stageIndex == lesson.stages.count - 1 {
                         Label(lesson.mode == .paragraph ? "Complete: one paragraph. Revisit any stage." : "Complete: all 20 turns, 10 per speaker. Revisit any stage.", systemImage: "checkmark.circle")
@@ -75,18 +75,14 @@ struct UnitCard: View {
     @EnvironmentObject private var model: AppModel
     let unit: ContentUnit
     let newPointIDs: [String]
+    var speaker: String? = nil
     @State private var selection: TokenSelection?
-    @State private var characterMode = false
+    @State private var practice = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
             if let speaker = unit.speakerID { Label("Speaker \(speaker)", systemImage: "person.crop.circle").font(.headline) }
-            Picker("Selection", selection: $characterMode) {
-                Text("Words / phrases").tag(false)
-                Text("Characters").tag(true)
-            }.pickerStyle(.segmented).accessibilityIdentifier("selection.mode.\(unit.id)")
-                .onChange(of: characterMode) { _, _ in selection = nil }
-            SelectableCantoneseText(unit: unit, newPointIDs: newPointIDs, selection: $selection, characterMode: characterMode)
+            SelectableCantoneseText(unit: unit, newPointIDs: newPointIDs, selection: $selection)
             HStack {
                 Spacer()
                 Button("Clear selection", systemImage: "xmark.circle") { selection = nil }
@@ -94,70 +90,37 @@ struct UnitCard: View {
             }.font(.callout)
             if model.settings.showJyutping { ReferenceText(value: ReadingFormatter.jyutping(unit.tokens)).foregroundStyle(.secondary).textSelection(.enabled).accessibilityIdentifier("reading.\(unit.id)") }
             Text(unit.english).textSelection(.enabled)
-            ListeningControls(text: unit.text, identifier: unit.id)
+            ListeningControls(text: unit.text, identifier: unit.id, speaker: speaker)
+            Button("Record and practise", systemImage: "mic") { practice = true }.accessibilityIdentifier("practice.\(unit.id)")
             Text("Tap a Cantonese word, then drag the selection handles to include a phrase. You can also touch and hold to select text. Bold marks new material; underline marks the words used for your contextual meaning.").font(.caption).foregroundStyle(.secondary)
             Menu("Choose a phrase") {
                 ForEach(unit.spans.filter { $0.end - $0.start > 1 }) { span in
                     Button(span.text) { selection = TokenSelection(start: span.start, end: span.end) }
                 }
             }.accessibilityIdentifier("phrases.\(unit.id)")
-            if let selection { selectionPanel(selection) }
+            if let selection {
+                SelectionDetailsView(unit: unit, selected: selection, speaker: speaker)
+                ViewThatFits(in: .horizontal) {
+                    HStack { rangeControls(selection) }
+                    VStack(alignment: .leading) { rangeControls(selection) }
+                }.buttonStyle(.bordered).font(.callout)
+            }
             ReferenceView(mandarin: unit.mandarin, hokkien: HokkienLookup.effective(unit.hokkien, for: unit.text))
         }.padding().background(Color(uiColor: .secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 16))
+            .sheet(isPresented: $practice) { PracticeView(text: unit.text, reading: ReadingFormatter.jyutping(unit.tokens), identifier: unit.id, speaker: speaker) }
     }
 
-    @ViewBuilder private func selectionPanel(_ selected: TokenSelection) -> some View {
-        VStack(alignment: .leading, spacing: 10) {
-            Text("Selected · \(selected.surface(in: unit) ?? "")").font(.headline).accessibilityIdentifier("selection.surface")
-            if model.settings.showJyutping { ReferenceText(value: selected.displayReading(in: unit)) }
-            if selected.characters != nil, selected.surface(in: unit)?.count == 1 {
-                CharacterLookupView(selection: selected, unit: unit)
-                    .id("\(unit.id).\(selected.characters!.lowerBound)")
-            } else if let span = selected.cachedSpan(in: unit) {
-                Text(span.english).accessibilityIdentifier("selection.gloss")
-                if let explanation = span.explanation { Text(explanation).font(.caption) }
-
-            } else {
-                Text("Contextual translation unavailable for this range. Offline component meanings are shown below; they are not a sentence translation.")
-            }
-            if model.settings.showMandarin, !(selected.characters != nil && selected.surface(in: unit)?.count == 1) {
-                if let mandarin = MandarinLookup.reference(for: selected, in: unit) {
-                    Text("Mandarin equivalent · \(mandarin.status.rawValue)").font(.caption.bold())
-                    if model.settings.showMandarinText { ReferenceText(value: mandarin.text).accessibilityIdentifier("selection.mandarin") }
-                    if model.settings.showPinyin { ReferenceText(value: mandarin.pinyin).accessibilityIdentifier("selection.pinyin") }
-                } else {
-                    Text("No saved Mandarin equivalent for this exact range. Component references are available below when saved.").font(.callout)
-                }
-            }
-            if model.settings.showHokkien {
-                HokkienReferenceView(reference: HokkienLookup.effective(selected.cachedSpan(in: unit)?.hokkien, for: selected.surface(in: unit) ?? ""))
-            }
-            DisclosureGroup("Component meanings") {
-                ForEach(Array(selected.start..<selected.end), id: \.self) { index in
-                    let token = unit.tokens[index]
-                    VStack(alignment: .leading, spacing: 4) {
-                        Text("\(token.text) · \(token.gloss)")
-                        if model.settings.showMandarin,
-                           let ref = MandarinLookup.reference(for: TokenSelection(start: index, end: index + 1), in: unit) {
-                            if model.settings.showMandarinText { ReferenceText(value: ref.text) }
-                            if model.settings.showPinyin { ReferenceText(value: ref.pinyin) }
-                        }
-                    }.frame(maxWidth: .infinity, alignment: .leading)
-                }
-            }
-            ViewThatFits(in: .horizontal) {
-                HStack { rangeControls(selected) }
-                VStack(alignment: .leading) { rangeControls(selected) }
-            }.buttonStyle(.bordered).font(.callout)
-        }.padding().background(.quaternary, in: RoundedRectangle(cornerRadius: 12))
-    }
     @ViewBuilder private func rangeControls(_ s: TokenSelection) -> some View {
-        if let characters = s.characters {
+        let lower = s.characters?.lowerBound ?? unit.tokens.prefix(s.start).reduce(0) { $0 + $1.text.count }
+        let upper = s.characters?.upperBound ?? unit.tokens.prefix(s.end).reduce(0) { $0 + $1.text.count }
+        let characters = lower..<upper
+        Menu("Adjust characters") {
             Button("Add previous character") { selectCharacters((characters.lowerBound - 1)..<characters.upperBound) }.disabled(characters.lowerBound == 0)
             Button("Add next character") { selectCharacters(characters.lowerBound..<(characters.upperBound + 1)) }.disabled(characters.upperBound == unit.text.count)
             Button("Remove first character") { selectCharacters((characters.lowerBound + 1)..<characters.upperBound) }.disabled(characters.count <= 1)
             Button("Remove last character") { selectCharacters(characters.lowerBound..<(characters.upperBound - 1)) }.disabled(characters.count <= 1)
-        } else {
+        }
+        if s.characters == nil {
         Button("Add previous") { selection = TokenSelection(start: s.start - 1, end: s.end) }.disabled(s.start == 0)
         Button("Add next") { selection = TokenSelection(start: s.start, end: s.end + 1) }.disabled(s.end == unit.tokens.count)
         Button("Remove first") { selection = TokenSelection(start: s.start + 1, end: s.end) }.disabled(s.end - s.start <= 1)
@@ -168,7 +131,7 @@ struct UnitCard: View {
         guard let map = TokenTextMap(unit: unit), !range.isEmpty, range.lowerBound >= 0, range.upperBound <= map.characterRanges.count else { return }
         let a = map.characterRanges[range.lowerBound].location
         let b = NSMaxRange(map.characterRanges[range.upperBound - 1])
-        selection = map.selection(covering: NSRange(location: a, length: b - a), characterMode: true)
+        selection = map.unifiedSelection(covering: NSRange(location: a, length: b - a))
     }
 }
 

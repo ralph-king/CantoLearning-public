@@ -30,6 +30,20 @@ struct VoiceDiagnosticsView: View {
                     ShareLink("Share diagnostic report", item: diagnosticHeader + report)
                 }
             }
+            Section("Dialogue speakers") {
+                ForEach(["A", "B"], id: \.self) { speaker in
+                    Picker("Speaker \(speaker)", selection: Binding(get: { listening.speakerVoices[speaker] }, set: { listening.selectSpeakerVoice($0, speaker: speaker) })) {
+                        Text("Use listening voice").tag(String?.none)
+                        ForEach(listening.installedVoices, id: \.id) { voice in
+                            Text("\(voice.name) · \(voice.quality)").tag(Optional(voice.id))
+                        }
+                        if let id = listening.speakerVoices[speaker], !listening.installedVoices.contains(where: { $0.id == id }) {
+                            Text("Saved voice unavailable").tag(Optional(id))
+                        }
+                    }.disabled(listening.preparing || listening.checkingVoices).accessibilityIdentifier("voices.speaker.\(speaker)")
+                }
+                Text("A is the first speaker, B is the second. Each turn and its highlighted selections use that speaker's choice. Two distinct voices require two available Cantonese voices. Siri voices not exposed by Apple's speech API cannot be selected.").font(.caption)
+            }
             Section("If your downloaded voice is missing") {
                 Text("If Sinji Enhanced plays in Settings but is missing here, share this report with the developer. It contains voice names and language identifiers, not lessons, recordings or account credentials. Personal Voice entries are excluded.")
                 Text("You can also restart the iPad once and refresh this list. Keep your existing voice download and saved lessons.")
