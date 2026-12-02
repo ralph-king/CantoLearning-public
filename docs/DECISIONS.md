@@ -9,3 +9,5 @@ Audio uses validated Hong Kong Cantonese system voices and persistent WAVs keyed
 Lesson generation is optional and requires a separately authorized private authenticated backend with server-held provider credentials, idempotency, bounded requests and spending reservations. No master keys belong in the app or repository. Recording and assessment remain deferred.
 
 This public repository starts from a clean source snapshot. Its history does not include personal development handoffs or private deployment metadata. CI is manual and public-only on GitHub's standard xcode-27 runner, which is free for public repositories. Do not enable paid runners or billing.
+
+Run 46962166834 verified all 123 tests and the unsigned 0.3.1 device package. Sinji's observed yue-HK locale establishes a real compatibility issue with the prior exact zh-HK filter. Actual local rendering passed, while physical Enhanced voice quality still requires review. Keep the precise Hong Kong Cantonese allowlist; never infer Cantonese from a requested locale if the resolver actually returns another language.

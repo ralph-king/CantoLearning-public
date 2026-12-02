@@ -1,5 +1,7 @@
 # Native build and iPad installation
 
+Current verified package: **0.3.1 (6)** from [run 46962166834](https://github.com/ralph-king/CantoLearning-public/actions/runs/46962166834), artifact **CantoLearning-unsigned**. All 123 tests passed. IPA SHA-256: **cbc18c7ee4a32bc62866ff6fef57e4e73c75c5313751545df7c15abf32ed0530**. Local package inspection passed; physical installation remains a separate check.
+
 Use the manually dispatched Native iPad build and unsigned package workflow with approve_run enabled. It requires a public repository and uses the standard xcode-27 runner with Xcode 27.2. The app targets iPadOS 17 or newer.
 
 The workflow runs portable/service, Swift core, simulator app and UI tests, then separately compiles the Release arm64 device app and packages it. Download the CantoLearning-unsigned artifact and native-build-evidence. Verify the IPA with tools/inspect-ipa.py and the SHA-256 from CI evidence. Artifacts expire after 14 days; retain local copies.
