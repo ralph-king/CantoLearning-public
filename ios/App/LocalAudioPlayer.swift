@@ -73,7 +73,10 @@ final class LocalAudioPlayer: NSObject, LocalAudioPlaying, AVAudioPlayerDelegate
         player.rate = Float(rate)
     }
     nonisolated func audioPlayerDidFinishPlaying(_ player: AVAudioPlayer, successfully flag: Bool) {
-        Task { @MainActor [weak self] in self?.onFinish?(flag) }
+        Task { @MainActor [weak self] in
+            guard let self, self.player === player else { return }
+            self.onFinish?(flag)
+        }
     }
     private func validateRate(_ rate: Double) throws {
         guard rate.isFinite, (0.5...1.5).contains(rate) else { throw PlaybackError.invalidRate }

@@ -58,6 +58,7 @@ import UIKit
     func cancel() {
         requestID = UUID(); recognition?.cancel(); recognition = nil
         timeout?.cancel(); timeout = nil; recognizer = nil; busy = false
+        transcript = nil; message = nil
     }
 }
 
@@ -133,9 +134,12 @@ import UIKit
     }
     nonisolated func audioRecorderDidFinishRecording(_ recorder: AVAudioRecorder, successfully flag: Bool) {
         Task { @MainActor [weak self] in
-            guard let self, self.recording else { return }
+            guard let self, self.recording, self.recorder === recorder else { return }
             self.recording = false
-            if flag { self.finishCapture() } else { self.message = "Recording was interrupted. Please retry." }
+            if flag { self.finishCapture() } else {
+                self.message = "Recording was interrupted. Please retry."
+                try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
+            }
         }
     }
     func replay() {
