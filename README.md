@@ -13,7 +13,7 @@ Native SwiftUI iPad app for colloquial Hong Kong Cantonese. This public source s
 - Cached on-device Hong Kong Cantonese speech, playback speed and a saved voice picker with diagnostics.
 - Optional authenticated lesson/character generation through a separately configured private service. Ordinary fixture use and audio require no provider key or paid API calls.
 
-The previous version, 0.3.1 (6), passed [native CI](https://github.com/ralph-king/CantoLearning-public/actions/runs/46962166834): 123 tests, zero failures/skips, including real Sinji speech rendering. Version 0.4.0 native verification is in progress. Source bundle ID remains `com.ralph.cantolearning`. Physical recording/recognition and voice quality require device testing; validated pronunciation assessment remains deferred. Linguistic accuracy is not certified by automated tests.
+Version 0.4.0 (7) passed [native CI](https://github.com/ralph-king/CantoLearning-public/actions/runs/46992053505): 135 tests, zero failures/skips, including real Sinji speech rendering, plus the Release arm64 build. The unsigned IPA passed local integrity, identity and resource checks. Source bundle ID remains `com.ralph.cantolearning`. Physical recording/recognition and voice quality require device testing; validated pronunciation assessment remains deferred. Linguistic accuracy is not certified by automated tests.
 
 ## Build and test
 
